@@ -1,0 +1,616 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30 00:40",
+ "source_count": {
+  "github": 70,
+  "youtube": 41,
+  "blog": 75,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {},
+ "failure_errors": {},
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Show HN: DragDropMath – Learn math by feel",
+   "link": "https://dragdropmath.com/",
+   "dt": "2026-11-27T17:56:28+00:00",
+   "summary": "Hi HN! I am a professional physicist and I shuffle symbols in equations and mathematical expressions all day long. During my PhD (almost 20 years ago) I noticed that it is as if the symbols have their own 'physics', which makes the wrong moves impossible and the right ones obvious. So I created DragDropMath, where you can learn how to simplify mathematical expressions and how to solve equations by",
+   "extra": {
+    "points": 174,
+    "comments": 48,
+    "hn_link": "https://news.ycombinator.com/item?id=50669673"
+   },
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 2.125,
+   "score": 6.886,
+   "tokens": [
+    "dragdropmath",
+    "feel",
+    "hn",
+    "learn",
+    "math",
+    "show"
+   ],
+   "flag": "new",
+   "summary_zh": "DragDropMath 通过物理交互模拟数学符号的逻辑约束，将代数运算转化为直观的拖拽操作，辅助用户理解方程简化过程。",
+   "why_zh": "属于人机交互与教育 AI 领域，可借鉴其将抽象逻辑规则转化为可视化约束引擎的设计思路，提升复杂任务的交互体验。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "1lamech/ai-image-generator-prompts",
+   "link": "https://github.com/1lamech/ai-image-generator-prompts",
+   "dt": "2026-11-26T19:50:07+00:00",
+   "summary": "AI Image Generator Prompts: Openly Available Prompt Corpus for Methodical Evaluation",
+   "extra": {
+    "stars": 211,
+    "language": "HTML",
+    "topics": [
+     "ai-art-prompts",
+     "ai-image-editor",
+     "ai-photo-editor",
+     "ai-tools",
+     "cliprise",
+     "creative-ai"
+    ],
+    "created": "2026-11-26",
+    "pushed": "2026-11-29"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 1.413,
+   "score": 4.697,
+   "tokens": [
+    "1lamech",
+    "ai",
+    "generator",
+    "image",
+    "prompts"
+   ],
+   "flag": "new",
+   "summary_zh": "ai-image-generator-prompts 提供了一个开源的 AI 图像生成提示词语料库，旨在支持对生成模型进行系统化的评估。",
+   "why_zh": "属于 Prompt Engineering 与模型评估领域，可学习如何构建标准化数据集以量化评估不同模型在特定提示词下的生成质量。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "nexu-io/opengame",
+   "link": "https://github.com/nexu-io/opengame",
+   "dt": "2026-11-25T10:35:45+00:00",
+   "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+   "extra": {
+    "stars": 3333,
+    "language": "TypeScript",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-game-generator",
+     "claude-code",
+     "codex",
+     "deepseek"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-11-29"
+   },
+   "skills": [],
+   "learn_score": 1.094,
+   "score": 4.376,
+   "tokens": [
+    "io",
+    "nexu",
+    "opengame"
+   ],
+   "flag": "new",
+   "summary_zh": "opengame 是一个 AI 游戏开发平台，集成多种 Coding Agents，支持将 Unity 和 Unreal 项目转化为多平台发布的 3D 及小游戏。",
+   "why_zh": "属于 Agentic Workflow 与多模态应用领域，可学习如何通过 Agent 编排实现从代码生成到跨平台部署的全栈自动化开发流程。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "dt": "2026-11-29T10:46:31+00:00",
+   "summary": "",
+   "extra": {
+    "points": 391,
+    "comments": 193,
+    "hn_link": "https://news.ycombinator.com/item?id=50686688"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.592,
+   "tokens": [
+    "4x",
+    "acp",
+    "agent",
+    "antigravity",
+    "consumes",
+    "custom",
+    "google",
+    "per",
+    "quota",
+    "token"
+   ],
+   "flag": "new",
+   "summary_zh": "Google Antigravity ACP 在使用 custom-agent 时存在 Token 配额消耗异常，实际消耗量是预期的 4 倍。",
+   "why_zh": "属于 LLM 应用运维与成本优化领域，提醒工程师在调用复杂 Agent 架构时需监控 Token 消耗效率，警惕底层 API 计费陷阱。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "FrigadeHQ/yogurt",
+   "link": "https://github.com/FrigadeHQ/yogurt",
+   "dt": "2026-11-10T20:01:01+00:00",
+   "summary": "Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.",
+   "extra": {
+    "stars": 3871,
+    "language": "TypeScript",
+    "topics": [
+     "ai-meeting-assistant",
+     "ai-notetaker",
+     "electron",
+     "granola-alternative",
+     "linux",
+     "llama-cpp"
+    ],
+    "created": "2026-11-10",
+    "pushed": "2026-11-29"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.06,
+   "tokens": [
+    "frigadehq",
+    "yogurt"
+   ],
+   "flag": "new",
+   "summary_zh": "yogurt 是一个本地化 AI 会议记录工具，无需会议机器人入会，通过端侧处理确保隐私安全，支持多平台部署。",
+   "why_zh": "属于端侧 AI 与隐私计算领域，可学习如何通过本地推理替代云端 API，优化数据隐私敏感场景下的应用架构设计。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+   "link": "https://huggingface.co/papers/2611.30025",
+   "dt": "2026-11-22T19:00:00+00:00",
+   "summary": "Conventional artificial neurons separate spatial feature aggregation from continuous physical time, limiting their ability to model irregular observations. We introduce the Damped Atomic Wave Integration Neuron (DAWIN), a continuous-time primitive for replacing standard neural layers in MLPs, Transformers, and graph neural networks. DAWIN couples spatial projection with elapsed-time-dependent wave excitation and integrates it into a local complex state through closed-form damped evolution, avoid",
+   "extra": {
+    "upvotes": 3,
+    "arxiv": "https://arxiv.org/abs/2611.30025"
+   },
+   "skills": [
+    "llm_fundamentals"
+   ],
+   "learn_score": 1.454,
+   "score": 2.908,
+   "tokens": [
+    "atomic",
+    "continuous",
+    "damped",
+    "dawin",
+    "integration",
+    "learning",
+    "neurons",
+    "primitive",
+    "spatiotemporal",
+    "time",
+    "universal",
+    "wave"
+   ],
+   "flag": "new",
+   "summary_zh": "DAWIN 提出一种连续时间神经元原语，通过耦合空间投影与时间依赖波函数，解决传统神经网络处理不规则时空数据的局限。",
+   "why_zh": "属于时序建模与神经架构搜索领域，可学习如何通过引入物理约束机制改进神经网络对连续时间序列的建模能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "titisseptian-SS/omniroute-explorer",
+   "link": "https://github.com/titisseptian-SS/omniroute-explorer",
+   "dt": "2026-11-26T22:49:29+00:00",
+   "summary": "OmniRoute Explorer: Lightweight, Open-Access Routing Tool",
+   "extra": {
+    "stars": 212,
+    "language": "HTML",
+    "topics": [
+     "ai-gateway",
+     "generative-ai",
+     "llm",
+     "omniroute",
+     "openai",
+     "python"
+    ],
+    "created": "2026-11-26",
+    "pushed": "2026-11-29"
+   },
+   "skills": [],
+   "learn_score": 0.855,
+   "score": 2.844,
+   "tokens": [
+    "explorer",
+    "omniroute",
+    "ss",
+    "titisseptian"
+   ],
+   "flag": "new",
+   "summary_zh": "OmniRoute Explorer 是一个轻量级、开源的路由探索工具，旨在简化复杂网络环境下的路径规划与分析任务。",
+   "why_zh": "属于 Agent 基础设施领域，学习如何构建轻量级路由组件以提升 Agent 在复杂环境下的任务调度与路径规划效率。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+   "link": "https://huggingface.co/papers/2611.27112",
+   "dt": "2026-11-19T19:00:00+00:00",
+   "summary": "Teams put a one-page rules file in a repository and call it a control on coding agents. A registered study found agents rarely look up a repository's contribution rules. I asked the security question: what does a rules file do at a boundary, against a gate? I tested one 278-word rules file, with hypotheses and analysis code deposited first. Claude Code, Codex CLI, Gemini CLI and OpenCode with DeepSeek worked through 20 small repositories with hidden tests, 12 for three of them. Three agents met ",
+   "extra": {
+    "upvotes": 3,
+    "arxiv": "https://arxiv.org/abs/2611.27112"
+   },
+   "skills": [],
+   "learn_score": 1.09,
+   "score": 2.18,
+   "tokens": [
+    "agents",
+    "boundaries",
+    "coding",
+    "file",
+    "firewall",
+    "four",
+    "markdown",
+    "one",
+    "rules"
+   ],
+   "flag": "new",
+   "summary_zh": "研究指出 Claude Code、Codex CLI 等主流编码 Agent 极少主动查阅代码库中的规则文件，导致基于文本的边界控制失效。",
+   "why_zh": "属于 Agent 安全与对齐领域，学习如何通过硬编码约束或运行时监控替代软性规则文件，以增强 Agent 的行为边界控制。"
+  },
+  {
+   "source": "blog",
+   "source_label": "InfoQ 中文 AI",
+   "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+   "link": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+   "dt": "2026-11-29T10:00:00+00:00",
+   "summary": "点击查看原文>",
+   "extra": {},
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 1.734,
+   "score": 1.734,
+   "tokens": [
+    "ai",
+    "datadog",
+    "将生产环境实验能力引入",
+    "智能体可观测性"
+   ],
+   "flag": "new",
+   "summary_zh": "Datadog 将生产环境实验能力集成至 AI Agent 可观测性平台，支持在生产环境中对 Agent 进行实时监控与性能测试。",
+   "why_zh": "属于 Agent 运维与监控领域，学习如何构建生产环境下的闭环反馈机制，利用实验性指标优化 Agent 的决策准确性。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · David Ondrej",
+   "title": "Hermes Agent, but 100% uncensored… it’s insane",
+   "link": "https://www.youtube.com/watch?v=6kadyV1GkcE",
+   "dt": "2026-11-25T23:15:09+00:00",
+   "summary": "Get Your Own VPS: https://hostinger.com/davidondrej Use code DAVID for 10% OFF! Cloudroom: https://cloudroom.dev/try/uncensored-hermes-agent Follow me on Instagram - https://www.instagram.com/davidondrej1/ Follow me on Twitter - https://x.com/DavidOndrej1 Subscribe if you're serious about AI. David Ondrej explains how to run an uncensored model via Hermes Agent 24/7 on your own VPS.",
+   "extra": {
+    "channel": "David Ondrej",
+    "video_id": "6kadyV1GkcE"
+   },
+   "skills": [],
+   "learn_score": 1.069,
+   "score": 1.069,
+   "tokens": [
+    "100",
+    "agent",
+    "hermes",
+    "insane",
+    "uncensored"
+   ],
+   "flag": "new",
+   "summary_zh": "通过在 VPS 上部署无审查版 Hermes Agent，实现 24/7 全天候自主运行，突破模型在特定任务上的合规性限制。",
+   "why_zh": "属于 Agent 部署与私有化领域，学习如何利用 VPS 搭建高可用 Agent 环境，并掌握绕过模型预设限制的工程化部署方案。"
+  },
+  {
+   "source": "blog",
+   "source_label": "OpenAI 官方博客",
+   "title": "Searching for distant planets with Astra",
+   "link": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "dt": "2026-11-24T11:00:00+00:00",
+   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+   "extra": {},
+   "skills": [],
+   "learn_score": 1.033,
+   "score": 1.033,
+   "tokens": [
+    "astra",
+    "distant",
+    "planets",
+    "searching"
+   ],
+   "flag": "new",
+   "summary_zh": "业余天文学家利用 Codex 和 Astra 模型分析 NASA Kepler 与 TESS 公开数据，成功识别出潜在的系外行星。",
+   "why_zh": "属于 Agent 科学计算应用领域，学习如何通过 Agent 自动化处理大规模科学数据集，提升科研数据分析的效率与准确性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "OpenAI 官方博客",
+   "title": "How iFood scales coding agents across 15,000 repositories",
+   "link": "https://openai.com/business/customer-stories/ifood",
+   "dt": "2026-11-24T00:00:00+00:00",
+   "summary": "",
+   "extra": {},
+   "skills": [],
+   "learn_score": 1.033,
+   "score": 1.033,
+   "tokens": [
+    "000",
+    "15",
+    "across",
+    "agents",
+    "coding",
+    "ifood",
+    "repositories",
+    "scales"
+   ],
+   "flag": "new",
+   "summary_zh": "iFood 通过工程化手段将编码 Agent 扩展至 15,000 个代码库，实现了大规模软件开发流程的自动化与标准化。",
+   "why_zh": "属于 Agent 工程化与规模化领域，学习如何构建多仓库协同的 Agent 架构，解决大规模代码库中的任务分发与一致性维护问题。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "Finances in ChatGPT: A Beginner’s Guide",
+   "link": "https://www.youtube.com/watch?v=hwKct_1ilEQ",
+   "dt": "2026-11-25T14:00:28+00:00",
+   "summary": "Finances in ChatGPT can help you get a clearer picture of your spending and find ways to make progress toward your financial goals. In this video, we'll get you up to speed with the basics of Finances in ChatGPT: connect your bank account, review your recurring subscriptions, and build a budget around what matters to you. Get started with Finances in ChatGPT: https://chatgpt.com/finances/?utm_source=youtube&utm_medium=organic_social&utm_campaign=getting_started_finances&utm_content=description",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "hwKct_1ilEQ"
+   },
+   "skills": [],
+   "learn_score": 1.013,
+   "score": 1.013,
+   "tokens": [
+    "beginner",
+    "chatgpt",
+    "finances",
+    "guide"
+   ],
+   "flag": "new",
+   "summary_zh": "ChatGPT 新增 Finances 功能，支持连接银行账户、自动分析消费记录、识别订阅服务并辅助生成个人预算方案。",
+   "why_zh": "属于 RAG 与外部工具集成领域，展示了如何通过 API 聚合私有数据并结合 LLM 进行结构化分析与决策支持。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Two Minute Papers",
+   "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
+   "link": "https://www.youtube.com/watch?v=hwWlEuI359w",
+   "dt": "2026-11-25T09:54:23+00:00",
+   "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper is available here: https://nasqret.github.io/riemann-rev/guide/proof-guide.pdf https://alpo.ge/remark.pdf Compression and building in public: https://x.com/altryne/status/2124585496013926707 https://x.com/slimer48484/status/2124414071349104804 https://riemann.verifytask.cn/ https://pequalnp.com/ 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible: Adam Bridges,…",
+   "extra": {
+    "channel": "Two Minute Papers",
+    "video_id": "hwWlEuI359w"
+   },
+   "skills": [],
+   "learn_score": 1.013,
+   "score": 1.013,
+   "tokens": [
+    "ai",
+    "biggest",
+    "breakthrough",
+    "claude",
+    "math",
+    "problem"
+   ],
+   "flag": "new",
+   "summary_zh": "分析 Claude AI 在数学证明任务中的表现，探讨其在处理复杂逻辑推理时的局限性及潜在的幻觉风险。",
+   "why_zh": "属于 LLM 推理能力评估领域，学习如何通过形式化验证方法分析模型在复杂数学任务中的逻辑一致性与可靠性。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "w01fb0ss/PiBot",
+   "link": "https://github.com/w01fb0ss/PiBot",
+   "dt": "2026-11-21T06:54:24+00:00",
+   "summary": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+   "extra": {
+    "stars": 740,
+    "language": "TypeScript",
+    "topics": [
+     "agent",
+     "ai-agent",
+     "ai-agents",
+     "ai-assistant",
+     "android",
+     "automation"
+    ],
+    "created": "2026-11-21",
+    "pushed": "2026-11-29"
+   },
+   "skills": [
+    "tool_mcp",
+    "multi_agent"
+   ],
+   "learn_score": 2.107,
+   "score": 8.152,
+   "flag": "dup",
+   "dup_note": "已于 2026-11-29 推荐过",
+   "summary_zh": "PiBot 是一个支持 macOS、Windows、Linux 及 Android 的本地优先 AI 智能体框架，集成了多智能体群聊、计算机操作、浏览器控制及 MCP 协议。",
+   "why_zh": "属于端侧 Agent 开发，可学习如何构建跨平台本地 Agent 架构，以及如何集成 MCP 协议实现多工具协同。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/mydb",
+   "link": "https://github.com/yzsind/mydb",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 253,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "rag",
+     "rust"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-11-29"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.17,
+   "flag": "dup",
+   "dup_note": "已于 2026-11-29 推荐过",
+   "summary_zh": "开源一款兼容 MySQL 的高性能 HTAP 数据库，内置原生 AI 检索功能，专为混合事务与分析负载及 AI Agent 应用设计。",
+   "why_zh": "AI 基础设施与数据工程。了解如何将向量检索与传统数据库架构深度集成，优化 Agent 在处理大规模结构化数据时的响应效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "XinaTian/MROffice",
+   "link": "https://github.com/XinaTian/MROffice",
+   "dt": "2026-11-10T17:54:07+00:00",
+   "summary": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+   "extra": {
+    "stars": 5781,
+    "language": "TypeScript",
+    "topics": [
+     "ai",
+     "ai-agent",
+     "claude-code",
+     "codex",
+     "copilot",
+     "cursor"
+    ],
+    "created": "2026-11-10",
+    "pushed": "2026-11-26"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-11-29 推荐过",
+   "summary_zh": "MROffice 是一个开源 AI 办公套件，支持在浏览器中编辑 Word、Excel、PPT 及代码，并提供 MCP 服务供 Claude、ChatGPT 等 AI 模型直接操作文档。",
+   "why_zh": "掌握 MCP 协议在复杂应用场景的落地，学习如何通过 MCP 将 AI 能力集成到传统文档编辑工作流中，提升 Agent 对结构化数据的操控能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yanstd888/9routerx",
+   "link": "https://github.com/yanstd888/9routerx",
+   "dt": "2026-11-07T11:54:33+00:00",
+   "summary": "9RouterX (9R Next Go Generation): Single-binary Go AI router, LLM gateway & 20-40% token saver. Route Claude Code, Cursor & Codex across 155 providers, 28 OAuth & 248 free models (24 keyless) — OpenAI, Claude, Gemini, DeepSeek, Groq, Ollama & MCP.",
+   "extra": {
+    "stars": 281,
+    "language": "Go",
+    "topics": [
+     "9router",
+     "9routerx",
+     "ai-gateway",
+     "ai-proxy",
+     "ai-routing",
+     "api-gateway"
+    ],
+    "created": "2026-11-07",
+    "pushed": "2026-11-29"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.056,
+   "flag": "dup",
+   "dup_note": "已于 2026-11-29 推荐过",
+   "summary_zh": "9RouterX 是一个 Go 语言编写的单二进制文件 LLM 网关，支持 155 个提供商、248 个模型，并具备 20-40% 的 Token 节省能力。",
+   "why_zh": "LLM 工程化部署技能点。可复用做法：学习如何构建高性能路由层以实现多模型负载均衡、Token 压缩及统一的 API 接口封装。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "SenpaiSpide664/ai-visual-prompt-cookbook",
+   "link": "https://github.com/SenpaiSpide664/ai-visual-prompt-cookbook",
+   "dt": "2026-11-26T19:49:58+00:00",
+   "summary": "AI Visual Prompt Cookbook: Reusable JSON Style Prompts for Consistent Image Generation",
+   "extra": {
+    "stars": 208,
+    "language": "HTML",
+    "topics": [
+     "ai",
+     "ai-art",
+     "ai-prompts",
+     "design-resources",
+     "gemini",
+     "generative-ai"
+    ],
+    "created": "2026-11-26",
+    "pushed": "2026-11-29"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.817,
+   "score": 6.029,
+   "flag": "dup",
+   "dup_note": "已于 2026-11-29 推荐过",
+   "summary_zh": "提供了一套可复用的 JSON 格式视觉提示词库，旨在通过结构化描述实现 AI 图像生成风格的一致性。",
+   "why_zh": "多模态 Prompt Engineering。学习如何通过结构化数据定义视觉风格参数，提升生成式 AI 输出的可控性与标准化。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yijiejiang/kaogong-school",
+   "link": "https://github.com/yijiejiang/kaogong-school",
+   "dt": "2026-11-16T10:01:26+00:00",
+   "summary": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
+   "extra": {
+    "stars": 188,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "ai-tutor",
+     "civil-service-exam",
+     "deepseek",
+     "edtech",
+     "education"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-11-28"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.821,
+   "score": 5.962,
+   "flag": "dup",
+   "dup_note": "已于 2026-11-27 推荐过",
+   "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
+   "why_zh": "多智能体协作与本地化部署。学习如何编排多个 Agent 完成复杂业务流程，并利用 RAG 技术处理特定领域的长文本知识库。"
+  }
+ ]
+}
