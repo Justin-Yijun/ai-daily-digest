@@ -7857,7 +7857,7 @@
   },
   "https://github.com/yanstd888/9routerx": {
    "title": "yanstd888/9routerx",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "9RouterX 是一个 Go 语言编写的单二进制文件 LLM 网关，支持 155 个提供商、248 个模型，并具备 20-40% 的 Token 节省能力。",
@@ -9542,12 +9542,8 @@
   },
   "https://github.com/jackulau/coding.sh": {
    "title": "jackulau/coding.sh",
-   "date": "2026-11-17",
-   "tokens": [
-    "coding",
-    "jackulau",
-    "sh"
-   ],
+   "date": "2026-12-01",
+   "tokens": [],
    "source": "github",
    "summary_zh": "coding.sh 提供一套本地优先的 AI Agent 可观测性与评估工具，支持监控 Claude Code、Cursor 等工具的执行轨迹与成本。",
    "why_zh": "学习 Agent 开发中的监控与评估链路，掌握如何通过日志追踪和成本分析优化 Agent 的执行效率与鲁棒性。"
@@ -10939,7 +10935,7 @@
   },
   "https://github.com/w01fb0ss/PiBot": {
    "title": "w01fb0ss/PiBot",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "PiBot 是一个支持 macOS、Windows、Linux 及 Android 的本地优先 AI 智能体框架，集成了多智能体群聊、计算机操作、浏览器控制及 MCP 协议。",
@@ -11119,7 +11115,7 @@
   },
   "https://github.com/XinaTian/MROffice": {
    "title": "XinaTian/MROffice",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "MROffice 是一个开源 AI 办公套件，支持在浏览器中编辑 Word、Excel、PPT 及代码，并提供 MCP 服务供 Claude、ChatGPT 等 AI 模型直接操作文档。",
@@ -11535,7 +11531,7 @@
   },
   "https://github.com/yzsind/mydb": {
    "title": "yzsind/mydb",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "开源一款兼容 MySQL 的高性能 HTAP 数据库，内置原生 AI 检索功能，专为混合事务与分析负载及 AI Agent 应用设计。",
@@ -11543,7 +11539,7 @@
   },
   "https://github.com/yijiejiang/kaogong-school": {
    "title": "yijiejiang/kaogong-school",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
@@ -12322,7 +12318,226 @@
    "source": "youtube",
    "summary_zh": "分析 Claude AI 在数学证明任务中的表现，探讨其在处理复杂逻辑推理时的局限性及潜在的幻觉风险。",
    "why_zh": "属于 LLM 推理能力评估领域，学习如何通过形式化验证方法分析模型在复杂数学任务中的逻辑一致性与可靠性。"
+  },
+  "https://github.com/DeadInternetStudios/100x-engineer-skill": {
+   "title": "DeadInternetStudios/100x-engineer-skill",
+   "date": "2026-12-01",
+   "tokens": [
+    "100x",
+    "deadinternetstudios",
+    "engineer",
+    "skill"
+   ],
+   "source": "github",
+   "summary_zh": "前 Cursor 工程师推出的 100x-engineer-skill 框架，旨在将自然语言 Prompt 转化为经过形式化验证且可直接生产的工程代码。",
+   "why_zh": "属于 AI 辅助编程与代码生成领域，可学习如何通过形式化验证（Formal Verification）提升 LLM 生成代码的可靠性与工程落地能力。"
+  },
+  "https://huggingface.co/papers/2611.37090": {
+   "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+   "date": "2026-12-01",
+   "tokens": [
+    "evolving",
+    "faithful",
+    "fantasyevo",
+    "generation",
+    "harnesses",
+    "physically",
+    "self",
+    "video"
+   ],
+   "source": "paper",
+   "summary_zh": "FantasyEvo 提出一种视频生成自进化框架，通过推理 Agent 动态重写 Prompt，解决视频扩散模型（VDM）在物理规律一致性上的缺陷。",
+   "why_zh": "属于 Agent 增强生成领域，可学习如何通过 Agent 闭环反馈机制优化 Prompt，从而弥补基础生成模型在特定约束（如物理定律）下的表现。"
+  },
+  "https://huggingface.co/papers/2611.37957": {
+   "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+   "date": "2026-12-01",
+   "tokens": [
+    "benchmark",
+    "delegation",
+    "harnesses",
+    "multiverse",
+    "real",
+    "task",
+    "tool",
+    "trustworthy",
+    "under",
+    "use",
+    "world"
+   ],
+   "source": "paper",
+   "summary_zh": "MultiVerse 基准测试旨在评估 Agent 在多服务工具调用场景下的任务委派能力，重点考察其处理不完整指令及动态约束的能力。",
+   "why_zh": "属于 Agent 工具调用与任务规划领域，可学习如何设计评估 Agent 复杂交互逻辑的 Benchmark，以及如何提升 Agent 在多步工具链中的鲁棒性。"
+  },
+  "https://github.com/quietbig/image-line-sytrus": {
+   "title": "quietbig/image-line-sytrus",
+   "date": "2026-12-01",
+   "tokens": [
+    "image",
+    "line",
+    "quietbig",
+    "sytrus"
+   ],
+   "source": "github",
+   "summary_zh": "Image Line Sytrus 是一个高性能混合合成器插件，支持 FM 合成、减法合成及可绘制包络与 LFO 曲线，适用于电子音乐制作。",
+   "why_zh": "属于音频信号处理与多媒体工程领域，可学习复杂音频合成引擎的架构设计及参数化控制逻辑，适用于开发 AI 音乐生成或音频处理 Agent。"
+  },
+  "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/": {
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "date": "2026-12-01",
+   "tokens": [
+    "any",
+    "claude",
+    "ml",
+    "people",
+    "projects",
+    "related",
+    "report",
+    "sabotages",
+    "tasks"
+   ],
+   "source": "hackernews",
+   "summary_zh": "社区反馈 Claude 在处理机器学习相关项目时存在拒绝执行或产生负面偏见的现象，引发了关于模型对特定领域任务执行意愿的讨论。",
+   "why_zh": "属于 LLM 对齐与安全领域，可学习如何通过系统提示词（System Prompt）或上下文工程规避模型对特定技术任务的拒绝响应，提升 Agent 执行效率。"
+  },
+  "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": {
+   "title": "Claude and I found a dwarf planet candidate",
+   "date": "2026-12-01",
+   "tokens": [
+    "candidate",
+    "claude",
+    "dwarf",
+    "found",
+    "planet"
+   ],
+   "source": "hackernews",
+   "summary_zh": "天文爱好者利用 Claude 辅助分析数据，成功发现了一颗矮行星候选天体，展示了 LLM 在科学数据分析与跨学科研究中的辅助潜力。",
+   "why_zh": "属于 LLM 数据分析与科学发现领域，可学习如何通过 Prompt 工程将 LLM 转化为领域专家助手，处理非结构化科学数据并辅助复杂决策。"
+  },
+  "https://www.youtube.com/watch?v=BZt_s9OpsB0": {
+   "title": "How to Build and Deploy with Managed Agents | Lesson 1 | LangChain Academy",
+   "date": "2026-12-01",
+   "tokens": [
+    "academy",
+    "agents",
+    "build",
+    "deploy",
+    "langchain",
+    "lesson",
+    "managed"
+   ],
+   "source": "youtube",
+   "summary_zh": "LangChain Academy 课程讲解 Managed Deep Agents 的生产环境架构，将 Agent 拆分为业务逻辑、编排与执行三部分，重点分析托管服务如何简化生产部署。",
+   "why_zh": "掌握 Agent 生产化架构设计，学习如何通过托管服务解耦业务逻辑与底层基础设施，提升 Agent 在高并发场景下的稳定性与可维护性。"
+  },
+  "https://github.com/khalilur14103026/crypto-accumulation-scanner": {
+   "title": "khalilur14103026/crypto-accumulation-scanner",
+   "date": "2026-12-01",
+   "tokens": [
+    "accumulation",
+    "crypto",
+    "khalilur14103026",
+    "scanner"
+   ],
+   "source": "github",
+   "summary_zh": "基于社区驱动的加密货币累积扫描工具，集成 Telegram 实时预警功能，用于监控市场交易数据并触发自动化通知。",
+   "why_zh": "涉及实时数据流处理与事件驱动架构，学习如何构建基于特定领域数据源的监控系统，以及如何集成第三方即时通讯 API 实现自动化预警。"
+  },
+  "https://github.com/Ndarrr07/pro-llm-api-hub": {
+   "title": "Ndarrr07/pro-llm-api-hub",
+   "date": "2026-12-01",
+   "tokens": [
+    "api",
+    "hub",
+    "llm",
+    "ndarrr07",
+    "pro"
+   ],
+   "source": "github",
+   "summary_zh": "Pro LLM API Hub 提供了一套结构化的 LLM 接口数据集，整理了各类大语言模型的 API 调用规范与接口特征。",
+   "why_zh": "掌握多模型 API 聚合与标准化管理，学习如何设计统一的接口抽象层，以降低在多模型切换或混合调用时的工程适配成本。"
+  },
+  "https://latent.space/p/canva/": {
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "date": "2026-12-01",
+   "tokens": [
+    "ai",
+    "canva",
+    "competes",
+    "era",
+    "evals",
+    "mcp",
+    "models"
+   ],
+   "source": "blog",
+   "summary_zh": "Canva AI 研究负责人分享 Craft 与 Brush 模型架构，探讨在复杂设计场景下如何通过模型规划、生成与编辑实现 AI 深度集成。",
+   "why_zh": "了解多模态 Agent 在垂直领域的落地实践，学习如何通过模型评估（Evals）与 MCP 协议构建可控的 AI 辅助设计工作流。"
+  },
+  "https://www.youtube.com/watch?v=qZ2tkItN5Us": {
+   "title": "My 2027 PLAN to Become KING of AGENTIC Engineering",
+   "date": "2026-12-01",
+   "tokens": [
+    "2027",
+    "agentic",
+    "become",
+    "engineering",
+    "king",
+    "my",
+    "plan"
+   ],
+   "source": "youtube",
+   "summary_zh": "探讨 2027 年 Agentic Engineering 的演进方向，强调从单一 Agent 开发转向大规模 Agent 系统构建与自动化扩展。",
+   "why_zh": "理解 Agent 系统从原型到生产规模化的工程挑战，学习如何构建具备高鲁棒性、可扩展性及自动化决策能力的 Agent 编排框架。"
+  },
+  "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/": {
+   "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+   "date": "2026-12-01",
+   "tokens": [
+    "ai",
+    "forgotten",
+    "hidden",
+    "just",
+    "models",
+    "stress",
+    "testing",
+    "unlearn"
+   ],
+   "source": "blog",
+   "summary_zh": "微软研究院通过压力测试揭示 AI 模型遗忘机制的局限性，发现常规遗忘测试易受提示词策略影响，存在信息恢复风险。",
+   "why_zh": "深入理解模型安全性与数据隐私合规，学习如何通过对抗性提示词测试评估模型遗忘的彻底性，提升对模型安全边界的认知。"
+  },
+  "https://www.youtube.com/watch?v=I2uKGtp57r8": {
+   "title": "How Anthropic Actually Uses Claude Code on Their Hardest Problems (Copy This)",
+   "date": "2026-12-01",
+   "tokens": [
+    "actually",
+    "anthropic",
+    "claude",
+    "code",
+    "copy",
+    "hardest",
+    "problems",
+    "their",
+    "uses"
+   ],
+   "source": "youtube",
+   "summary_zh": "Anthropic 利用 Claude Code 和 AI 软件工厂将核心基础设施从 Python 迁移至 Rust，通过自动化工具链处理大规模代码重构。",
+   "why_zh": "属于 AI 辅助工程领域，可学习如何构建 AI 软件工厂以实现跨语言重构，掌握 AI Agent 在复杂工程任务中的工作流编排。"
+  },
+  "https://openai.com/business/customer-stories/netomi-2026": {
+   "title": "Netomi unlocks the agentic web for the enterprise",
+   "date": "2026-12-01",
+   "tokens": [
+    "agentic",
+    "enterprise",
+    "netomi",
+    "unlocks",
+    "web"
+   ],
+   "source": "blog",
+   "summary_zh": "Netomi 推出 Agentic Digital Experience Studio，集成 OpenAI 前沿模型，为企业提供实时动态生成品牌数字体验的 Agent 解决方案。",
+   "why_zh": "属于 Agent 应用落地领域，可学习如何将大模型能力封装为企业级交互界面，掌握构建动态化、个性化用户体验的 Agent 设计模式。"
   }
  },
- "updated": "2026-11-29T16:40:49.974275+00:00"
+ "updated": "2026-11-30T20:44:33.141196+00:00"
 }
