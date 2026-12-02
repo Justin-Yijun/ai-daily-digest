@@ -1,0 +1,625 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02 13:19",
+ "source_count": {
+  "github": 67,
+  "youtube": 42,
+  "blog": 78,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {},
+ "failure_errors": {},
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 2,
+  "agnes": 1
+ },
+ "items": [
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "A Visual Guide to Agent Harnesses",
+   "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "dt": "2026-11-30T16:45:17+00:00",
+   "summary": "",
+   "extra": {
+    "points": 440,
+    "comments": 76,
+    "hn_link": "https://news.ycombinator.com/item?id=50702171"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.869,
+   "score": 10.453,
+   "tokens": [
+    "agent",
+    "guide",
+    "harnesses",
+    "visual"
+   ],
+   "flag": "new",
+   "summary_zh": "Agent Harness 是一种为 AI Agent 提供执行环境、监控与交互接口的框架，用于标准化 Agent 的任务调度与状态管理。",
+   "why_zh": "属于 Agent 系统架构设计技能点，学习如何解耦 Agent 逻辑与底层执行环境，实现可观测性与任务生命周期管理。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "link": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "dt": "2026-12-01T16:27:59+00:00",
+   "summary": "",
+   "extra": {
+    "points": 361,
+    "comments": 162,
+    "hn_link": "https://news.ycombinator.com/item?id=50717029"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.7,
+   "score": 6.048,
+   "tokens": [
+    "30",
+    "cache",
+    "claude",
+    "cost",
+    "gpt",
+    "minute",
+    "pauses",
+    "prompt",
+    "vs"
+   ],
+   "flag": "new",
+   "summary_zh": "对比 Claude 与 GPT 在 Prompt Cache 机制上的差异，分析不同缓存过期时间对长上下文任务中响应延迟与成本的影响。",
+   "why_zh": "属于 LLM 工程优化技能点，掌握如何根据不同模型的缓存策略优化长上下文推理成本，提升 Agent 交互响应效率。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+   "link": "https://huggingface.co/papers/2612.02084",
+   "dt": "2026-11-30T19:00:00+00:00",
+   "summary": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning a",
+   "extra": {
+    "upvotes": 12,
+    "arxiv": "https://arxiv.org/abs/2612.02084"
+   },
+   "skills": [
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 2.616,
+   "score": 5.439,
+   "tokens": [
+    "agentic",
+    "delegation",
+    "interaction",
+    "model",
+    "omni",
+    "sage",
+    "task"
+   ],
+   "flag": "new",
+   "summary_zh": "Sage-Interaction 提出一种全双工交互模型，通过异步后台执行机制实现 Agent 任务委派，支持实时对话与长时任务并行。",
+   "why_zh": "属于 Agent 异步架构设计技能点，学习如何处理长耗时任务与实时交互的并发冲突，提升复杂任务的执行鲁棒性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "AgnesAI-Labs/agnes-harness",
+   "link": "https://github.com/AgnesAI-Labs/agnes-harness",
+   "dt": "2026-09-22T17:18:54+00:00",
+   "summary": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
+   "extra": {
+    "stars": 3643,
+    "language": "TypeScript",
+    "topics": [],
+    "created": "2026-09-22",
+    "pushed": "2026-12-02"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.239,
+   "score": 4.956,
+   "tokens": [
+    "agnes",
+    "agnesai",
+    "harness",
+    "labs"
+   ],
+   "flag": "new",
+   "summary_zh": "Agnes Harness 是一个面向 Forward Deployed Engineering 的可插拔 Agent 执行框架，侧重于生产环境的信任与可靠性。",
+   "why_zh": "属于 Agent 生产环境部署技能点，学习如何构建模块化、可审计的 Agent 运行时，解决 Agent 在实际业务中的落地信任问题。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "ProxyVerse-15K: Scaling Editable 3D Proxies for Real Video through Harness Distillation",
+   "link": "https://huggingface.co/papers/2611.36315",
+   "dt": "2026-11-25T19:00:00+00:00",
+   "summary": "We introduce ProxyVerse-15K, which pairs 14,923 real-video clips (112.0 hours) across driving, outdoor walking and indoor egocentric domains with frame-aligned proxies, compact 4D scenes of typed primitives, posed object and human templates, and a camera path, renderable from new views and editable object by object. To build them at scale, we propose harness distillation: on a gold subset, whose proxies are verified against the video, a strong multimodal model performs human-guided recursive sel",
+   "extra": {
+    "upvotes": 5,
+    "arxiv": "https://arxiv.org/abs/2611.36315"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.453,
+   "score": 4.906,
+   "tokens": [
+    "15k",
+    "3d",
+    "distillation",
+    "editable",
+    "harness",
+    "proxies",
+    "proxyverse",
+    "real",
+    "scaling",
+    "through",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "ProxyVerse-15K 通过 Harness Distillation 技术，将 1.5 万段真实视频转化为可编辑的 3D 代理场景，实现视频内容的可控生成。",
+   "why_zh": "属于多模态生成与 3D 视觉技能点，学习如何利用蒸馏技术将复杂视频数据结构化，为 Agent 提供可交互的 3D 环境理解能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "JoasASantos/Offensive-Security-AI-Models",
+   "link": "https://github.com/JoasASantos/Offensive-Security-AI-Models",
+   "dt": "2026-09-27T20:36:30+00:00",
+   "summary": "Uncensored AI models or those fine-tuned for cybersecurity tasks.",
+   "extra": {
+    "stars": 891,
+    "language": "",
+    "topics": [],
+    "created": "2026-09-27",
+    "pushed": "2026-11-27"
+   },
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 0.918,
+   "score": 3.626,
+   "tokens": [
+    "ai",
+    "joasasantos",
+    "models",
+    "offensive",
+    "security"
+   ],
+   "flag": "new",
+   "summary_zh": "Offensive-Security-AI-Models 收集并整理了针对网络安全任务微调的无审查 AI 模型，用于安全评估与漏洞分析。",
+   "why_zh": "属于安全领域 AI 应用技能点，学习如何利用特定领域微调模型进行红队测试，理解模型安全边界与对抗性提示词工程。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "How to update an agent harness from traces, with a human in the loop",
+   "link": "https://www.youtube.com/shorts/EoBi4486d24",
+   "dt": "2026-12-01T15:33:38+00:00",
+   "summary": "Harrison Chase walks through how to improve an agent's harness: look at traces, identify issues, and make changes based on what you find. He explains why a human should review those changes, since they usually propagate to all users, and how LangSmith Engine automates part of the process by clustering issues, proposing fixes, opening PRs, and adding tests and eval data points. From Interrupt London.",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": ""
+   },
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 3.098,
+   "score": 3.098,
+   "tokens": [
+    "agent",
+    "harness",
+    "human",
+    "loop",
+    "traces",
+    "update"
+   ],
+   "flag": "new",
+   "summary_zh": "Harrison Chase 讲解通过 traces 迭代 agent harness，利用 LangSmith Engine 聚类问题、自动提案修复及生成测试用例",
+   "why_zh": "掌握 Agent 可观测性与闭环优化，学习从 traces 定位缺陷到自动化修复及评估数据生成的完整工程链路"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "fengyiqicoder/awesome-fable-5.2",
+   "link": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+   "dt": "2026-11-10T13:56:30+00:00",
+   "summary": "Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 276 live works (every link checked) + 163 video demos, each with a GIF preview and creator credit. Updated daily.",
+   "extra": {
+    "stars": 1753,
+    "language": "",
+    "topics": [
+     "ai-games",
+     "ai-generated",
+     "anthropic",
+     "awesome",
+     "awesome-list",
+     "browser-games"
+    ],
+    "created": "2026-11-10",
+    "pushed": "2026-12-02"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.06,
+   "tokens": [
+    "awesome",
+    "fable",
+    "fengyiqicoder"
+   ],
+   "flag": "new",
+   "summary_zh": "收录 276 个基于 Claude Fable 5.2 构建的可用 3D 世界、游戏及网页应用，附 GIF 预览与创作者信息，每日更新",
+   "why_zh": "拓展多模态 Agent 交互场景，学习如何构建可交互的 3D 内容生成管道及多模态 UI 集成最佳实践"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "Context Retrieval and Memory for Agents",
+   "link": "https://www.youtube.com/watch?v=lpfenT47boI",
+   "dt": "2026-12-01T17:01:29+00:00",
+   "summary": "A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file, so the agent keeps its context window for the work. Chapters: …",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "lpfenT47boI"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.892,
+   "score": 2.892,
+   "tokens": [
+    "agents",
+    "context",
+    "memory",
+    "retrieval"
+   ],
+   "flag": "new",
+   "summary_zh": "解析 Agent 检索失败类型及修复方案，展示 Deep Agents 通过分块读取大文件和卸载工具结果优化上下文记忆",
+   "why_zh": "掌握 Agent 上下文管理核心策略，学习文件分块、工具结果卸载等解决上下文窗口限制的具体工程实现"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "The Safety Net Behind the Conversation: LangSmith for Mental Health AI",
+   "link": "https://www.youtube.com/watch?v=egFi8ZWG3Sc",
+   "dt": "2026-12-01T14:33:31+00:00",
+   "summary": "Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don't agree on the right response. She walks through their system: experts define rubrics and test sets and give feedback in LangSmith annotation queues, prompt-level edge cases run as LangSmith experiments on datasets with custom evaluators t…",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "egFi8ZWG3Sc"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 2.892,
+   "score": 2.892,
+   "tokens": [
+    "ai",
+    "behind",
+    "conversation",
+    "health",
+    "langsmith",
+    "mental",
+    "net",
+    "safety"
+   ],
+   "flag": "new",
+   "summary_zh": "Spring Health 团队利用 LangSmith 构建心理健康 AI 安全网，由专家定义评分标准并在标注界面提供反馈以保障服务质量",
+   "why_zh": "学习高风险领域 AI 的可观测性与人工介入机制，掌握专家反馈闭环及评估集构建在 Agent 监控中的落地方法"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "IgorAherne/Spellcast3d",
+   "link": "https://github.com/IgorAherne/Spellcast3d",
+   "dt": "2026-11-25T00:49:15+00:00",
+   "summary": "Generate high-quality 3D assets. Fast \"image->3d->retopo->texture\" pipeline. For game devs with 8GB+ vram",
+   "extra": {
+    "stars": 247,
+    "language": "Python",
+    "topics": [
+     "3d",
+     "game-development",
+     "gamedev",
+     "games",
+     "generative-ai"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-02"
+   },
+   "skills": [],
+   "learn_score": 0.81,
+   "score": 2.748,
+   "tokens": [
+    "igoraherne",
+    "spellcast3d"
+   ],
+   "flag": "new",
+   "summary_zh": "Spellcast3d 提供高效 3D 资产生成管道，支持图像到 3D、重拓扑及纹理映射，适配 8GB 以上显存的开发环境",
+   "why_zh": "掌握多模态 3D 生成工程化流程，学习图像转 3D 资产及后续纹理处理的自动化管道设计以优化游戏开发效率"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+   "link": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+   "dt": "2026-12-01T16:09:13+00:00",
+   "summary": "Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval. The post Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.341,
+   "score": 2.341,
+   "tokens": [
+    "2b",
+    "ai",
+    "embed",
+    "embedder",
+    "mistral",
+    "multimodal",
+    "open",
+    "releases"
+   ],
+   "flag": "new",
+   "summary_zh": "Mistral AI 发布 1.24B 开源多模态嵌入模型 Clipstral，将图像、视频及多语言文本映射至 1024 维空间",
+   "why_zh": "掌握多模态嵌入模型选型与应用，学习利用轻量级开源模型实现跨模态检索及构建多模态向量索引的工程实践"
+  },
+  {
+   "source": "blog",
+   "source_label": "HuggingFace 博客",
+   "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+   "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+   "dt": "2026-12-01T15:50:26+00:00",
+   "summary": "",
+   "extra": {},
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "configuration",
+    "cuga",
+    "engineering",
+    "harness",
+    "taught",
+    "through",
+    "vakra"
+   ],
+   "flag": "new",
+   "summary_zh": "VAKRA 框架通过配置驱动工程化流程，将复杂的系统构建逻辑解耦，实现对 CUGA 系统的标准化管理与部署。",
+   "why_zh": "属于 MLOps 与系统架构设计。可复用做法是将业务逻辑配置化，通过声明式配置降低系统维护成本并提升工程化扩展性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "BAIR 伯克利 AI 博客",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+   "dt": "2026-12-02T01:00:00-08:00",
+   "summary": "We took 48 published CS papers, deleted each one's key contribution from its own repository, and asked frontier agents to write it back better than the authors did. The best agent pulls it off on 28 of them. The top three are within a point of each other. Paper · Leaderboard · Code · Runs on Hugging Face · Blog correspondence: lihanc@berkeley.edu FrontierCS 2: 48 tasks in 13 domains, each built from a published paper. TL;DR FrontierCS 2 is a benchmark of 48 open-ended R&D tasks across 13 CS doma…",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "authors",
+    "beat",
+    "delete",
+    "frontiercs",
+    "introducing",
+    "paper"
+   ],
+   "flag": "new",
+   "summary_zh": "FrontierCS 2 评测集通过移除 48 篇计算机科学论文的核心贡献代码，测试 AI Agent 补全并优化原始算法实现的能力。",
+   "why_zh": "属于 Agent 评估与代码生成领域。可复用做法是构建基于真实学术代码库的回归测试集，用于评估 Agent 在复杂工程任务中的逻辑推理与代码重构水平。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "w01fb0ss/PiBot",
+   "link": "https://github.com/w01fb0ss/PiBot",
+   "dt": "2026-11-21T06:54:24+00:00",
+   "summary": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
+   "extra": {
+    "stars": 787,
+    "language": "TypeScript",
+    "topics": [
+     "agent",
+     "ai-agent",
+     "ai-agents",
+     "ai-assistant",
+     "android",
+     "automation"
+    ],
+    "created": "2026-11-21",
+    "pushed": "2026-12-02"
+   },
+   "skills": [
+    "tool_mcp",
+    "multi_agent"
+   ],
+   "learn_score": 2.107,
+   "score": 8.209,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-01 推荐过",
+   "summary_zh": "PiBot 是一个支持 macOS、Windows、Linux 及 Android 的本地优先 AI 智能体框架，集成了多智能体群聊、计算机操作、浏览器控制及 MCP 协议。",
+   "why_zh": "属于端侧 Agent 开发，可学习如何构建跨平台本地 Agent 架构，以及如何集成 MCP 协议实现多工具协同。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/mydb",
+   "link": "https://github.com/yzsind/mydb",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 259,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "rag",
+     "rust"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-02"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.192,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-01 推荐过",
+   "summary_zh": "开源一款兼容 MySQL 的高性能 HTAP 数据库，内置原生 AI 检索功能，专为混合事务与分析负载及 AI Agent 应用设计。",
+   "why_zh": "AI 基础设施与数据工程。了解如何将向量检索与传统数据库架构深度集成，优化 Agent 在处理大规模结构化数据时的响应效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "XinaTian/MROffice",
+   "link": "https://github.com/XinaTian/MROffice",
+   "dt": "2026-11-10T17:54:07+00:00",
+   "summary": "MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
+   "extra": {
+    "stars": 4935,
+    "language": "TypeScript",
+    "topics": [
+     "ai",
+     "ai-agent",
+     "claude-code",
+     "codex",
+     "copilot",
+     "cursor"
+    ],
+    "created": "2026-11-10",
+    "pushed": "2026-12-01"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-01 推荐过",
+   "summary_zh": "MROffice 是一个开源 AI 办公套件，支持在浏览器中编辑 Word、Excel、PPT 及代码，并提供 MCP 服务供 Claude、ChatGPT 等 AI 模型直接操作文档。",
+   "why_zh": "掌握 MCP 协议在复杂应用场景的落地，学习如何通过 MCP 将 AI 能力集成到传统文档编辑工作流中，提升 Agent 对结构化数据的操控能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "jackulau/coding.sh",
+   "link": "https://github.com/jackulau/coding.sh",
+   "dt": "2026-11-07T02:57:14+00:00",
+   "summary": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+   "extra": {
+    "stars": 316,
+    "language": "TypeScript",
+    "topics": [
+     "agent-evals",
+     "agent-observability",
+     "ai-agents",
+     "claude-code",
+     "codex",
+     "coding-agents"
+    ],
+    "created": "2026-11-07",
+    "pushed": "2026-11-29"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.756,
+   "score": 6.145,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-01 推荐过",
+   "summary_zh": "coding.sh 提供一套本地优先的 AI Agent 可观测性与评估工具，支持监控 Claude Code、Cursor 等工具的执行轨迹与成本。",
+   "why_zh": "学习 Agent 开发中的监控与评估链路，掌握如何通过日志追踪和成本分析优化 Agent 的执行效率与鲁棒性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yanstd888/9routerx",
+   "link": "https://github.com/yanstd888/9routerx",
+   "dt": "2026-11-07T11:54:33+00:00",
+   "summary": "9RouterX (9R Next Go Generation): Single-binary Go AI router, LLM gateway & 20-40% token saver. Route Claude Code, Cursor & Codex across 394 providers, 28 OAuth & 248 free models (24 keyless) — OpenAI, Claude, Gemini, DeepSeek, Groq, Ollama & MCP.",
+   "extra": {
+    "stars": 291,
+    "language": "Go",
+    "topics": [
+     "9router",
+     "9routerx",
+     "ai-gateway",
+     "ai-proxy",
+     "ai-routing",
+     "api-gateway"
+    ],
+    "created": "2026-11-07",
+    "pushed": "2026-12-02"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.083,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-01 推荐过",
+   "summary_zh": "9RouterX 是一个 Go 语言编写的单二进制文件 LLM 网关，支持 155 个提供商、248 个模型，并具备 20-40% 的 Token 节省能力。",
+   "why_zh": "LLM 工程化部署技能点。可复用做法：学习如何构建高性能路由层以实现多模型负载均衡、Token 压缩及统一的 API 接口封装。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yijiejiang/kaogong-school",
+   "link": "https://github.com/yijiejiang/kaogong-school",
+   "dt": "2026-11-16T10:01:26+00:00",
+   "summary": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
+   "extra": {
+    "stars": 199,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "ai-tutor",
+     "civil-service-exam",
+     "deepseek",
+     "edtech",
+     "education"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-02"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.821,
+   "score": 6.007,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-01 推荐过",
+   "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
+   "why_zh": "多智能体协作与本地化部署。学习如何编排多个 Agent 完成复杂业务流程，并利用 RAG 技术处理特定领域的长文本知识库。"
+  }
+ ]
+}
