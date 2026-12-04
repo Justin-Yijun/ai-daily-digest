@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>2026-12-03 · AI 前沿日报</title>
-<meta name="description" content="2026-12-03 AI / LLM / Agent 前沿日报">
+<title>2026-12-05 · AI 前沿日报</title>
+<meta name="description" content="2026-12-05 AI / LLM / Agent 前沿日报">
 <link rel="stylesheet" href="style.css">
 <link rel="alternate" type="application/rss+xml" title="AI 前沿日报" href="https://aivulcan.de5.net/feed.xml">
 </head>
@@ -19,143 +19,143 @@
 </div>
 </div>
 <p class="desc">每天自动采集 GitHub / YouTube / 博客 / 论文 / Hacker News 上关于 AI、LLM、Agent、Harness 的前沿动态，生成中文摘要。</p>
-<div class="stats"><span>今日 <b>20</b> 条</span><span>源 <b>5</b> 个</span><span>累计 <b>60</b> 期</span></div><nav><a href="">最新</a><a href="archive">归档</a><a href="feed.xml">RSS</a><a href="about">关于</a></nav>
+<div class="stats"><span>今日 <b>20</b> 条</span><span>源 <b>5</b> 个</span><span>累计 <b>61</b> 期</span></div><nav><a href="">最新</a><a href="archive">归档</a><a href="feed.xml">RSS</a><a href="about">关于</a></nav>
 </header>
-<h1>2026-12-03 日报</h1>
-<p class="meta">生成时间 2026-12-03 17:44 (CST) ｜ 共 20 条（新增 14 · 重复/相似 6）</p>
-<p class="meta">源命中数：GitHub 66 · YouTube 41 · 博客 78 · 论文 18 · Hacker News 10</p>
+<h1>2026-12-05 日报</h1>
+<p class="meta">生成时间 2026-12-05 00:36 (CST) ｜ 共 20 条（新增 14 · 重复/相似 6）</p>
+<p class="meta">源命中数：GitHub 66 · YouTube 40 · 博客 77 · 论文 18 · Hacker News 10</p>
 <div class="warn"><strong>⚠️ 数据源访问异常</strong><p>本次运行中以下站点访问失败，对应内容可能缺失：</p><ul><li><code>export.arxiv.org</code> — 失败 1 次（HTTP 403 (Forbidden)）</li></ul></div>
 <h2>📌 今日精选 Top 6</h2>
-<article class="pick" data-src="paper">
-<h3><span class="num">01</span> <a href="https://arxiv.org/abs/2612.02466" target="_blank" rel="noopener">Dissociating word retrieval from semantic control in lesioned language models</a></h3>
-<p class="meta"><span class="tag src">arXiv cs.CL</span><span class="tag">论文</span><span class="date">12-03</span></p>
-<p class="sum">通过对 Qwen3-30B-A3B 模型进行受控损伤实验，区分了语言模型中词汇检索与语义控制功能的独立性，揭示了语义障碍的潜在机制。</p>
-<p class="why">为什么值得看：属于模型可解释性与鲁棒性领域，可复用做法是利用 Mixture-of-Experts 架构的模块化特性进行因果干预分析，评估模型内部功能解耦。</p>
+<article class="pick" data-src="github">
+<h3><span class="num">01</span> <a href="https://github.com/anandapurva55/agentic-claims-adjudication-aws" target="_blank" rel="noopener">anandapurva55/agentic-claims-adjudication-aws</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 160</span><span class="tag">Python</span><span class="tag">新建 2026-11-15</span><span class="date">11-15</span></p>
+<p class="sum">基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。</p>
+<p class="why">为什么值得看：多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。</p>
 </article>
 <article class="pick" data-src="github">
-<h3><span class="num">02</span> <a href="https://github.com/simplexai-labs/linger" target="_blank" rel="noopener">simplexai-labs/linger</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 5937</span><span class="tag">TypeScript</span><span class="tag">新建 2026-11-10</span><span class="date">11-10</span></p>
-<p class="sum">Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。</p>
-<p class="why">为什么值得看：属于端侧 AI 部署与 Agent 工程，可复用做法是针对消费级硬件进行模型压缩与推理优化，以实现低延迟、高隐私的 Agent 架构。</p>
-</article>
-<article class="pick" data-src="paper">
-<h3><span class="num">03</span> <a href="https://huggingface.co/papers/2612.04362" target="_blank" rel="noopener">EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments</a></h3>
-<p class="meta"><span class="tag src">HF Daily Papers</span><span class="tag">👍 38</span><span class="date">12-02</span></p>
-<p class="sum">EmbodiVerse 是一个大规模物理 AI 基准测试集，包含 143 种具身形态和 1000 项任务，旨在评估开放世界中的通用物理智能。</p>
-<p class="why">为什么值得看：属于具身智能与多模态评估，可复用做法是构建跨形态的泛化任务集，通过多样化场景验证 Agent 在未知环境下的适应能力。</p>
-</article>
-<article class="pick" data-src="paper">
-<h3><span class="num">04</span> <a href="https://arxiv.org/abs/2612.02673" target="_blank" rel="noopener">DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search</a></h3>
-<p class="meta"><span class="tag src">arXiv cs.CL</span><span class="tag">论文</span><span class="date">12-03</span></p>
-<p class="sum">DualBO 提出了一种结合多样性感知候选生成与语义行为耦合的贝叶斯优化方法，用于黑盒 Prompt 自动搜索与优化。</p>
-<p class="why">为什么值得看：属于 Prompt 工程与自动化优化，可复用做法是利用贝叶斯优化平衡搜索空间的探索与利用，解决传统反射式重写导致的局部最优问题。</p>
+<h3><span class="num">02</span> <a href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">wrong-nebula/forma</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 7139</span><span class="tag">Rust</span><span class="tag">新建 2026-12-02</span><span class="date">12-03</span></p>
+<p class="sum">基于 Rust 开发的轻量级无头 3D B-rep 建模引擎，提供 CLI 接口并支持 MCP 协议，专为 AI 智能体操作 3D 模型设计。</p>
+<p class="why">为什么值得看：智能体工具扩展。可学习如何利用 Rust 编写高性能底层工具，并通过 MCP 协议将 3D 建模能力暴露给 LLM 智能体。</p>
 </article>
 <article class="pick" data-src="hackernews">
-<h3><span class="num">05</span> <a href="https://draftmux.raine.dev/" target="_blank" rel="noopener">Show HN: A GUI for polishing the text your coding agent writes</a></h3>
-<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 229 分</span><span class="tag">💬 102</span><span class="date">12-01</span></p>
-<p class="sum">提供了一个用于润色编码 Agent 输出文本的图形用户界面，旨在提升 AI 生成代码文档与注释的可读性与专业度。</p>
-<p class="why">为什么值得看：属于 Agent 人机交互与工作流优化，可复用做法是构建 Human-in-the-loop 的中间层工具，通过 GUI 增强 Agent 输出内容的质量控制。</p>
+<h3><span class="num">03</span> <a href="https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/" target="_blank" rel="noopener">Agent harnesses need their eBPF</a></h3>
+<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 293 分</span><span class="tag">💬 89</span><span class="date">12-03</span></p>
+<p class="sum">探讨 AI 智能体架构需引入 eBPF 技术，通过内核级监控与拦截实现对智能体行为的实时审计、安全管控与性能追踪。</p>
+<p class="why">为什么值得看：系统安全与可观测性。可学习如何利用 eBPF 在操作系统层面监控智能体的系统调用，实现比应用层更底层的安全防护。</p>
 </article>
-<article class="pick" data-src="github">
-<h3><span class="num">06</span> <a href="https://github.com/PrivateInverter/ComfyUI" target="_blank" rel="noopener">PrivateInverter/ComfyUI</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 215</span><span class="tag">新建 2026-12-02</span><span class="date">12-03</span></p>
-<p class="sum">PrivateInverter 提供了基于 ComfyUI 的节点式 GUI 与 API 后端，支持在 Windows 本地构建图像、视频及音频处理流水线。</p>
-<p class="why">为什么值得看：属于生成式 AI 工作流编排，可复用做法是利用节点式图结构实现复杂多模态任务的模块化与可复现，适用于构建本地化 AI 生产环境。</p>
+<article class="pick" data-src="paper">
+<h3><span class="num">04</span> <a href="https://arxiv.org/abs/2612.04538" target="_blank" rel="noopener">BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents</a></h3>
+<p class="meta"><span class="tag src">arXiv cs.AI</span><span class="tag">论文</span><span class="date">12-04</span></p>
+<p class="sum">提出 BankGateBench 基准测试，评估银行领域智能体在处理支付、抵押等业务时，依据监管政策进行人工介入决策的能力。</p>
+<p class="why">为什么值得看：智能体合规性评估。可学习如何构建基于规则约束的评估集，以及如何设计智能体在复杂业务场景下的异常处理与升级机制。</p>
+</article>
+<article class="pick" data-src="paper">
+<h3><span class="num">05</span> <a href="https://arxiv.org/abs/2612.04464" target="_blank" rel="noopener">ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments</a></h3>
+<p class="meta"><span class="tag src">arXiv cs.AI</span><span class="tag">论文</span><span class="date">12-04</span></p>
+<p class="sum">发布 ORGWorld 基准测试，模拟真实公司环境，评估智能体在多任务并行、动态优先级调整及跨部门协作下的组织工作能力。</p>
+<p class="why">为什么值得看：智能体长期规划与协作。可学习如何设计多智能体协作环境，评估智能体在多约束条件下的任务调度与上下文管理能力。</p>
+</article>
+<article class="pick" data-src="hackernews">
+<h3><span class="num">06</span> <a href="https://drawsolve.com/blog/building-with-ai" target="_blank" rel="noopener">I quit big tech to build with AI</a></h3>
+<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 773 分</span><span class="tag">💬 402</span><span class="date">12-04</span></p>
+<p class="sum">利用编码智能体辅助构建第一性原理工程物理引擎，通过 LLM 推导符号残差方程，结合确定性求解器完成复杂数学计算。</p>
+<p class="why">为什么值得看：AI 辅助工程开发。可学习如何将 LLM 的推理能力与确定性数学求解器结合，实现复杂工程任务的自动化开发与验证。</p>
 </article>
 <h2>🐙 GitHub（2）</h2>
 <article class="item" data-src="github">
-<h3><a href="https://github.com/hydra-db/selfgraph" target="_blank" rel="noopener">hydra-db/selfgraph</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 267</span><span class="tag">Python</span><span class="tag">新建 2026-11-04</span><span class="date">11-04</span></p>
-<p class="sum">selfgraph 提供了一个支持版本控制的知识图谱构建与查询框架，兼容多种图数据库，旨在为 AI Agent 提供结构化记忆存储。</p>
-<p class="why">为什么值得看：属于 Agent 记忆管理技能点。可学习如何通过版本化设计解决 Agent 长期记忆的动态更新与回溯问题。</p>
+<h3><a href="https://github.com/wzc520pyfm/open-intelligent-ui" target="_blank" rel="noopener">wzc520pyfm/open-intelligent-ui</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 296</span><span class="tag">TypeScript</span><span class="tag">新建 2026-11-22</span><span class="date">11-22</span></p>
+<p class="sum">open-intelligent-ui 框架支持在无组件库的情况下，通过模型直接根据 UI SDK 和设计规范生成前端页面。</p>
+<p class="why">为什么值得看：属于 Generative UI 开发技能点，可复用做法包括将 UI 设计规范转化为 Prompt 上下文，实现模型驱动的动态页面构建。</p>
 </article>
 <article class="item" data-src="github">
-<h3><a href="https://github.com/phil-haderer/pxc" target="_blank" rel="noopener">phil-haderer/pxc</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 234</span><span class="tag">Python</span><span class="tag">新建 2026-11-17</span><span class="date">11-17</span></p>
-<p class="sum">pxc 是一个基于 ComfyUI 的本地图像处理工具，支持文生图、扩图、填充、擦除及超分，并将处理结果作为独立图层输出。</p>
-<p class="why">为什么值得看：属于本地化 AI 工作流集成技能点。可学习如何封装 ComfyUI API 实现复杂的图像编辑自动化流水线。</p>
+<h3><a href="https://github.com/lynote-ai/ai-tutor" target="_blank" rel="noopener">lynote-ai/ai-tutor</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 205</span><span class="tag">Python</span><span class="tag">新建 2026-11-16</span><span class="date">11-16</span></p>
+<p class="sum">ai-tutor 是一个自托管学习助手，能将笔记、PDF 和讲义转化为学习路径与测验，并强制模型仅基于引用内容进行教学。</p>
+<p class="why">为什么值得看：属于 RAG 应用开发技能点，可复用做法包括通过强制引用约束（Citation-based constraint）来降低模型幻觉，提升教学内容的准确性。</p>
 </article>
 <h2>📺 YouTube（3）</h2>
 <article class="item" data-src="youtube">
-<h3><a href="https://www.youtube.com/watch?v=q-bsIdmYrnM" target="_blank" rel="noopener">The Most Important LLM Optimization Nobody Talks About</a></h3>
-<p class="meta"><span class="tag src">YouTube · bycloud</span><span class="tag">视频</span><span class="date">12-02</span></p>
-<p class="sum">FlashAttention 1 到 4 的演进通过优化 GPU 内存访问模式，有效缓解了注意力机制计算中的内存瓶颈，显著提升了推理速度。</p>
-<p class="why">为什么值得看：属于 LLM 性能优化技能点。可学习如何通过底层算子优化提升硬件利用率，是处理长上下文任务的核心工程能力。</p>
+<h3><a href="https://www.youtube.com/watch?v=vajWLt7JWyc" target="_blank" rel="noopener">LangChain Academy New Course: Improving Agents with Evals</a></h3>
+<p class="meta"><span class="tag src">YouTube · LangChain</span><span class="tag">视频</span><span class="date">12-04</span></p>
+<p class="sum">LangChain Academy 发布 Agent 评估课程，重点讲解如何应对 Agent 输出的不确定性，通过构建系统化评估流程来衡量工具调用序列的正确性。</p>
+<p class="why">为什么值得看：属于 Agent 工程化评估技能点，可复用做法包括针对非确定性输出设计单元测试、构建基于任务逻辑的评估指标体系。</p>
 </article>
 <article class="item" data-src="youtube">
-<h3><a href="https://www.youtube.com/watch?v=KNaiEGPfzhc" target="_blank" rel="noopener">Your AI Prompts Should Feel a Little Delusional (Apparently)</a></h3>
-<p class="meta"><span class="tag src">YouTube · Cole Medin</span><span class="tag">视频</span><span class="date">12-03</span></p>
-<p class="sum">针对编码 Agent 的提示词工程，建议采用更具想象力或“妄想性”的指令，以引导模型在复杂任务中突破常规逻辑限制。</p>
-<p class="why">为什么值得看：属于 Prompt Engineering 技能点。可学习如何通过调整提示词的引导策略，提升 Agent 在代码生成任务中的创造力与解决复杂问题的能力。</p>
+<h3><a href="https://www.youtube.com/watch?v=ggIiousIwMo" target="_blank" rel="noopener">SambaNova - Optimizing Your Latency Budget</a></h3>
+<p class="meta"><span class="tag src">YouTube · Sam Witteveen</span><span class="tag">视频</span><span class="date">12-04</span></p>
+<p class="sum">SambaNova 探讨在有限延迟预算下优化 Agent 性能，通过 SambaCloud 演示了三种针对高吞吐推理场景的 Agent 架构模式。</p>
+<p class="why">为什么值得看：属于 Agent 性能优化技能点，可复用做法包括在推理延迟约束下平衡模型参数选择、任务拆解与多 Agent 协作策略。</p>
 </article>
 <article class="item" data-src="youtube">
-<h3><a href="https://www.youtube.com/watch?v=JlF6prIdOXU" target="_blank" rel="noopener">What 3,000 hours of AI coding looks like</a></h3>
-<p class="meta"><span class="tag src">YouTube · David Ondrej</span><span class="tag">视频</span><span class="date">12-01</span></p>
-<p class="sum">利用 Cloudroom 等云端 Agent 循环机制实现高频代码提交，通过构建自动化技能库提升 AI 辅助编程的工程化效率。</p>
-<p class="why">为什么值得看：考察 Agent 工作流优化，学习如何通过构建可复用的技能库 (Skill Library) 和自动化循环 (Agent Loops) 提升开发吞吐量。</p>
+<h3><a href="https://www.youtube.com/watch?v=la8wDFOcAbM" target="_blank" rel="noopener">Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2</a></h3>
+<p class="meta"><span class="tag src">YouTube · OpenAI</span><span class="tag">视频</span><span class="date">12-04</span></p>
+<p class="sum">ChatGPT Sites 通过集成数据库与文件存储功能，实现多用户间的数据同步与权限管理，支持构建具备协作能力的交互式应用。</p>
+<p class="why">为什么值得看：属于 Agent 应用开发与数据持久化。掌握如何利用 LLM 平台提供的内置存储能力实现状态管理，以及多用户场景下的权限控制逻辑。</p>
 </article>
 <h2>📝 博客（3）</h2>
 <article class="item" data-src="blog">
-<h3><a href="https://www.langchain.com/blog/fine-tuning-an-open-model-on-our-docs-agents-traces" target="_blank" rel="noopener">Fine-tuning an open model on our docs agent&#x27;s traces</a></h3>
-<p class="meta"><span class="tag src">LangChain 博客</span><span class="tag">文章</span><span class="date">12-03</span></p>
-<p class="sum">通过对 Chat LangChain 生产环境的交互轨迹进行微调，GLM 5.3 Flash 模型在保持接近 GPT-6.1 Sol 性能的同时，降低了 83% 的成本。</p>
-<p class="why">为什么值得看：属于模型微调与降本增效技能点。可学习如何利用生产环境的真实轨迹数据（Traces）进行有针对性的模型优化。</p>
+<h3><a href="https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/" target="_blank" rel="noopener">Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits</a></h3>
+<p class="meta"><span class="tag src">MarkTechPost</span><span class="tag">文章</span><span class="date">12-04</span></p>
+<p class="sum">MiniMax 发布 M4 模型，这是一款 2.74T 参数的 MoE 模型，支持 1M 上下文窗口，并采用 KV Cache 卸载至 SSD 的技术以降低部署成本。</p>
+<p class="why">为什么值得看：属于大模型架构与工程优化技能点，可复用做法包括利用 MoE 架构平衡计算开销与性能，以及通过 KV Cache 卸载优化长上下文推理。</p>
 </article>
 <article class="item" data-src="blog">
-<h3><a href="https://www.langchain.com/blog/evaluating-openwiki-with-wikibench" target="_blank" rel="noopener">Evaluating OpenWiki with WikiBench</a></h3>
-<p class="meta"><span class="tag src">LangChain 博客</span><span class="tag">文章</span><span class="date">12-03</span></p>
-<p class="sum">WikiBench 评估框架证实，将生成的 Wiki 文档与源代码结合，能有效提升编码 Agent 的任务表现并降低推理成本。</p>
-<p class="why">为什么值得看：属于 RAG 与评估体系技能点。可学习如何构建基准测试评估辅助文档对 Agent 性能的增益，优化检索增强生成的效果。</p>
+<h3><a href="https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/" target="_blank" rel="noopener">Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling</a></h3>
+<p class="meta"><span class="tag src">MarkTechPost</span><span class="tag">文章</span><span class="date">12-04</span></p>
+<p class="sum">Google 发布 MedGemma 2 医疗模型，包含 26B MoE 版本与支持端侧部署的 E4B 版本，并具备医疗场景下的工具调用能力。</p>
+<p class="why">为什么值得看：属于垂直领域模型应用技能点，可复用做法包括在医疗等高准确度需求场景下，通过 Tool Calling 增强模型处理复杂任务的可靠性。</p>
 </article>
 <article class="item" data-src="blog">
-<h3><a href="https://www.infoq.cn/article/YBiVbbKDeakkZug3Fyts?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">框架的灵活性：利用受控工具编排构建 MCP 服务器</a></h3>
-<p class="meta"><span class="tag src">InfoQ 中文 AI</span><span class="tag">文章</span><span class="date">12-04</span></p>
-<p class="sum">通过 MCP (Model Context Protocol) 框架构建受控工具编排服务器，实现 AI 模型与外部数据及工具的标准化连接与交互。</p>
-<p class="why">为什么值得看：掌握 Agent 架构中的协议标准化，学习如何通过 MCP 降低工具集成复杂度，提升多 Agent 系统间的互操作性。</p>
+<h3><a href="https://openai.com/index/how-we-measure-alignment" target="_blank" rel="noopener">How we measure alignment</a></h3>
+<p class="meta"><span class="tag src">OpenAI 官方博客</span><span class="tag">文章</span><span class="date">12-03</span></p>
+<p class="sum">OpenAI 通过静态评估、训练与部署阶段的监控以及对抗性审计三种维度，系统化构建 AI 对齐的度量框架，并分析了各方法的局限性。</p>
+<p class="why">为什么值得看：属于 AI 安全与对齐领域。学习如何设计多维度的评估指标体系，理解模型在生产环境中的鲁棒性监控与红队测试策略。</p>
 </article>
 <h2>🔁 重复 / 相似提醒（6）</h2>
 <blockquote><p>以下条目此前推荐过，或与历史条目高度相似，仅列出供参考。</p></blockquote>
 <article class="item" data-src="github">
 <h3><a href="https://github.com/yzsind/mydb" target="_blank" rel="noopener">yzsind/mydb</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 261</span><span class="tag">Rust</span><span class="tag">新建 2026-11-16</span><span class="date">11-17</span></p>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 266</span><span class="tag">Rust</span><span class="tag">新建 2026-11-16</span><span class="date">11-17</span></p>
 <p class="sum">开源一款兼容 MySQL 的高性能 HTAP 数据库，内置原生 AI 检索功能，专为混合事务与分析负载及 AI Agent 应用设计。</p>
 <p class="why">为什么值得看：AI 基础设施与数据工程。了解如何将向量检索与传统数据库架构深度集成，优化 Agent 在处理大规模结构化数据时的响应效率。</p>
-<p class="dup">🔁 已于 2026-12-02 推荐过</p>
+<p class="dup">🔁 已于 2026-12-03 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/simplexai-labs/linger" target="_blank" rel="noopener">simplexai-labs/linger</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 6082</span><span class="tag">TypeScript</span><span class="tag">新建 2026-11-10</span><span class="date">11-10</span></p>
+<p class="sum">Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。</p>
+<p class="why">为什么值得看：属于端侧 AI 部署与 Agent 工程，可复用做法是针对消费级硬件进行模型压缩与推理优化，以实现低延迟、高隐私的 Agent 架构。</p>
+<p class="dup">🔁 已于 2026-12-03 推荐过</p>
 </article>
 <article class="item" data-src="github">
 <h3><a href="https://github.com/jackulau/coding.sh" target="_blank" rel="noopener">jackulau/coding.sh</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 421</span><span class="tag">TypeScript</span><span class="tag">新建 2026-11-07</span><span class="date">11-07</span></p>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 423</span><span class="tag">TypeScript</span><span class="tag">新建 2026-11-07</span><span class="date">11-07</span></p>
 <p class="sum">coding.sh 提供一套本地优先的 AI Agent 可观测性与评估工具，支持监控 Claude Code、Cursor 等工具的执行轨迹与成本。</p>
 <p class="why">为什么值得看：学习 Agent 开发中的监控与评估链路，掌握如何通过日志追踪和成本分析优化 Agent 的执行效率与鲁棒性。</p>
-<p class="dup">🔁 已于 2026-12-02 推荐过</p>
-</article>
-<article class="item" data-src="hackernews">
-<h3><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache" target="_blank" rel="noopener">Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses</a></h3>
-<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 458 分</span><span class="tag">💬 203</span><span class="date">12-02</span></p>
-<p class="sum">对比 Claude 与 GPT 在 Prompt Cache 机制上的差异，分析不同缓存过期时间对长上下文任务中响应延迟与成本的影响。</p>
-<p class="why">为什么值得看：属于 LLM 工程优化技能点，掌握如何根据不同模型的缓存策略优化长上下文推理成本，提升 Agent 交互响应效率。</p>
-<p class="dup">🔁 已于 2026-12-02 推荐过</p>
+<p class="dup">🔁 已于 2026-12-03 推荐过</p>
 </article>
 <article class="item" data-src="github">
 <h3><a href="https://github.com/yanstd888/9routerx" target="_blank" rel="noopener">yanstd888/9routerx</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 297</span><span class="tag">Go</span><span class="tag">新建 2026-11-07</span><span class="date">11-07</span></p>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 302</span><span class="tag">Go</span><span class="tag">新建 2026-11-07</span><span class="date">11-07</span></p>
 <p class="sum">9RouterX 是一个 Go 语言编写的单二进制文件 LLM 网关，支持 155 个提供商、248 个模型，并具备 20-40% 的 Token 节省能力。</p>
 <p class="why">为什么值得看：LLM 工程化部署技能点。可复用做法：学习如何构建高性能路由层以实现多模型负载均衡、Token 压缩及统一的 API 接口封装。</p>
-<p class="dup">🔁 已于 2026-12-02 推荐过</p>
+<p class="dup">🔁 已于 2026-12-03 推荐过</p>
 </article>
 <article class="item" data-src="github">
 <h3><a href="https://github.com/yijiejiang/kaogong-school" target="_blank" rel="noopener">yijiejiang/kaogong-school</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 203</span><span class="tag">Python</span><span class="tag">新建 2026-11-16</span><span class="date">11-16</span></p>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 204</span><span class="tag">Python</span><span class="tag">新建 2026-11-16</span><span class="date">11-16</span></p>
 <p class="sum">构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。</p>
 <p class="why">为什么值得看：多智能体协作与本地化部署。学习如何编排多个 Agent 完成复杂业务流程，并利用 RAG 技术处理特定领域的长文本知识库。</p>
-<p class="dup">🔁 已于 2026-12-02 推荐过</p>
+<p class="dup">🔁 已于 2026-12-03 推荐过</p>
 </article>
 <article class="item" data-src="github">
 <h3><a href="https://github.com/mdiri-ai/SoduWork" target="_blank" rel="noopener">mdiri-ai/SoduWork</a></h3>
-<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 9713</span><span class="tag">JavaScript</span><span class="tag">新建 2026-10-29</span><span class="date">10-29</span></p>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 9946</span><span class="tag">JavaScript</span><span class="tag">新建 2026-10-29</span><span class="date">10-29</span></p>
 <p class="sum">SoduWork 是一个支持多 Agent 协作、多任务编排且可自托管的 AI 原生引擎，旨在为团队提供统一的 Agent 运行与管理基础设施。</p>
 <p class="why">为什么值得看：属于 Agent 编排与系统架构领域。可复用做法：学习如何设计多 Agent 协作的通信协议与任务调度机制，实现复杂业务流程的自动化闭环。</p>
-<p class="dup">🔁 已于 2026-11-29 推荐过</p>
+<p class="dup">🔁 已于 2026-12-03 推荐过</p>
 </article>
 <footer>
 <p>AI 前沿日报 · 由 GitHub Actions 每天 16:00 (CST) 自动生成 · 内容版权归原作者所有，链接均为原始出处</p>

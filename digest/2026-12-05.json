@@ -1,0 +1,639 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05 00:36",
+ "source_count": {
+  "github": 66,
+  "youtube": 40,
+  "blog": 77,
+  "paper": 18,
+  "hackernews": 10
+ },
+ "failures": {
+  "export.arxiv.org": 1
+ },
+ "failure_errors": {
+  "export.arxiv.org": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anandapurva55/agentic-claims-adjudication-aws",
+   "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+   "dt": "2026-11-15T09:32:06+00:00",
+   "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "extra": {
+    "stars": 160,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "amazon-bedrock",
+     "aws",
+     "aws-bedrock",
+     "aws-cdk",
+     "aws-s3"
+    ],
+    "created": "2026-11-15",
+    "pushed": "2026-12-03"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.809,
+   "score": 9.0,
+   "tokens": [
+    "adjudication",
+    "agentic",
+    "anandapurva55",
+    "aws",
+    "claims"
+   ],
+   "flag": "new",
+   "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+   "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/forma",
+   "link": "https://github.com/wrong-nebula/forma",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "extra": {
+    "stars": 7139,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 2.066,
+   "score": 8.264,
+   "tokens": [
+    "forma",
+    "nebula",
+    "wrong"
+   ],
+   "flag": "new",
+   "summary_zh": "基于 Rust 开发的轻量级无头 3D B-rep 建模引擎，提供 CLI 接口并支持 MCP 协议，专为 AI 智能体操作 3D 模型设计。",
+   "why_zh": "智能体工具扩展。可学习如何利用 Rust 编写高性能底层工具，并通过 MCP 协议将 3D 建模能力暴露给 LLM 智能体。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Agent harnesses need their eBPF",
+   "link": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+   "dt": "2026-12-03T03:55:54+00:00",
+   "summary": "",
+   "extra": {
+    "points": 293,
+    "comments": 89,
+    "hn_link": "https://news.ycombinator.com/item?id=50740535"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.295,
+   "score": 7.956,
+   "tokens": [
+    "agent",
+    "ebpf",
+    "harnesses",
+    "need",
+    "their"
+   ],
+   "flag": "new",
+   "summary_zh": "探讨 AI 智能体架构需引入 eBPF 技术，通过内核级监控与拦截实现对智能体行为的实时审计、安全管控与性能追踪。",
+   "why_zh": "系统安全与可观测性。可学习如何利用 eBPF 在操作系统层面监控智能体的系统调用，实现比应用层更底层的安全防护。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+   "link": "https://arxiv.org/abs/2612.04538",
+   "dt": "2026-12-04T00:00:00-05:00",
+   "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regulations, bank policies, requester authority, and account-specific facts. Existing benchmarks score compliance over whole tasks, focus on adversarial requests, or rely on labels from LLM annotators. They do not directly mea",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 3.729,
+   "score": 7.458,
+   "tokens": [
+    "agents",
+    "bankgatebench",
+    "banking",
+    "benchmark",
+    "escalation",
+    "grounded",
+    "human",
+    "regulation"
+   ],
+   "flag": "new",
+   "summary_zh": "提出 BankGateBench 基准测试，评估银行领域智能体在处理支付、抵押等业务时，依据监管政策进行人工介入决策的能力。",
+   "why_zh": "智能体合规性评估。可学习如何构建基于规则约束的评估集，以及如何设计智能体在复杂业务场景下的异常处理与升级机制。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "link": "https://arxiv.org/abs/2612.04464",
+   "dt": "2026-12-04T00:00:00-05:00",
+   "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company ",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.983,
+   "score": 5.966,
+   "tokens": [
+    "agents",
+    "ai",
+    "benchmarking",
+    "collaborative",
+    "company",
+    "coworkers",
+    "environments",
+    "orgworld",
+    "realistic"
+   ],
+   "flag": "new",
+   "summary_zh": "发布 ORGWorld 基准测试，模拟真实公司环境，评估智能体在多任务并行、动态优先级调整及跨部门协作下的组织工作能力。",
+   "why_zh": "智能体长期规划与协作。可学习如何设计多智能体协作环境，评估智能体在多约束条件下的任务调度与上下文管理能力。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "I quit big tech to build with AI",
+   "link": "https://drawsolve.com/blog/building-with-ai",
+   "dt": "2026-12-04T00:55:48+00:00",
+   "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking. Across 1,000+ sessions, ~300k LOC, and a test sui",
+   "extra": {
+    "points": 773,
+    "comments": 402,
+    "hn_link": "https://news.ycombinator.com/item?id=50754860"
+   },
+   "skills": [],
+   "learn_score": 1.35,
+   "score": 5.249,
+   "tokens": [
+    "ai",
+    "big",
+    "build",
+    "quit",
+    "tech"
+   ],
+   "flag": "new",
+   "summary_zh": "利用编码智能体辅助构建第一性原理工程物理引擎，通过 LLM 推导符号残差方程，结合确定性求解器完成复杂数学计算。",
+   "why_zh": "AI 辅助工程开发。可学习如何将 LLM 的推理能力与确定性数学求解器结合，实现复杂工程任务的自动化开发与验证。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "LangChain Academy New Course: Improving Agents with Evals",
+   "link": "https://www.youtube.com/watch?v=vajWLt7JWyc",
+   "dt": "2026-12-03T22:30:10+00:00",
+   "summary": "Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith. You'll start with the parts every eval is built from, then write code-based evaluators fo…",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "vajWLt7JWyc"
+   },
+   "skills": [
+    "eval_observability",
+    "system_design"
+   ],
+   "learn_score": 3.098,
+   "score": 3.098,
+   "tokens": [
+    "academy",
+    "agents",
+    "course",
+    "evals",
+    "improving",
+    "langchain"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain Academy 发布 Agent 评估课程，重点讲解如何应对 Agent 输出的不确定性，通过构建系统化评估流程来衡量工具调用序列的正确性。",
+   "why_zh": "属于 Agent 工程化评估技能点，可复用做法包括针对非确定性输出设计单元测试、构建基于任务逻辑的评估指标体系。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Sam Witteveen",
+   "title": "SambaNova - Optimizing Your Latency Budget",
+   "link": "https://www.youtube.com/watch?v=ggIiousIwMo",
+   "dt": "2026-12-04T14:00:38+00:00",
+   "summary": "This video is sponsored by SambaNova. Try SambaCloud: https://fandf.co/3VoDgzs Every agent has a latency budget In this video I look at how fast inference changes what you can fit inside that budget, and build three patterns on SambaCloud. SambaNova workshop at AI Engineer Sydney, Wed Dec 9 — Build a Multi-Agent Harness on SambaNova Cloud with GLM 5.3: https://fandf.co/4zYY6Ut 2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw Twitter: https://x.com/Sam_Witteveen 🕵️ Interested…",
+   "extra": {
+    "channel": "Sam Witteveen",
+    "video_id": "ggIiousIwMo"
+   },
+   "skills": [
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.892,
+   "score": 2.892,
+   "tokens": [
+    "budget",
+    "latency",
+    "optimizing",
+    "sambanova"
+   ],
+   "flag": "new",
+   "summary_zh": "SambaNova 探讨在有限延迟预算下优化 Agent 性能，通过 SambaCloud 演示了三种针对高吞吐推理场景的 Agent 架构模式。",
+   "why_zh": "属于 Agent 性能优化技能点，可复用做法包括在推理延迟约束下平衡模型参数选择、任务拆解与多 Agent 协作策略。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits",
+   "link": "https://www.marktechpost.com/2026/12/03/minimax-m4-open-weight-2-74t-moe-model/",
+   "dt": "2026-12-04T05:28:03+00:00",
+   "summary": "MiniMax released M4, a 2.74T-parameter open-weight MoE model with 66B active parameters and a 1M-token context. It offloads KV cache to SSDs, costs $0.80/$3.10 per 1M tokens, and leads open-weight peers on 27 of 30 benchmarks. The post Meet MiniMax M4: A 2.74T Open-Weight MoE Model Built for Chip Limits appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "eval_observability",
+    "training_serving",
+    "llm_fundamentals"
+   ],
+   "learn_score": 2.731,
+   "score": 2.731,
+   "tokens": [
+    "74t",
+    "built",
+    "chip",
+    "limits",
+    "m4",
+    "meet",
+    "minimax",
+    "model",
+    "moe",
+    "open",
+    "weight"
+   ],
+   "flag": "new",
+   "summary_zh": "MiniMax 发布 M4 模型，这是一款 2.74T 参数的 MoE 模型，支持 1M 上下文窗口，并采用 KV Cache 卸载至 SSD 的技术以降低部署成本。",
+   "why_zh": "属于大模型架构与工程优化技能点，可复用做法包括利用 MoE 架构平衡计算开销与性能，以及通过 KV Cache 卸载优化长上下文推理。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wzc520pyfm/open-intelligent-ui",
+   "link": "https://github.com/wzc520pyfm/open-intelligent-ui",
+   "dt": "2026-11-22T06:22:10+00:00",
+   "summary": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+   "extra": {
+    "stars": 296,
+    "language": "TypeScript",
+    "topics": [
+     "ag-ui",
+     "agent",
+     "ai",
+     "designmd",
+     "generative-ai",
+     "genui"
+    ],
+    "created": "2026-11-22",
+    "pushed": "2026-11-30"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 2.656,
+   "tokens": [
+    "intelligent",
+    "open",
+    "ui",
+    "wzc520pyfm"
+   ],
+   "flag": "new",
+   "summary_zh": "open-intelligent-ui 框架支持在无组件库的情况下，通过模型直接根据 UI SDK 和设计规范生成前端页面。",
+   "why_zh": "属于 Generative UI 开发技能点，可复用做法包括将 UI 设计规范转化为 Prompt 上下文，实现模型驱动的动态页面构建。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "lynote-ai/ai-tutor",
+   "link": "https://github.com/lynote-ai/ai-tutor",
+   "dt": "2026-11-16T06:47:44+00:00",
+   "summary": "Self-hosted AI tutor and learning assistant for self-study, e-learning, and exam prep. Turn study notes, PDFs, and lecture notes into a chapter learning path and a quiz. It only teaches a sentence it can quote. Bring your own model key.",
+   "extra": {
+    "stars": 205,
+    "language": "Python",
+    "topics": [
+     "ai-learning",
+     "ai-notes",
+     "ai-tutor",
+     "e-learning",
+     "edtech",
+     "exam-prep"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-11-30"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 2.533,
+   "tokens": [
+    "ai",
+    "lynote",
+    "tutor"
+   ],
+   "flag": "new",
+   "summary_zh": "ai-tutor 是一个自托管学习助手，能将笔记、PDF 和讲义转化为学习路径与测验，并强制模型仅基于引用内容进行教学。",
+   "why_zh": "属于 RAG 应用开发技能点，可复用做法包括通过强制引用约束（Citation-based constraint）来降低模型幻觉，提升教学内容的准确性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
+   "link": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
+   "dt": "2026-12-04T08:17:08+00:00",
+   "summary": "Google released MedGemma 2, an open-weight medical model built on Gemma 4. The 26B MoE scores 86.3 on MedAgentBench, while the E4B version runs offline on phones, tablets, and laptops. The post Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "tool_mcp",
+    "llm_fundamentals"
+   ],
+   "learn_score": 2.341,
+   "score": 2.341,
+   "tokens": [
+    "ai",
+    "calling",
+    "google",
+    "medgemma",
+    "medical",
+    "model",
+    "open",
+    "releases",
+    "tool"
+   ],
+   "flag": "new",
+   "summary_zh": "Google 发布 MedGemma 2 医疗模型，包含 26B MoE 版本与支持端侧部署的 E4B 版本，并具备医疗场景下的工具调用能力。",
+   "why_zh": "属于垂直领域模型应用技能点，可复用做法包括在医疗等高准确度需求场景下，通过 Tool Calling 增强模型处理复杂任务的可靠性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "OpenAI 官方博客",
+   "title": "How we measure alignment",
+   "link": "https://openai.com/index/how-we-measure-alignment",
+   "dt": "2026-12-03T12:00:00+00:00",
+   "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "alignment",
+    "measure",
+    "we"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 通过静态评估、训练与部署阶段的监控以及对抗性审计三种维度，系统化构建 AI 对齐的度量框架，并分析了各方法的局限性。",
+   "why_zh": "属于 AI 安全与对齐领域。学习如何设计多维度的评估指标体系，理解模型在生产环境中的鲁棒性监控与红队测试策略。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "Build Sites others can use | Getting Started with ChatGPT Sites · Ep. 2",
+   "link": "https://www.youtube.com/watch?v=la8wDFOcAbM",
+   "dt": "2026-12-04T07:00:38+00:00",
+   "summary": "If you tick tomatoes off the shopping list on your phone, how does the rest of your family see the change? We’ll use a meal planner to show you how a Site stores the list and keeps it up to date for everyone. We also walk through how to choose who can use your Site and who can edit it. 00:00 A game and a shared shopping list 00:40 Collecting design requests 00:57 Database and file storage 01:25 Sign in with ChatGPT 01:54 Sharing on a personal plan 02:51 Workspace viewers and editors",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "la8wDFOcAbM"
+   },
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 1.913,
+   "score": 1.913,
+   "tokens": [
+    "build",
+    "chatgpt",
+    "ep",
+    "getting",
+    "others",
+    "sites",
+    "started",
+    "use"
+   ],
+   "flag": "new",
+   "summary_zh": "ChatGPT Sites 通过集成数据库与文件存储功能，实现多用户间的数据同步与权限管理，支持构建具备协作能力的交互式应用。",
+   "why_zh": "属于 Agent 应用开发与数据持久化。掌握如何利用 LLM 平台提供的内置存储能力实现状态管理，以及多用户场景下的权限控制逻辑。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/mydb",
+   "link": "https://github.com/yzsind/mydb",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 266,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "rag",
+     "rust"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.216,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-03 推荐过",
+   "summary_zh": "开源一款兼容 MySQL 的高性能 HTAP 数据库，内置原生 AI 检索功能，专为混合事务与分析负载及 AI Agent 应用设计。",
+   "why_zh": "AI 基础设施与数据工程。了解如何将向量检索与传统数据库架构深度集成，优化 Agent 在处理大规模结构化数据时的响应效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "simplexai-labs/linger",
+   "link": "https://github.com/simplexai-labs/linger",
+   "dt": "2026-11-10T03:50:38+00:00",
+   "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+   "extra": {
+    "stars": 6082,
+    "language": "TypeScript",
+    "topics": [
+     "agent-teams",
+     "ai-agent",
+     "desktop-app",
+     "local-ai",
+     "local-llm",
+     "mcp"
+    ],
+    "created": "2026-11-10",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-03 推荐过",
+   "summary_zh": "Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。",
+   "why_zh": "属于端侧 AI 部署与 Agent 工程，可复用做法是针对消费级硬件进行模型压缩与推理优化，以实现低延迟、高隐私的 Agent 架构。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "jackulau/coding.sh",
+   "link": "https://github.com/jackulau/coding.sh",
+   "dt": "2026-11-07T02:57:14+00:00",
+   "summary": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+   "extra": {
+    "stars": 423,
+    "language": "TypeScript",
+    "topics": [
+     "agent-evals",
+     "agent-observability",
+     "ai-agents",
+     "claude-code",
+     "codex",
+     "coding-agents"
+    ],
+    "created": "2026-11-07",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.756,
+   "score": 6.368,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-03 推荐过",
+   "summary_zh": "coding.sh 提供一套本地优先的 AI Agent 可观测性与评估工具，支持监控 Claude Code、Cursor 等工具的执行轨迹与成本。",
+   "why_zh": "学习 Agent 开发中的监控与评估链路，掌握如何通过日志追踪和成本分析优化 Agent 的执行效率与鲁棒性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yanstd888/9routerx",
+   "link": "https://github.com/yanstd888/9routerx",
+   "dt": "2026-11-07T11:54:33+00:00",
+   "summary": "9RouterX (9R Next Go Generation): Single-binary Go AI router, LLM gateway & 20-40% token saver. Route Claude Code, Cursor & Codex across 394 providers, 28 OAuth & 248 free models (24 keyless) — OpenAI, Claude, Gemini, DeepSeek, Groq, Ollama & MCP.",
+   "extra": {
+    "stars": 302,
+    "language": "Go",
+    "topics": [
+     "9router",
+     "9routerx",
+     "ai-gateway",
+     "ai-proxy",
+     "ai-routing",
+     "api-gateway"
+    ],
+    "created": "2026-11-07",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.111,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-03 推荐过",
+   "summary_zh": "9RouterX 是一个 Go 语言编写的单二进制文件 LLM 网关，支持 155 个提供商、248 个模型，并具备 20-40% 的 Token 节省能力。",
+   "why_zh": "LLM 工程化部署技能点。可复用做法：学习如何构建高性能路由层以实现多模型负载均衡、Token 压缩及统一的 API 接口封装。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yijiejiang/kaogong-school",
+   "link": "https://github.com/yijiejiang/kaogong-school",
+   "dt": "2026-11-16T10:01:26+00:00",
+   "summary": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
+   "extra": {
+    "stars": 204,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "ai-tutor",
+     "civil-service-exam",
+     "deepseek",
+     "edtech",
+     "education"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.821,
+   "score": 6.027,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-03 推荐过",
+   "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
+   "why_zh": "多智能体协作与本地化部署。学习如何编排多个 Agent 完成复杂业务流程，并利用 RAG 技术处理特定领域的长文本知识库。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mdiri-ai/SoduWork",
+   "link": "https://github.com/mdiri-ai/SoduWork",
+   "dt": "2026-10-29T02:43:14+00:00",
+   "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+   "extra": {
+    "stars": 9946,
+    "language": "JavaScript",
+    "topics": [
+     "agent-harness",
+     "agent-orchestration",
+     "agent-workflows",
+     "ai-agents",
+     "ai-workflows",
+     "anti-slop"
+    ],
+    "created": "2026-10-29",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.487,
+   "score": 5.948,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-03 推荐过",
+   "summary_zh": "SoduWork 是一个支持多 Agent 协作、多任务编排且可自托管的 AI 原生引擎，旨在为团队提供统一的 Agent 运行与管理基础设施。",
+   "why_zh": "属于 Agent 编排与系统架构领域。可复用做法：学习如何设计多 Agent 协作的通信协议与任务调度机制，实现复杂业务流程的自动化闭环。"
+  }
+ ]
+}
