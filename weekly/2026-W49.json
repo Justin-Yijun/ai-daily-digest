@@ -1,0 +1,760 @@
+{
+ "week": "2026-W49",
+ "start": "2026-11-30",
+ "end": "2026-12-06",
+ "generated": "2026-12-06 00:47",
+ "groups": [
+  {
+   "skill": "prompt_context",
+   "label": "提示 / 上下文工程",
+   "items": [
+    {
+     "source": "youtube",
+     "source_label": "YouTube · LangChain",
+     "title": "The Safety Net Behind the Conversation: LangSmith for Mental Health AI",
+     "link": "https://www.youtube.com/watch?v=egFi8ZWG3Sc",
+     "dt": "2026-12-01T14:33:31+00:00",
+     "summary": "Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don't agree on the right response. She walks through their system: experts define rubrics and test sets and give feedback in LangSmith annotation queues, prompt-level edge cases run as LangSmith experiments on datasets with custom evaluators t…",
+     "extra": {
+      "channel": "LangChain",
+      "video_id": "egFi8ZWG3Sc"
+     },
+     "skills": [
+      "prompt_context",
+      "eval_observability",
+      "training_serving"
+     ],
+     "learn_score": 2.892,
+     "score": 2.892,
+     "tokens": [
+      "ai",
+      "behind",
+      "conversation",
+      "health",
+      "langsmith",
+      "mental",
+      "net",
+      "safety"
+     ],
+     "flag": "new",
+     "summary_zh": "Spring Health 团队利用 LangSmith 构建心理健康 AI 安全网，由专家定义评分标准并在标注界面提供反馈以保障服务质量",
+     "why_zh": "学习高风险领域 AI 的可观测性与人工介入机制，掌握专家反馈闭环及评估集构建在 Agent 监控中的落地方法"
+    },
+    {
+     "source": "paper",
+     "source_label": "HF Daily Papers",
+     "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+     "link": "https://huggingface.co/papers/2611.37090",
+     "dt": "2026-11-26T19:00:00+00:00",
+     "summary": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting template by at most 4.6 points and falls below it in three of six settings. We argue that what is missing is not more test-time reasoning but better communication with the VDM: the ",
+     "extra": {
+      "upvotes": 0,
+      "arxiv": "https://arxiv.org/abs/2611.37090"
+     },
+     "skills": [
+      "prompt_context",
+      "agent_architecture",
+      "eval_observability"
+     ],
+     "learn_score": 2.747,
+     "score": 5.494,
+     "tokens": [
+      "evolving",
+      "faithful",
+      "fantasyevo",
+      "generation",
+      "harnesses",
+      "physically",
+      "self",
+      "video"
+     ],
+     "flag": "new",
+     "summary_zh": "FantasyEvo 提出一种视频生成自进化框架，通过推理 Agent 动态重写 Prompt，解决视频扩散模型（VDM）在物理规律一致性上的缺陷。",
+     "why_zh": "属于 Agent 增强生成领域，可学习如何通过 Agent 闭环反馈机制优化 Prompt，从而弥补基础生成模型在特定约束（如物理定律）下的表现。"
+    }
+   ]
+  },
+  {
+   "skill": "rag",
+   "label": "RAG 检索增强",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.CL",
+     "title": "Dissociating word retrieval from semantic control in lesioned language models",
+     "link": "https://arxiv.org/abs/2612.02466",
+     "dt": "2026-12-03T00:00:00-05:00",
+     "summary": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507), a simulated patient with known damage. Removing seven experts and one attention head",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "rag",
+      "eval_observability",
+      "llm_fundamentals"
+     ],
+     "learn_score": 4.177,
+     "score": 8.354,
+     "tokens": [
+      "control",
+      "dissociating",
+      "language",
+      "lesioned",
+      "models",
+      "retrieval",
+      "semantic",
+      "word"
+     ],
+     "flag": "new",
+     "summary_zh": "通过对 Qwen3-30B-A3B 模型进行受控损伤实验，区分了语言模型中词汇检索与语义控制功能的独立性，揭示了语义障碍的潜在机制。",
+     "why_zh": "属于模型可解释性与鲁棒性领域，可复用做法是利用 Mixture-of-Experts 架构的模块化特性进行因果干预分析，评估模型内部功能解耦。"
+    },
+    {
+     "source": "youtube",
+     "source_label": "YouTube · LangChain",
+     "title": "Context Retrieval and Memory for Agents",
+     "link": "https://www.youtube.com/watch?v=lpfenT47boI",
+     "dt": "2026-12-01T17:01:29+00:00",
+     "summary": "A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file, so the agent keeps its context window for the work. Chapters: …",
+     "extra": {
+      "channel": "LangChain",
+      "video_id": "lpfenT47boI"
+     },
+     "skills": [
+      "rag",
+      "agent_architecture",
+      "eval_observability"
+     ],
+     "learn_score": 2.892,
+     "score": 2.892,
+     "tokens": [
+      "agents",
+      "context",
+      "memory",
+      "retrieval"
+     ],
+     "flag": "new",
+     "summary_zh": "解析 Agent 检索失败类型及修复方案，展示 Deep Agents 通过分块读取大文件和卸载工具结果优化上下文记忆",
+     "why_zh": "掌握 Agent 上下文管理核心策略，学习文件分块、工具结果卸载等解决上下文窗口限制的具体工程实现"
+    },
+    {
+     "source": "github",
+     "source_label": "GitHub",
+     "title": "anandapurva55/agentic-claims-adjudication-aws",
+     "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+     "dt": "2026-11-15T09:32:06+00:00",
+     "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+     "extra": {
+      "stars": 160,
+      "language": "Python",
+      "topics": [
+       "agentic-ai",
+       "amazon-bedrock",
+       "aws",
+       "aws-bedrock",
+       "aws-cdk",
+       "aws-s3"
+      ],
+      "created": "2026-11-15",
+      "pushed": "2026-12-03"
+     },
+     "skills": [
+      "rag",
+      "tool_mcp",
+      "agent_architecture",
+      "multi_agent",
+      "training_serving"
+     ],
+     "learn_score": 2.809,
+     "score": 9.0,
+     "tokens": [
+      "adjudication",
+      "agentic",
+      "anandapurva55",
+      "aws",
+      "claims"
+     ],
+     "flag": "new",
+     "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+     "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+    }
+   ]
+  },
+  {
+   "skill": "agent_architecture",
+   "label": "Agent 架构与循环",
+   "items": [
+    {
+     "source": "youtube",
+     "source_label": "YouTube · LangChain",
+     "title": "How to Build and Deploy with Managed Agents | Lesson 1 | LangChain Academy",
+     "link": "https://www.youtube.com/watch?v=BZt_s9OpsB0",
+     "dt": "2026-11-30T19:24:36+00:00",
+     "summary": "Lesson 1 of Building and Deploying Managed Agents, a free LangChain Academy course. Libraries like Deep Agents get you from an idea to a working agent quickly, and the harder questions start when that agent has to run in production for real users. This overview splits a production agent into three parts and shows which two of them Managed Deep Agents handles for you. You write the business logic, the part that makes the agent yours, such as its instructions and tools. The Deep Agents harness and…",
+     "extra": {
+      "channel": "LangChain",
+      "video_id": "BZt_s9OpsB0"
+     },
+     "skills": [
+      "agent_architecture",
+      "system_design"
+     ],
+     "learn_score": 3.098,
+     "score": 3.098,
+     "tokens": [
+      "academy",
+      "agents",
+      "build",
+      "deploy",
+      "langchain",
+      "lesson",
+      "managed"
+     ],
+     "flag": "new",
+     "summary_zh": "LangChain Academy 课程讲解 Managed Deep Agents 的生产环境架构，将 Agent 拆分为业务逻辑、编排与执行三部分，重点分析托管服务如何简化生产部署。",
+     "why_zh": "掌握 Agent 生产化架构设计，学习如何通过托管服务解耦业务逻辑与底层基础设施，提升 Agent 在高并发场景下的稳定性与可维护性。"
+    },
+    {
+     "source": "youtube",
+     "source_label": "YouTube · LangChain",
+     "title": "How to update an agent harness from traces, with a human in the loop",
+     "link": "https://www.youtube.com/shorts/EoBi4486d24",
+     "dt": "2026-12-01T15:33:38+00:00",
+     "summary": "Harrison Chase walks through how to improve an agent's harness: look at traces, identify issues, and make changes based on what you find. He explains why a human should review those changes, since they usually propagate to all users, and how LangSmith Engine automates part of the process by clustering issues, proposing fixes, opening PRs, and adding tests and eval data points. From Interrupt London.",
+     "extra": {
+      "channel": "LangChain",
+      "video_id": ""
+     },
+     "skills": [
+      "agent_architecture",
+      "eval_observability"
+     ],
+     "learn_score": 3.098,
+     "score": 3.098,
+     "tokens": [
+      "agent",
+      "harness",
+      "human",
+      "loop",
+      "traces",
+      "update"
+     ],
+     "flag": "new",
+     "summary_zh": "Harrison Chase 讲解通过 traces 迭代 agent harness，利用 LangSmith Engine 聚类问题、自动提案修复及生成测试用例",
+     "why_zh": "掌握 Agent 可观测性与闭环优化，学习从 traces 定位缺陷到自动化修复及评估数据生成的完整工程链路"
+    },
+    {
+     "source": "youtube",
+     "source_label": "YouTube · Sam Witteveen",
+     "title": "SambaNova - Optimizing Your Latency Budget",
+     "link": "https://www.youtube.com/watch?v=ggIiousIwMo",
+     "dt": "2026-12-04T14:00:38+00:00",
+     "summary": "This video is sponsored by SambaNova. Try SambaCloud: https://fandf.co/3VoDgzs Every agent has a latency budget In this video I look at how fast inference changes what you can fit inside that budget, and build three patterns on SambaCloud. SambaNova workshop at AI Engineer Sydney, Wed Dec 9 — Build a Multi-Agent Harness on SambaNova Cloud with GLM 5.3: https://fandf.co/4zYY6Ut 2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw Twitter: https://x.com/Sam_Witteveen 🕵️ Interested…",
+     "extra": {
+      "channel": "Sam Witteveen",
+      "video_id": "ggIiousIwMo"
+     },
+     "skills": [
+      "agent_architecture",
+      "multi_agent",
+      "training_serving"
+     ],
+     "learn_score": 2.892,
+     "score": 2.892,
+     "tokens": [
+      "budget",
+      "latency",
+      "optimizing",
+      "sambanova"
+     ],
+     "flag": "new",
+     "summary_zh": "SambaNova 探讨在有限延迟预算下优化 Agent 性能，通过 SambaCloud 演示了三种针对高吞吐推理场景的 Agent 架构模式。",
+     "why_zh": "属于 Agent 性能优化技能点，可复用做法包括在推理延迟约束下平衡模型参数选择、任务拆解与多 Agent 协作策略。"
+    },
+    {
+     "source": "hackernews",
+     "source_label": "Hacker News",
+     "title": "A Visual Guide to Agent Harnesses",
+     "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+     "dt": "2026-11-30T16:45:17+00:00",
+     "summary": "",
+     "extra": {
+      "points": 440,
+      "comments": 76,
+      "hn_link": "https://news.ycombinator.com/item?id=50702171"
+     },
+     "skills": [
+      "agent_architecture"
+     ],
+     "learn_score": 2.869,
+     "score": 10.453,
+     "tokens": [
+      "agent",
+      "guide",
+      "harnesses",
+      "visual"
+     ],
+     "flag": "new",
+     "summary_zh": "Agent Harness 是一种为 AI Agent 提供执行环境、监控与交互接口的框架，用于标准化 Agent 的任务调度与状态管理。",
+     "why_zh": "属于 Agent 系统架构设计技能点，学习如何解耦 Agent 逻辑与底层执行环境，实现可观测性与任务生命周期管理。"
+    }
+   ]
+  },
+  {
+   "skill": "eval_observability",
+   "label": "评测与可观测",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+     "link": "https://arxiv.org/abs/2612.04538",
+     "dt": "2026-12-04T00:00:00-05:00",
+     "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regulations, bank policies, requester authority, and account-specific facts. Existing benchmarks score compliance over whole tasks, focus on adversarial requests, or rely on labels from LLM annotators. They do not directly mea",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "eval_observability"
+     ],
+     "learn_score": 3.729,
+     "score": 7.458,
+     "tokens": [
+      "agents",
+      "bankgatebench",
+      "banking",
+      "benchmark",
+      "escalation",
+      "grounded",
+      "human",
+      "regulation"
+     ],
+     "flag": "new",
+     "summary_zh": "提出 BankGateBench 基准测试，评估银行领域智能体在处理支付、抵押等业务时，依据监管政策进行人工介入决策的能力。",
+     "why_zh": "智能体合规性评估。可学习如何构建基于规则约束的评估集，以及如何设计智能体在复杂业务场景下的异常处理与升级机制。"
+    },
+    {
+     "source": "youtube",
+     "source_label": "YouTube · LangChain",
+     "title": "LangChain Academy New Course: Improving Agents with Evals",
+     "link": "https://www.youtube.com/watch?v=vajWLt7JWyc",
+     "dt": "2026-12-03T22:30:10+00:00",
+     "summary": "Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith. You'll start with the parts every eval is built from, then write code-based evaluators fo…",
+     "extra": {
+      "channel": "LangChain",
+      "video_id": "vajWLt7JWyc"
+     },
+     "skills": [
+      "eval_observability",
+      "system_design"
+     ],
+     "learn_score": 3.098,
+     "score": 3.098,
+     "tokens": [
+      "academy",
+      "agents",
+      "course",
+      "evals",
+      "improving",
+      "langchain"
+     ],
+     "flag": "new",
+     "summary_zh": "LangChain Academy 发布 Agent 评估课程，重点讲解如何应对 Agent 输出的不确定性，通过构建系统化评估流程来衡量工具调用序列的正确性。",
+     "why_zh": "属于 Agent 工程化评估技能点，可复用做法包括针对非确定性输出设计单元测试、构建基于任务逻辑的评估指标体系。"
+    },
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+     "link": "https://arxiv.org/abs/2612.04464",
+     "dt": "2026-12-04T00:00:00-05:00",
+     "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company ",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "eval_observability"
+     ],
+     "learn_score": 2.983,
+     "score": 5.966,
+     "tokens": [
+      "agents",
+      "ai",
+      "benchmarking",
+      "collaborative",
+      "company",
+      "coworkers",
+      "environments",
+      "orgworld",
+      "realistic"
+     ],
+     "flag": "new",
+     "summary_zh": "发布 ORGWorld 基准测试，模拟真实公司环境，评估智能体在多任务并行、动态优先级调整及跨部门协作下的组织工作能力。",
+     "why_zh": "智能体长期规划与协作。可学习如何设计多智能体协作环境，评估智能体在多约束条件下的任务调度与上下文管理能力。"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Dissociating word retrieval from semantic control in lesioned language models",
+   "link": "https://arxiv.org/abs/2612.02466",
+   "dt": "2026-12-03T00:00:00-05:00",
+   "summary": "arXiv:2612.02466v1 Announce Type: new Abstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these markers to locate and lesion components of a pretrained mixture-of-experts language model (Qwen3-30B-A3B-Instruct-2507), a simulated patient with known damage. Removing seven experts and one attention head",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "eval_observability",
+    "llm_fundamentals"
+   ],
+   "learn_score": 4.177,
+   "score": 8.354,
+   "tokens": [
+    "control",
+    "dissociating",
+    "language",
+    "lesioned",
+    "models",
+    "retrieval",
+    "semantic",
+    "word"
+   ],
+   "flag": "new",
+   "summary_zh": "通过对 Qwen3-30B-A3B 模型进行受控损伤实验，区分了语言模型中词汇检索与语义控制功能的独立性，揭示了语义障碍的潜在机制。",
+   "why_zh": "属于模型可解释性与鲁棒性领域，可复用做法是利用 Mixture-of-Experts 架构的模块化特性进行因果干预分析，评估模型内部功能解耦。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents",
+   "link": "https://arxiv.org/abs/2612.04538",
+   "dt": "2026-12-04T00:00:00-05:00",
+   "summary": "arXiv:2612.04538v1 Announce Type: new Abstract: LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. Whether an action may proceed autonomously depends on applicable regulations, bank policies, requester authority, and account-specific facts. Existing benchmarks score compliance over whole tasks, focus on adversarial requests, or rely on labels from LLM annotators. They do not directly mea",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 3.729,
+   "score": 7.458,
+   "tokens": [
+    "agents",
+    "bankgatebench",
+    "banking",
+    "benchmark",
+    "escalation",
+    "grounded",
+    "human",
+    "regulation"
+   ],
+   "flag": "new",
+   "summary_zh": "提出 BankGateBench 基准测试，评估银行领域智能体在处理支付、抵押等业务时，依据监管政策进行人工介入决策的能力。",
+   "why_zh": "智能体合规性评估。可学习如何构建基于规则约束的评估集，以及如何设计智能体在复杂业务场景下的异常处理与升级机制。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "How to Build and Deploy with Managed Agents | Lesson 1 | LangChain Academy",
+   "link": "https://www.youtube.com/watch?v=BZt_s9OpsB0",
+   "dt": "2026-11-30T19:24:36+00:00",
+   "summary": "Lesson 1 of Building and Deploying Managed Agents, a free LangChain Academy course. Libraries like Deep Agents get you from an idea to a working agent quickly, and the harder questions start when that agent has to run in production for real users. This overview splits a production agent into three parts and shows which two of them Managed Deep Agents handles for you. You write the business logic, the part that makes the agent yours, such as its instructions and tools. The Deep Agents harness and…",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "BZt_s9OpsB0"
+   },
+   "skills": [
+    "agent_architecture",
+    "system_design"
+   ],
+   "learn_score": 3.098,
+   "score": 3.098,
+   "tokens": [
+    "academy",
+    "agents",
+    "build",
+    "deploy",
+    "langchain",
+    "lesson",
+    "managed"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain Academy 课程讲解 Managed Deep Agents 的生产环境架构，将 Agent 拆分为业务逻辑、编排与执行三部分，重点分析托管服务如何简化生产部署。",
+   "why_zh": "掌握 Agent 生产化架构设计，学习如何通过托管服务解耦业务逻辑与底层基础设施，提升 Agent 在高并发场景下的稳定性与可维护性。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "How to update an agent harness from traces, with a human in the loop",
+   "link": "https://www.youtube.com/shorts/EoBi4486d24",
+   "dt": "2026-12-01T15:33:38+00:00",
+   "summary": "Harrison Chase walks through how to improve an agent's harness: look at traces, identify issues, and make changes based on what you find. He explains why a human should review those changes, since they usually propagate to all users, and how LangSmith Engine automates part of the process by clustering issues, proposing fixes, opening PRs, and adding tests and eval data points. From Interrupt London.",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": ""
+   },
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 3.098,
+   "score": 3.098,
+   "tokens": [
+    "agent",
+    "harness",
+    "human",
+    "loop",
+    "traces",
+    "update"
+   ],
+   "flag": "new",
+   "summary_zh": "Harrison Chase 讲解通过 traces 迭代 agent harness，利用 LangSmith Engine 聚类问题、自动提案修复及生成测试用例",
+   "why_zh": "掌握 Agent 可观测性与闭环优化，学习从 traces 定位缺陷到自动化修复及评估数据生成的完整工程链路"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "LangChain Academy New Course: Improving Agents with Evals",
+   "link": "https://www.youtube.com/watch?v=vajWLt7JWyc",
+   "dt": "2026-12-03T22:30:10+00:00",
+   "summary": "Traditional software tests assume the same input always gives the same result, and agents break that assumption. The same input can produce different outputs across runs, and an agent can reach the right answer through a flawed sequence of tool calls. This new LangChain Academy course shows you how to build evals for your agent from the ground up, so you can measure its behavior systematically in LangSmith. You'll start with the parts every eval is built from, then write code-based evaluators fo…",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "vajWLt7JWyc"
+   },
+   "skills": [
+    "eval_observability",
+    "system_design"
+   ],
+   "learn_score": 3.098,
+   "score": 3.098,
+   "tokens": [
+    "academy",
+    "agents",
+    "course",
+    "evals",
+    "improving",
+    "langchain"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain Academy 发布 Agent 评估课程，重点讲解如何应对 Agent 输出的不确定性，通过构建系统化评估流程来衡量工具调用序列的正确性。",
+   "why_zh": "属于 Agent 工程化评估技能点，可复用做法包括针对非确定性输出设计单元测试、构建基于任务逻辑的评估指标体系。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+   "link": "https://arxiv.org/abs/2612.04464",
+   "dt": "2026-12-04T00:00:00-05:00",
+   "summary": "arXiv:2612.04464v1 Announce Type: new Abstract: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of whether agents can reliably fulfill organizational responsibilities under these combined demands. We introduce ORGWorld, a benchmark of 56 simulated company ",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.983,
+   "score": 5.966,
+   "tokens": [
+    "agents",
+    "ai",
+    "benchmarking",
+    "collaborative",
+    "company",
+    "coworkers",
+    "environments",
+    "orgworld",
+    "realistic"
+   ],
+   "flag": "new",
+   "summary_zh": "发布 ORGWorld 基准测试，模拟真实公司环境，评估智能体在多任务并行、动态优先级调整及跨部门协作下的组织工作能力。",
+   "why_zh": "智能体长期规划与协作。可学习如何设计多智能体协作环境，评估智能体在多约束条件下的任务调度与上下文管理能力。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "Context Retrieval and Memory for Agents",
+   "link": "https://www.youtube.com/watch?v=lpfenT47boI",
+   "dt": "2026-12-01T17:01:29+00:00",
+   "summary": "A model doesn't know private or recent information, and its context window can't hold everything, so an agent has to search for what it needs when it needs it. This video walks through the three ways that retrieval goes wrong and a fix for each, with examples from Deep Agents, LangChain's open-source agent harness. Deep Agents reads large files about 100 lines at a time and offloads any tool result over about 20,000 tokens to a file, so the agent keeps its context window for the work. Chapters: …",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "lpfenT47boI"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.892,
+   "score": 2.892,
+   "tokens": [
+    "agents",
+    "context",
+    "memory",
+    "retrieval"
+   ],
+   "flag": "new",
+   "summary_zh": "解析 Agent 检索失败类型及修复方案，展示 Deep Agents 通过分块读取大文件和卸载工具结果优化上下文记忆",
+   "why_zh": "掌握 Agent 上下文管理核心策略，学习文件分块、工具结果卸载等解决上下文窗口限制的具体工程实现"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "The Safety Net Behind the Conversation: LangSmith for Mental Health AI",
+   "link": "https://www.youtube.com/watch?v=egFi8ZWG3Sc",
+   "dt": "2026-12-01T14:33:31+00:00",
+   "summary": "Marissa Saunders, Sr. Director, Engineering at Spring Health, a mental health platform that connects people with providers, explains how her teams use LangSmith to build observable and safe ways of serving AI agents in mental health, where clinicians often don't agree on the right response. She walks through their system: experts define rubrics and test sets and give feedback in LangSmith annotation queues, prompt-level edge cases run as LangSmith experiments on datasets with custom evaluators t…",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "egFi8ZWG3Sc"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 2.892,
+   "score": 2.892,
+   "tokens": [
+    "ai",
+    "behind",
+    "conversation",
+    "health",
+    "langsmith",
+    "mental",
+    "net",
+    "safety"
+   ],
+   "flag": "new",
+   "summary_zh": "Spring Health 团队利用 LangSmith 构建心理健康 AI 安全网，由专家定义评分标准并在标注界面提供反馈以保障服务质量",
+   "why_zh": "学习高风险领域 AI 的可观测性与人工介入机制，掌握专家反馈闭环及评估集构建在 Agent 监控中的落地方法"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Sam Witteveen",
+   "title": "SambaNova - Optimizing Your Latency Budget",
+   "link": "https://www.youtube.com/watch?v=ggIiousIwMo",
+   "dt": "2026-12-04T14:00:38+00:00",
+   "summary": "This video is sponsored by SambaNova. Try SambaCloud: https://fandf.co/3VoDgzs Every agent has a latency budget In this video I look at how fast inference changes what you can fit inside that budget, and build three patterns on SambaCloud. SambaNova workshop at AI Engineer Sydney, Wed Dec 9 — Build a Multi-Agent Harness on SambaNova Cloud with GLM 5.3: https://fandf.co/4zYY6Ut 2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw Twitter: https://x.com/Sam_Witteveen 🕵️ Interested…",
+   "extra": {
+    "channel": "Sam Witteveen",
+    "video_id": "ggIiousIwMo"
+   },
+   "skills": [
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.892,
+   "score": 2.892,
+   "tokens": [
+    "budget",
+    "latency",
+    "optimizing",
+    "sambanova"
+   ],
+   "flag": "new",
+   "summary_zh": "SambaNova 探讨在有限延迟预算下优化 Agent 性能，通过 SambaCloud 演示了三种针对高吞吐推理场景的 Agent 架构模式。",
+   "why_zh": "属于 Agent 性能优化技能点，可复用做法包括在推理延迟约束下平衡模型参数选择、任务拆解与多 Agent 协作策略。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "A Visual Guide to Agent Harnesses",
+   "link": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "dt": "2026-11-30T16:45:17+00:00",
+   "summary": "",
+   "extra": {
+    "points": 440,
+    "comments": 76,
+    "hn_link": "https://news.ycombinator.com/item?id=50702171"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.869,
+   "score": 10.453,
+   "tokens": [
+    "agent",
+    "guide",
+    "harnesses",
+    "visual"
+   ],
+   "flag": "new",
+   "summary_zh": "Agent Harness 是一种为 AI Agent 提供执行环境、监控与交互接口的框架，用于标准化 Agent 的任务调度与状态管理。",
+   "why_zh": "属于 Agent 系统架构设计技能点，学习如何解耦 Agent 逻辑与底层执行环境，实现可观测性与任务生命周期管理。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anandapurva55/agentic-claims-adjudication-aws",
+   "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+   "dt": "2026-11-15T09:32:06+00:00",
+   "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "extra": {
+    "stars": 160,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "amazon-bedrock",
+     "aws",
+     "aws-bedrock",
+     "aws-cdk",
+     "aws-s3"
+    ],
+    "created": "2026-11-15",
+    "pushed": "2026-12-03"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.809,
+   "score": 9.0,
+   "tokens": [
+    "adjudication",
+    "agentic",
+    "anandapurva55",
+    "aws",
+    "claims"
+   ],
+   "flag": "new",
+   "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+   "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+   "link": "https://huggingface.co/papers/2611.37090",
+   "dt": "2026-11-26T19:00:00+00:00",
+   "summary": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best of them exceeds a hand-written rewriting template by at most 4.6 points and falls below it in three of six settings. We argue that what is missing is not more test-time reasoning but better communication with the VDM: the ",
+   "extra": {
+    "upvotes": 0,
+    "arxiv": "https://arxiv.org/abs/2611.37090"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.747,
+   "score": 5.494,
+   "tokens": [
+    "evolving",
+    "faithful",
+    "fantasyevo",
+    "generation",
+    "harnesses",
+    "physically",
+    "self",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "FantasyEvo 提出一种视频生成自进化框架，通过推理 Agent 动态重写 Prompt，解决视频扩散模型（VDM）在物理规律一致性上的缺陷。",
+   "why_zh": "属于 Agent 增强生成领域，可学习如何通过 Agent 闭环反馈机制优化 Prompt，从而弥补基础生成模型在特定约束（如物理定律）下的表现。"
+  }
+ ]
+}

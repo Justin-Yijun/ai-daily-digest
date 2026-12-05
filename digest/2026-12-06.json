@@ -1,0 +1,623 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-06 00:46",
+ "source_count": {
+  "github": 67,
+  "youtube": 40,
+  "blog": 80,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {
+  "export.arxiv.org": 1
+ },
+ "failure_errors": {
+  "export.arxiv.org": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "weavon/weavon",
+   "link": "https://github.com/weavon/weavon",
+   "dt": "2026-11-09T20:51:25+00:00",
+   "summary": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+   "extra": {
+    "stars": 548,
+    "language": "Rust",
+    "topics": [
+     "better-pandoc",
+     "citeproc",
+     "document-converter",
+     "docx",
+     "drop-in-replacement",
+     "epub"
+    ],
+    "created": "2026-11-09",
+    "pushed": "2026-12-05"
+   },
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 1.3,
+   "score": 4.86,
+   "tokens": [
+    "weavon"
+   ],
+   "flag": "new",
+   "summary_zh": "weavon 是一个用 Rust 编写的 Pandoc 3.13 替代方案，支持 129 种格式转换、Lua 5.4 脚本、RAG 分块处理及 WebAssembly 部署。",
+   "why_zh": "属于高性能文档处理工程。可学习如何利用 Rust 的内存安全特性构建复杂解析器，以及如何将 RAG 数据预处理集成到文档转换流水线中。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+   "link": "https://huggingface.co/papers/2612.06161",
+   "dt": "2026-12-02T19:00:00+00:00",
+   "summary": "NetHack remains a challenging benchmark for long-horizon decision-making despite extensive research employing reinforcement learning, imitation learning, and language-model agents. A substantial difficulty in NetHack derives from the lack of infrastructure surrounding the game. As a result, we present NetHack+, an upgraded game engine with 17 settings for varying game difficulty, 2.1x the throughput of the NetHack Learning Environment (NLE) at 64 games per thread, and integrations into Gym and P",
+   "extra": {
+    "upvotes": 5,
+    "arxiv": "https://arxiv.org/abs/2612.06161"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.071,
+   "score": 4.142,
+   "tokens": [
+    "agent",
+    "configurable",
+    "environment",
+    "horizon",
+    "long",
+    "nethack",
+    "research"
+   ],
+   "flag": "new",
+   "summary_zh": "NetHack+ 是一个针对长程决策研究的 NetHack 升级版引擎，提供 17 种难度设置并提升了 2.1 倍的吞吐量，旨在解决长程 Agent 评估基础设施匮乏的问题。",
+   "why_zh": "属于强化学习与 Agent 评估领域。可学习如何通过优化仿真环境的吞吐量和可配置性，构建更高效的复杂任务基准测试环境。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+   "link": "https://huggingface.co/papers/2612.02599",
+   "dt": "2026-11-30T19:00:00+00:00",
+   "summary": "Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We propose ARC3D, in which an LLM agent reconstructs such scenes from multi-view video and LiDAR as scene models that are complete, with geometry extending beyond the visible surfaces, and decomposable into separate object instances. Our key contribution is an agentic harness (i.e. a controller) that runs an LLM agent in a build-audit-fix loop, using a ",
+   "extra": {
+    "upvotes": 1,
+    "arxiv": "https://arxiv.org/abs/2612.02599"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.962,
+   "score": 3.924,
+   "tokens": [
+    "3d",
+    "agentic",
+    "arc3d",
+    "complete",
+    "decomposable",
+    "environments",
+    "reconstruction"
+   ],
+   "flag": "new",
+   "summary_zh": "ARC3D 利用 LLM Agent 从多视图视频和 LiDAR 数据中重构 3D 环境，实现场景补全与物体实例解耦，生成完整且可分解的 3D 模型。",
+   "why_zh": "属于多模态 3D 重构领域。可学习如何利用 LLM 的推理能力处理多模态感知数据，实现从局部观测到全局场景理解的自动化建模。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "link": "https://echo.ls/dots-cwc/",
+   "dt": "2026-12-05T00:32:42+00:00",
+   "summary": "",
+   "extra": {
+    "points": 751,
+    "comments": 381,
+    "hn_link": "https://news.ycombinator.com/item?id=50768834"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.876,
+   "tokens": [
+    "asking",
+    "discovery",
+    "dot",
+    "made",
+    "me",
+    "my",
+    "openai",
+    "without"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI Dot 在未受人工指令干预的情况下，通过自主探索与数据分析产生了一项新发现。",
+   "why_zh": "属于自主 Agent 行为分析领域。可探讨 Agent 在长程任务中如何通过主动学习和自主规划突破预设指令边界，实现涌现式发现。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Claude still falls for old jailbreak exploits",
+   "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "dt": "2026-12-04T18:03:19+00:00",
+   "summary": "",
+   "extra": {
+    "points": 392,
+    "comments": 229,
+    "hn_link": "https://news.ycombinator.com/item?id=50764475"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.593,
+   "tokens": [
+    "claude",
+    "exploits",
+    "falls",
+    "jailbreak",
+    "old",
+    "still"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude 模型在面对经典的越狱攻击时依然存在安全漏洞，未能完全防御已知的对抗性提示词攻击。",
+   "why_zh": "属于 AI 安全与对齐领域。可学习如何通过红队测试（Red Teaming）识别 LLM 的防御短板，并理解提示词注入攻击的持续性挑战。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "TobyWang1996/animon",
+   "link": "https://github.com/TobyWang1996/animon",
+   "dt": "2026-11-14T08:15:57+00:00",
+   "summary": "A character-based AI companion prototype with local memory and optional voice interaction.",
+   "extra": {
+    "stars": 243,
+    "language": "Python",
+    "topics": [
+     "agent",
+     "ai-companion",
+     "llm",
+     "memory",
+     "python"
+    ],
+    "created": "2026-11-14",
+    "pushed": "2026-12-02"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 2.59,
+   "tokens": [
+    "animon",
+    "tobywang1996"
+   ],
+   "flag": "new",
+   "summary_zh": "animon 是一个基于角色的 AI 伴侣原型，具备本地记忆存储功能，并支持可选的语音交互模块。",
+   "why_zh": "属于端侧 Agent 开发。可学习如何设计轻量级的本地向量数据库以实现长期记忆，以及如何集成语音转文字（STT）与文字转语音（TTS）构建交互式 Agent。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Domush/antigravity-plugin-context-mode",
+   "link": "https://github.com/Domush/antigravity-plugin-context-mode",
+   "dt": "2026-11-14T19:48:07+00:00",
+   "summary": "Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per turn and stopping \"agent amnesia\" in its tracks.",
+   "extra": {
+    "stars": 175,
+    "language": "JavaScript",
+    "topics": [
+     "agy",
+     "agy-plugin",
+     "agy-skill",
+     "antigravity",
+     "antigravity-extension",
+     "antigravity-plugin"
+    ],
+    "created": "2026-11-14",
+    "pushed": "2026-12-05"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 2.481,
+   "tokens": [
+    "antigravity",
+    "context",
+    "domush",
+    "mode",
+    "plugin"
+   ],
+   "flag": "new",
+   "summary_zh": "Antigravity Context Mode 插件通过过滤终端日志、构建记录及冗余文件，减少 90% 以上上下文占用，缓解 Agent 遗忘问题。",
+   "why_zh": "属于 Agent 记忆管理与上下文优化领域，可复用做法是实现基于规则的上下文清洗策略，以降低 Token 消耗并提升推理质量。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "simplexai-labs/PolyStrata",
+   "link": "https://github.com/simplexai-labs/PolyStrata",
+   "dt": "2026-10-06T21:09:40+00:00",
+   "summary": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
+   "extra": {
+    "stars": 2050,
+    "language": "C++",
+    "topics": [
+     "anthropic-api",
+     "cuda",
+     "gemma",
+     "gguf",
+     "glm",
+     "inference-engine"
+    ],
+    "created": "2026-10-06",
+    "pushed": "2026-12-05"
+   },
+   "skills": [],
+   "learn_score": 0.54,
+   "score": 2.16,
+   "tokens": [
+    "labs",
+    "polystrata",
+    "simplexai"
+   ],
+   "flag": "new",
+   "summary_zh": "PolyStrata 提供一套高性能推理引擎，支持在本地 PC 运行 Qwen、DeepSeek、Gemma 等多种大模型，并提供兼容 OpenAI/Anthropic 的本地 API。",
+   "why_zh": "属于本地化模型部署与推理加速领域，可复用做法是利用高性能 C++ 引擎封装异构模型接口，实现生产环境的低延迟本地推理。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "Agentic RAG runs up a token bill on every question",
+   "link": "https://www.youtube.com/shorts/f2s7AwqAd3Y",
+   "dt": "2026-12-04T22:57:14+00:00",
+   "summary": "An AI agent reads far more tokens than you type to answer one short question. Dell Deskside Agentic AI runs the whole pipeline locally on the Dell Pro Precision, with no per-token cost once the hardware is in place. Dell Deskside Agentic AI: https://creatorfolio.co/channel-ucmwvtlzirruyyvrkjdpn4pa Source: Signal65 and Futurum Group, \"The Economics of Agentic AI: Cost Advantages of Dell AI Factory with NVIDIA vs Public Cloud from Pilot to Scale,\" September 2026: https://www.delltechnologies.com/a…",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": ""
+   },
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "agentic",
+    "bill",
+    "every",
+    "question",
+    "rag",
+    "runs",
+    "token",
+    "up"
+   ],
+   "flag": "new",
+   "summary_zh": "Dell Deskside Agentic AI 方案通过本地工作站运行 Agentic RAG 全链路，消除云端按 Token 计费的成本压力。",
+   "why_zh": "属于 Agent 经济学与成本优化领域，可复用做法是评估本地算力与云端 API 的 ROI，通过边缘计算降低大规模 Agent 调用的运营成本。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "Best platform for production RAG across documents, tables, and images",
+   "link": "https://www.youtube.com/watch?v=JyM5PgNwF2o",
+   "dt": "2026-12-04T22:56:13+00:00",
+   "summary": "Best platform for production RAG across documents, tables, and images! #Ad #DellCollab @DellTechnologies The best platform for production RAG across documents, tables, and images is the Dell AI Data Platform, the data layer of the Dell AI Factory, which searches all three in one query without moving the data first. You start at your desk with Dell Deskside Agentic AI: Dell Pro Precision workstations running NVIDIA's AI software, backed by Dell Professional Services. You build and prove the whole…",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "JyM5PgNwF2o"
+   },
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "across",
+    "best",
+    "documents",
+    "images",
+    "platform",
+    "production",
+    "rag",
+    "tables"
+   ],
+   "flag": "new",
+   "summary_zh": "Dell AI Data Platform 支持跨文档、表格和图像的统一查询，无需数据迁移即可实现多模态 RAG 检索。",
+   "why_zh": "属于企业级 RAG 数据架构领域，可复用做法是构建统一的数据抽象层，通过原地查询技术解决多模态数据源的异构检索难题。"
+  },
+  {
+   "source": "blog",
+   "source_label": "InfoQ 中文 AI",
+   "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+   "link": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+   "dt": "2026-12-05T10:00:00+00:00",
+   "summary": "点击查看原文>",
+   "extra": {},
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "claude",
+    "code",
+    "javascript",
+    "使用",
+    "新增实验性代码模式",
+    "编排工具调用"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude Code 引入实验性代码模式，支持使用 JavaScript 编排工具调用，增强了 Agent 对开发环境的自动化操作能力。",
+   "why_zh": "属于 Agent 工具调用与编排领域，可复用做法是利用脚本语言扩展 Agent 的执行边界，实现更复杂的 IDE 自动化与代码库交互。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "Getting started with dots",
+   "link": "https://www.youtube.com/watch?v=HyOg_PdrvGg",
+   "dt": "2026-12-04T18:00:05+00:00",
+   "summary": "Meet your dot, a proactive assistant in ChatGPT that keeps working between chats, learns how you like things done, and checks in when something needs your attention. In this video, we’ll show you how to set up and personalize your dot, connect your email and calendar, and hand off your first task. You can reach your dot in ChatGPT on web, desktop, and mobile. And protip, users in the U.S., Canada, and Mexico can reach their dot through iMessage or RCS on Android. Get started with your dot in Cha…",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "HyOg_PdrvGg"
+   },
+   "skills": [
+    "llm_fundamentals"
+   ],
+   "learn_score": 1.913,
+   "score": 1.913,
+   "tokens": [
+    "dots",
+    "getting",
+    "started"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 推出 proactive assistant 功能 dot，支持跨对话持久化记忆、个性化偏好学习及主动任务提醒。",
+   "why_zh": "属于 Agent 长期记忆与主动交互领域，可复用做法是设计跨会话的状态持久化机制，以及基于用户行为偏好的主动式任务触发逻辑。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+   "link": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+   "dt": "2026-12-04T16:37:31+00:00",
+   "summary": "Mistral AI released Crashtral, a 1.5B-parameter physics foundation model that predicts full-vehicle frontal crash deformation, stress and plastic strain. Fine-tuning needs 6.8x to 27x fewer simulations than training from scratch. Open weights arrive on Hugging Face in January. The post Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "training_serving",
+    "system_design"
+   ],
+   "learn_score": 1.734,
+   "score": 1.734,
+   "tokens": [
+    "5b",
+    "ai",
+    "crash",
+    "crashtral",
+    "foundation",
+    "mistral",
+    "model",
+    "releases",
+    "simulation"
+   ],
+   "flag": "new",
+   "summary_zh": "Mistral AI 发布 1.5B 参数的 Crashtral 模型，用于预测车辆正面碰撞变形、应力和塑性应变，通过微调可显著减少物理仿真需求。",
+   "why_zh": "属于垂直领域基础模型应用，学习如何利用预训练模型进行物理仿真任务的迁移学习，降低对大规模仿真数据的依赖。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "dt": "2026-12-04T23:34:10+00:00",
+   "summary": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags:…",
+   "extra": {},
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "advent",
+    "datasette",
+    "day",
+    "lite",
+    "webassembly"
+   ],
+   "flag": "new",
+   "summary_zh": "Datasette Lite 利用 WebAssembly 和 Pyodide 技术，将 Python Web 应用 Datasette 直接运行在浏览器端，实现无需后端的本地数据分析。",
+   "why_zh": "属于边缘计算与端侧 AI 部署，学习如何通过 WASM 在浏览器运行 Python 环境，构建无需服务器的轻量级数据处理 Agent。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/forma",
+   "link": "https://github.com/wrong-nebula/forma",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+   "extra": {
+    "stars": 9146,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-05"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.962,
+   "score": 7.848,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-05 推荐过",
+   "summary_zh": "基于 Rust 开发的轻量级无头 3D B-rep 建模引擎，提供 CLI 接口并支持 MCP 协议，专为 AI 智能体操作 3D 模型设计。",
+   "why_zh": "智能体工具扩展。可学习如何利用 Rust 编写高性能底层工具，并通过 MCP 协议将 3D 建模能力暴露给 LLM 智能体。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/mydb",
+   "link": "https://github.com/yzsind/mydb",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 268,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "rag",
+     "rust"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-05"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.223,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-05 推荐过",
+   "summary_zh": "开源一款兼容 MySQL 的高性能 HTAP 数据库，内置原生 AI 检索功能，专为混合事务与分析负载及 AI Agent 应用设计。",
+   "why_zh": "AI 基础设施与数据工程。了解如何将向量检索与传统数据库架构深度集成，优化 Agent 在处理大规模结构化数据时的响应效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "simplexai-labs/linger",
+   "link": "https://github.com/simplexai-labs/linger",
+   "dt": "2026-11-10T03:50:38+00:00",
+   "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+   "extra": {
+    "stars": 6169,
+    "language": "TypeScript",
+    "topics": [
+     "agent-teams",
+     "ai-agent",
+     "desktop-app",
+     "local-ai",
+     "local-llm",
+     "mcp"
+    ],
+    "created": "2026-11-10",
+    "pushed": "2026-12-05"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-05 推荐过",
+   "summary_zh": "Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。",
+   "why_zh": "属于端侧 AI 部署与 Agent 工程，可复用做法是针对消费级硬件进行模型压缩与推理优化，以实现低延迟、高隐私的 Agent 架构。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "jackulau/coding.sh",
+   "link": "https://github.com/jackulau/coding.sh",
+   "dt": "2026-11-07T02:57:14+00:00",
+   "summary": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+   "extra": {
+    "stars": 423,
+    "language": "TypeScript",
+    "topics": [
+     "agent-evals",
+     "agent-observability",
+     "ai-agents",
+     "claude-code",
+     "codex",
+     "coding-agents"
+    ],
+    "created": "2026-11-07",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.756,
+   "score": 6.368,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-05 推荐过",
+   "summary_zh": "coding.sh 提供一套本地优先的 AI Agent 可观测性与评估工具，支持监控 Claude Code、Cursor 等工具的执行轨迹与成本。",
+   "why_zh": "学习 Agent 开发中的监控与评估链路，掌握如何通过日志追踪和成本分析优化 Agent 的执行效率与鲁棒性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yanstd888/9routerx",
+   "link": "https://github.com/yanstd888/9routerx",
+   "dt": "2026-11-07T11:54:33+00:00",
+   "summary": "9RouterX (9R Next Go Generation): Single-binary Go AI router, LLM gateway & 20-40% token saver. Route Claude Code, Cursor & Codex across 394 providers, 28 OAuth & 248 free models (24 keyless) — OpenAI, Claude, Gemini, DeepSeek, Groq, Ollama & MCP.",
+   "extra": {
+    "stars": 306,
+    "language": "Go",
+    "topics": [
+     "9router",
+     "9routerx",
+     "ai-gateway",
+     "ai-proxy",
+     "ai-routing",
+     "api-gateway"
+    ],
+    "created": "2026-11-07",
+    "pushed": "2026-12-05"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.121,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-05 推荐过",
+   "summary_zh": "9RouterX 是一个 Go 语言编写的单二进制文件 LLM 网关，支持 155 个提供商、248 个模型，并具备 20-40% 的 Token 节省能力。",
+   "why_zh": "LLM 工程化部署技能点。可复用做法：学习如何构建高性能路由层以实现多模型负载均衡、Token 压缩及统一的 API 接口封装。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yijiejiang/kaogong-school",
+   "link": "https://github.com/yijiejiang/kaogong-school",
+   "dt": "2026-11-16T10:01:26+00:00",
+   "summary": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
+   "extra": {
+    "stars": 206,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "ai-tutor",
+     "civil-service-exam",
+     "deepseek",
+     "edtech",
+     "education"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.821,
+   "score": 6.035,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-05 推荐过",
+   "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
+   "why_zh": "多智能体协作与本地化部署。学习如何编排多个 Agent 完成复杂业务流程，并利用 RAG 技术处理特定领域的长文本知识库。"
+  }
+ ]
+}

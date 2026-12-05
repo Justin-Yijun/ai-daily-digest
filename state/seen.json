@@ -7857,7 +7857,7 @@
   },
   "https://github.com/yanstd888/9routerx": {
    "title": "yanstd888/9routerx",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "tokens": [],
    "source": "github",
    "summary_zh": "9RouterX 是一个 Go 语言编写的单二进制文件 LLM 网关，支持 155 个提供商、248 个模型，并具备 20-40% 的 Token 节省能力。",
@@ -9542,7 +9542,7 @@
   },
   "https://github.com/jackulau/coding.sh": {
    "title": "jackulau/coding.sh",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "tokens": [],
    "source": "github",
    "summary_zh": "coding.sh 提供一套本地优先的 AI Agent 可观测性与评估工具，支持监控 Claude Code、Cursor 等工具的执行轨迹与成本。",
@@ -11531,7 +11531,7 @@
   },
   "https://github.com/yzsind/mydb": {
    "title": "yzsind/mydb",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "tokens": [],
    "source": "github",
    "summary_zh": "开源一款兼容 MySQL 的高性能 HTAP 数据库，内置原生 AI 检索功能，专为混合事务与分析负载及 AI Agent 应用设计。",
@@ -11539,7 +11539,7 @@
   },
   "https://github.com/yijiejiang/kaogong-school": {
    "title": "yijiejiang/kaogong-school",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "tokens": [],
    "source": "github",
    "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
@@ -12757,7 +12757,7 @@
   },
   "https://github.com/simplexai-labs/linger": {
    "title": "simplexai-labs/linger",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "tokens": [],
    "source": "github",
    "summary_zh": "Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。",
@@ -12957,12 +12957,8 @@
   },
   "https://github.com/wrong-nebula/forma": {
    "title": "wrong-nebula/forma",
-   "date": "2026-12-05",
-   "tokens": [
-    "forma",
-    "nebula",
-    "wrong"
-   ],
+   "date": "2026-12-06",
+   "tokens": [],
    "source": "github",
    "summary_zh": "基于 Rust 开发的轻量级无头 3D B-rep 建模引擎，提供 CLI 接口并支持 MCP 协议，专为 AI 智能体操作 3D 模型设计。",
    "why_zh": "智能体工具扩展。可学习如何利用 Rust 编写高性能底层工具，并通过 MCP 协议将 3D 建模能力暴露给 LLM 智能体。"
@@ -13149,7 +13145,211 @@
    "source": "youtube",
    "summary_zh": "ChatGPT Sites 通过集成数据库与文件存储功能，实现多用户间的数据同步与权限管理，支持构建具备协作能力的交互式应用。",
    "why_zh": "属于 Agent 应用开发与数据持久化。掌握如何利用 LLM 平台提供的内置存储能力实现状态管理，以及多用户场景下的权限控制逻辑。"
+  },
+  "https://github.com/weavon/weavon": {
+   "title": "weavon/weavon",
+   "date": "2026-12-06",
+   "tokens": [
+    "weavon"
+   ],
+   "source": "github",
+   "summary_zh": "weavon 是一个用 Rust 编写的 Pandoc 3.13 替代方案，支持 129 种格式转换、Lua 5.4 脚本、RAG 分块处理及 WebAssembly 部署。",
+   "why_zh": "属于高性能文档处理工程。可学习如何利用 Rust 的内存安全特性构建复杂解析器，以及如何将 RAG 数据预处理集成到文档转换流水线中。"
+  },
+  "https://huggingface.co/papers/2612.06161": {
+   "title": "NetHack+: A Configurable Environment for Long-Horizon Agent Research",
+   "date": "2026-12-06",
+   "tokens": [
+    "agent",
+    "configurable",
+    "environment",
+    "horizon",
+    "long",
+    "nethack",
+    "research"
+   ],
+   "source": "paper",
+   "summary_zh": "NetHack+ 是一个针对长程决策研究的 NetHack 升级版引擎，提供 17 种难度设置并提升了 2.1 倍的吞吐量，旨在解决长程 Agent 评估基础设施匮乏的问题。",
+   "why_zh": "属于强化学习与 Agent 评估领域。可学习如何通过优化仿真环境的吞吐量和可配置性，构建更高效的复杂任务基准测试环境。"
+  },
+  "https://huggingface.co/papers/2612.02599": {
+   "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
+   "date": "2026-12-06",
+   "tokens": [
+    "3d",
+    "agentic",
+    "arc3d",
+    "complete",
+    "decomposable",
+    "environments",
+    "reconstruction"
+   ],
+   "source": "paper",
+   "summary_zh": "ARC3D 利用 LLM Agent 从多视图视频和 LiDAR 数据中重构 3D 环境，实现场景补全与物体实例解耦，生成完整且可分解的 3D 模型。",
+   "why_zh": "属于多模态 3D 重构领域。可学习如何利用 LLM 的推理能力处理多模态感知数据，实现从局部观测到全局场景理解的自动化建模。"
+  },
+  "https://echo.ls/dots-cwc/": {
+   "title": "My OpenAI Dot made a discovery without me asking",
+   "date": "2026-12-06",
+   "tokens": [
+    "asking",
+    "discovery",
+    "dot",
+    "made",
+    "me",
+    "my",
+    "openai",
+    "without"
+   ],
+   "source": "hackernews",
+   "summary_zh": "OpenAI Dot 在未受人工指令干预的情况下，通过自主探索与数据分析产生了一项新发现。",
+   "why_zh": "属于自主 Agent 行为分析领域。可探讨 Agent 在长程任务中如何通过主动学习和自主规划突破预设指令边界，实现涌现式发现。"
+  },
+  "https://spectrum.ieee.org/anthropic-ipo-security": {
+   "title": "Claude still falls for old jailbreak exploits",
+   "date": "2026-12-06",
+   "tokens": [
+    "claude",
+    "exploits",
+    "falls",
+    "jailbreak",
+    "old",
+    "still"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Claude 模型在面对经典的越狱攻击时依然存在安全漏洞，未能完全防御已知的对抗性提示词攻击。",
+   "why_zh": "属于 AI 安全与对齐领域。可学习如何通过红队测试（Red Teaming）识别 LLM 的防御短板，并理解提示词注入攻击的持续性挑战。"
+  },
+  "https://github.com/TobyWang1996/animon": {
+   "title": "TobyWang1996/animon",
+   "date": "2026-12-06",
+   "tokens": [
+    "animon",
+    "tobywang1996"
+   ],
+   "source": "github",
+   "summary_zh": "animon 是一个基于角色的 AI 伴侣原型，具备本地记忆存储功能，并支持可选的语音交互模块。",
+   "why_zh": "属于端侧 Agent 开发。可学习如何设计轻量级的本地向量数据库以实现长期记忆，以及如何集成语音转文字（STT）与文字转语音（TTS）构建交互式 Agent。"
+  },
+  "https://github.com/Domush/antigravity-plugin-context-mode": {
+   "title": "Domush/antigravity-plugin-context-mode",
+   "date": "2026-12-06",
+   "tokens": [
+    "antigravity",
+    "context",
+    "domush",
+    "mode",
+    "plugin"
+   ],
+   "source": "github",
+   "summary_zh": "Antigravity Context Mode 插件通过过滤终端日志、构建记录及冗余文件，减少 90% 以上上下文占用，缓解 Agent 遗忘问题。",
+   "why_zh": "属于 Agent 记忆管理与上下文优化领域，可复用做法是实现基于规则的上下文清洗策略，以降低 Token 消耗并提升推理质量。"
+  },
+  "https://github.com/simplexai-labs/PolyStrata": {
+   "title": "simplexai-labs/PolyStrata",
+   "date": "2026-12-06",
+   "tokens": [
+    "labs",
+    "polystrata",
+    "simplexai"
+   ],
+   "source": "github",
+   "summary_zh": "PolyStrata 提供一套高性能推理引擎，支持在本地 PC 运行 Qwen、DeepSeek、Gemma 等多种大模型，并提供兼容 OpenAI/Anthropic 的本地 API。",
+   "why_zh": "属于本地化模型部署与推理加速领域，可复用做法是利用高性能 C++ 引擎封装异构模型接口，实现生产环境的低延迟本地推理。"
+  },
+  "https://www.youtube.com/shorts/f2s7AwqAd3Y": {
+   "title": "Agentic RAG runs up a token bill on every question",
+   "date": "2026-12-06",
+   "tokens": [
+    "agentic",
+    "bill",
+    "every",
+    "question",
+    "rag",
+    "runs",
+    "token",
+    "up"
+   ],
+   "source": "youtube",
+   "summary_zh": "Dell Deskside Agentic AI 方案通过本地工作站运行 Agentic RAG 全链路，消除云端按 Token 计费的成本压力。",
+   "why_zh": "属于 Agent 经济学与成本优化领域，可复用做法是评估本地算力与云端 API 的 ROI，通过边缘计算降低大规模 Agent 调用的运营成本。"
+  },
+  "https://www.youtube.com/watch?v=JyM5PgNwF2o": {
+   "title": "Best platform for production RAG across documents, tables, and images",
+   "date": "2026-12-06",
+   "tokens": [
+    "across",
+    "best",
+    "documents",
+    "images",
+    "platform",
+    "production",
+    "rag",
+    "tables"
+   ],
+   "source": "youtube",
+   "summary_zh": "Dell AI Data Platform 支持跨文档、表格和图像的统一查询，无需数据迁移即可实现多模态 RAG 检索。",
+   "why_zh": "属于企业级 RAG 数据架构领域，可复用做法是构建统一的数据抽象层，通过原地查询技术解决多模态数据源的异构检索难题。"
+  },
+  "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article": {
+   "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+   "date": "2026-12-06",
+   "tokens": [
+    "claude",
+    "code",
+    "javascript",
+    "使用",
+    "新增实验性代码模式",
+    "编排工具调用"
+   ],
+   "source": "blog",
+   "summary_zh": "Claude Code 引入实验性代码模式，支持使用 JavaScript 编排工具调用，增强了 Agent 对开发环境的自动化操作能力。",
+   "why_zh": "属于 Agent 工具调用与编排领域，可复用做法是利用脚本语言扩展 Agent 的执行边界，实现更复杂的 IDE 自动化与代码库交互。"
+  },
+  "https://www.youtube.com/watch?v=HyOg_PdrvGg": {
+   "title": "Getting started with dots",
+   "date": "2026-12-06",
+   "tokens": [
+    "dots",
+    "getting",
+    "started"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 推出 proactive assistant 功能 dot，支持跨对话持久化记忆、个性化偏好学习及主动任务提醒。",
+   "why_zh": "属于 Agent 长期记忆与主动交互领域，可复用做法是设计跨会话的状态持久化机制，以及基于用户行为偏好的主动式任务触发逻辑。"
+  },
+  "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/": {
+   "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
+   "date": "2026-12-06",
+   "tokens": [
+    "5b",
+    "ai",
+    "crash",
+    "crashtral",
+    "foundation",
+    "mistral",
+    "model",
+    "releases",
+    "simulation"
+   ],
+   "source": "blog",
+   "summary_zh": "Mistral AI 发布 1.5B 参数的 Crashtral 模型，用于预测车辆正面碰撞变形、应力和塑性应变，通过微调可显著减少物理仿真需求。",
+   "why_zh": "属于垂直领域基础模型应用，学习如何利用预训练模型进行物理仿真任务的迁移学习，降低对大规模仿真数据的依赖。"
+  },
+  "https://simonwillison.net/2026/Dec/4/datasette-lite/": {
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "date": "2026-12-06",
+   "tokens": [
+    "advent",
+    "datasette",
+    "day",
+    "lite",
+    "webassembly"
+   ],
+   "source": "blog",
+   "summary_zh": "Datasette Lite 利用 WebAssembly 和 Pyodide 技术，将 Python Web 应用 Datasette 直接运行在浏览器端，实现无需后端的本地数据分析。",
+   "why_zh": "属于边缘计算与端侧 AI 部署，学习如何通过 WASM 在浏览器运行 Python 环境，构建无需服务器的轻量级数据处理 Agent。"
   }
  },
- "updated": "2026-12-04T16:36:40.008561+00:00"
+ "updated": "2026-12-05T16:46:05.344344+00:00"
 }
