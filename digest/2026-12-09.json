@@ -1,0 +1,630 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09 03:58",
+ "source_count": {
+  "github": 65,
+  "youtube": 40,
+  "blog": 79,
+  "paper": 18,
+  "hackernews": 10
+ },
+ "failures": {},
+ "failure_errors": {},
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/wodenbase",
+   "link": "https://github.com/yzsind/wodenbase",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 271,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "rag",
+     "rust"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-08"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.233,
+   "tokens": [
+    "wodenbase",
+    "yzsind"
+   ],
+   "flag": "new",
+   "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
+   "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "synvia-corp/Open-Higgsfield",
+   "link": "https://github.com/synvia-corp/Open-Higgsfield",
+   "dt": "2026-12-04T00:36:38+00:00",
+   "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "extra": {
+    "stars": 203,
+    "language": "JavaScript",
+    "topics": [
+     "ai-agent",
+     "ai-video",
+     "fastapi",
+     "flux",
+     "generative-ai",
+     "higgsfield"
+    ],
+    "created": "2026-12-04",
+    "pushed": "2026-12-06"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.859,
+   "score": 6.149,
+   "tokens": [
+    "corp",
+    "higgsfield",
+    "open",
+    "synvia"
+   ],
+   "flag": "new",
+   "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
+   "why_zh": "多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Ask HN: I'm burned out",
+   "link": "https://news.ycombinator.com/item?id=50808749",
+   "dt": "2026-12-08T14:25:02+00:00",
+   "summary": "I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career. It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work o",
+   "extra": {
+    "points": 392,
+    "comments": 210,
+    "hn_link": "https://news.ycombinator.com/item?id=50808749"
+   },
+   "skills": [],
+   "learn_score": 1.35,
+   "score": 4.851,
+   "tokens": [
+    "ask",
+    "burned",
+    "hn"
+   ],
+   "flag": "new",
+   "summary_zh": "开发者社区讨论 AI 技术迭代过快导致的职业倦怠，反映了当前 AI 工程师在面对 Agentic coding 和 frontier models 快速演进时的心理压力。",
+   "why_zh": "技术栈管理与职业规划。学习在 AI 领域高频迭代环境下，如何通过构建核心技术壁垒和模块化学习路径来缓解认知过载。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+   "link": "https://arxiv.org/abs/2612.08318",
+   "dt": "2026-12-08T00:00:00-05:00",
+   "summary": "arXiv:2612.08318v1 Announce Type: new Abstract: Skill optimizers use run feedback to refine the instructions and scripts a coding agent loads before a task. Agentic search over edits is expected to outperform a single rewrite. Yet whether this search helps remains unclear, since evaluations start from a reasonable initial skill that hides the edit's contribution. We compare three agentic optimizers (unguided, teacher-guided OPSD, and learned edit selection) with two simple rewriters and an agent",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.238,
+   "score": 4.476,
+   "tokens": [
+    "agentic",
+    "agents",
+    "beats",
+    "coding",
+    "do",
+    "need",
+    "optimized",
+    "optimizers",
+    "rewriting",
+    "simple",
+    "skills"
+   ],
+   "flag": "new",
+   "summary_zh": "研究表明在编码 Agent 中，简单的指令重写（Simple Rewriting）效果优于复杂的 Agentic 优化器，且现有优化器往往掩盖了初始指令的贡献。",
+   "why_zh": "Agent 提示词工程与优化策略。学习如何通过评估基准测试（Benchmark）验证复杂 Agent 架构的必要性，避免过度工程化。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Corpora Generation for Urdu Grammatical Error Correction",
+   "link": "https://arxiv.org/abs/2612.08272",
+   "dt": "2026-12-08T00:00:00-05:00",
+   "summary": "arXiv:2612.08272v1 Announce Type: new Abstract: Grammatical Error Correction (GEC) for Urdu remains an under-researched area due to the lack of annotated datasets. This paper addresses the challenge of generating a robust corpus for fine-tuning deep learning models aimed at Urdu GEC. We propose a method for synthesizing a large dataset by collecting errors from the Urdu WikiEdits history, learning from them, and inserting similar errors in grammatically correct sentences to generate incorrect se",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 2.21,
+   "score": 4.42,
+   "tokens": [
+    "corpora",
+    "correction",
+    "error",
+    "generation",
+    "grammatical",
+    "urdu"
+   ],
+   "flag": "new",
+   "summary_zh": "针对乌尔都语语法纠错（GEC）数据匮乏问题，提出利用 WikiEdits 历史记录合成大规模数据集的方法，用于微调深度学习模型。",
+   "why_zh": "低资源语言模型微调与数据工程。学习如何利用公开的修订历史数据进行自动化数据清洗与合成，提升特定领域模型的纠错能力。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "dt": "2026-12-08T18:09:27+00:00",
+   "summary": "",
+   "extra": {
+    "points": 484,
+    "comments": 220,
+    "hn_link": "https://news.ycombinator.com/item?id=50812001"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.685,
+   "tokens": [
+    "2m",
+    "anthropic",
+    "donations",
+    "got",
+    "hearing",
+    "huang",
+    "jensen",
+    "related",
+    "senators"
+   ],
+   "flag": "new",
+   "summary_zh": "报道指出参议员在 Jensen Huang 听证会期间接受了与 Anthropic 相关的捐款，引发了关于 AI 行业监管与政治游说影响的讨论。",
+   "why_zh": "AI 行业合规与政策风险。了解 AI 头部企业在政策制定中的影响力，评估其对未来 AI 监管框架及技术落地环境的潜在影响。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "HKUDS/Game-Anything",
+   "link": "https://github.com/HKUDS/Game-Anything",
+   "dt": "2026-12-06T05:12:35+00:00",
+   "summary": "Game-Anything: Play Games. Learn Anything",
+   "extra": {
+    "stars": 3494,
+    "language": "JavaScript",
+    "topics": [
+     "agentic-ai",
+     "ai-agents",
+     "browser-games",
+     "edtech",
+     "game-based-learning",
+     "game-development"
+    ],
+    "created": "2026-12-06",
+    "pushed": "2026-12-08"
+   },
+   "skills": [],
+   "learn_score": 0.855,
+   "score": 3.42,
+   "tokens": [
+    "anything",
+    "game",
+    "hkuds"
+   ],
+   "flag": "new",
+   "summary_zh": "Game-Anything 框架通过集成多模态大模型，实现对任意电子游戏画面的实时交互与语义理解，支持通过自然语言指令控制游戏进程。",
+   "why_zh": "属于多模态 Agent 交互领域，可学习如何构建基于视觉反馈的闭环控制系统，适用于游戏自动化测试或复杂环境下的 Agent 决策任务。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Covex-Code/covex-neuron",
+   "link": "https://github.com/Covex-Code/covex-neuron",
+   "dt": "2026-12-05T14:06:06+00:00",
+   "summary": "",
+   "extra": {
+    "stars": 1259,
+    "language": "Python",
+    "topics": [],
+    "created": "2026-12-05",
+    "pushed": "2026-12-08"
+   },
+   "skills": [],
+   "learn_score": 0.855,
+   "score": 3.42,
+   "tokens": [
+    "code",
+    "covex",
+    "neuron"
+   ],
+   "flag": "new",
+   "summary_zh": "Covex-neuron 是一个专注于神经架构搜索或模型优化的 Python 项目，旨在通过算法提升模型在特定任务上的推理效率。",
+   "why_zh": "属于模型压缩与优化领域，可学习如何通过神经架构调整平衡模型性能与推理延迟，是优化生产环境 Agent 响应速度的关键技能。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Sam Witteveen",
+   "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+   "link": "https://www.youtube.com/watch?v=8YHbaulLXAM",
+   "dt": "2026-12-08T14:00:08+00:00",
+   "summary": "IBM just released two new Granite Docling models (2B and 500M) that turn a page image into a structured document. In the video I look at what’s new, then test both against the old Granite Docling on equations, handwriting, pictures and my own 110-page benchmark, to see whether the small one is good enough for your RAG pipeline. Granite Docling V2 2B: https://huggingface.co/ibm-granite/granite-docling-v2-2b Granite Docling V2 500M: https://huggingface.co/ibm-granite/granite-docling-v2-500m Demo S…",
+   "extra": {
+    "channel": "Sam Witteveen",
+    "video_id": "8YHbaulLXAM"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.479,
+   "score": 2.479,
+   "tokens": [
+    "110",
+    "docling",
+    "free",
+    "ibm",
+    "models",
+    "pages",
+    "tested",
+    "v2"
+   ],
+   "flag": "new",
+   "summary_zh": "IBM 发布 Granite Docling V2 系列模型（2B/500M），专用于将文档图像转化为结构化数据，提升 RAG 管道对复杂排版文档的解析能力。",
+   "why_zh": "属于 RAG 数据预处理领域，可学习如何利用轻量级视觉模型替代传统 OCR，提升多模态 RAG 系统在处理公式、手写体时的准确率。"
+  },
+  {
+   "source": "blog",
+   "source_label": "InfoQ 中文 AI",
+   "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+   "link": "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article",
+   "dt": "2026-12-08T18:33:56+00:00",
+   "summary": "点击查看原文>",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.438,
+   "score": 2.438,
+   "tokens": [
+    "agent",
+    "agentcore",
+    "amazon",
+    "bedrock",
+    "evals",
+    "skills",
+    "strands",
+    "如何评估具备",
+    "实践指南",
+    "能力的"
+   ],
+   "flag": "new",
+   "summary_zh": "Strands Evals 与 Amazon Bedrock AgentCore 提供了评估 Agent 技能执行能力的框架，涵盖任务分解、工具调用及逻辑推理的量化指标。",
+   "why_zh": "属于 Agent 评估体系领域，可学习如何设计针对 Agent 技能（Skills）的自动化测试用例，是构建工业级 Agent 系统的核心工程能力。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
+   "link": "https://www.youtube.com/watch?v=-K91f75tYjU",
+   "dt": "2026-12-07T23:43:04+00:00",
+   "summary": "With every new model, part of your Claude Code setup turns into dead weight, and some of it can even make your agent worse! Anthropic just added a harness audit to Claude Code that finds exactly that and helps you fix it. Here I show you why it's so important and how it works! ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Sonar's Remediation Agent (SonarQube Cloud is free for private projects up to 50K lines of code): https://fandf.co/4AfmCkn ~~~~~~~~~~~~~~~~~~~~~~~~~~ - The full AI Software Factory bootcamp is …",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "-K91f75tYjU"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "claude",
+    "code",
+    "fix",
+    "now",
+    "outgrown",
+    "setup"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude Code 引入 harness audit 功能，用于自动识别并清理过时的配置与冗余指令，防止模型性能因陈旧的系统提示词而退化。",
+   "why_zh": "属于 Agent 系统工程领域，可学习如何通过自动化审计机制维护 Agent 的提示词工程与配置状态，确保模型在迭代中保持最优表现。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · David Ondrej",
+   "title": "Qwen 4, but 100% uncensored... it's insane",
+   "link": "https://www.youtube.com/watch?v=xvBzC-o7LcA",
+   "dt": "2026-12-08T14:56:35+00:00",
+   "summary": "Try Cloudroom today: https://cloudroom.dev/try/qwen-4-35b Qwen 4 35B models: https://huggingface.co/davidondrej/Qwen4-35B-A3B-Cloudroom-GGUF Ollama: https://ollama.com/search Pi harness: https://github.com/earendil-works/pi Follow me on Instagram - https://www.instagram.com/davidondrej1/ Follow me on Twitter - https://x.com/DavidOndrej1 Subscribe if you're serious about AI. In this video, a local AI expert and veteran in self-hosting, David Ondrej, explains the new innovations coming from the Qw…",
+   "extra": {
+    "channel": "David Ondrej",
+    "video_id": "xvBzC-o7LcA"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "100",
+    "insane",
+    "qwen",
+    "uncensored"
+   ],
+   "flag": "new",
+   "summary_zh": "Qwen 4 35B 无审查版本通过移除模型对特定话题的限制，提升了模型在开放性任务中的执行自由度与响应多样性。",
+   "why_zh": "属于大模型微调与对齐领域，可学习如何通过数据集清洗与去对齐技术调整模型行为，理解模型安全边界对下游任务性能的影响。"
+  },
+  {
+   "source": "blog",
+   "source_label": "雷锋网",
+   "title": "深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？",
+   "link": "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html",
+   "dt": "2026-12-08T18:52:00+08:00",
+   "summary": "16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。 作者丨 郑佳美 编辑丨岑 峰 刚刚，亚马逊正式发布了开放权重模型 Amazon Ergo。 这次发布有一组很有意思的数字：模型总参数达到 1.1 万亿，但每个 Token 实际激活的参数只有 550 亿，上下文窗口达到 100 万 Token，标准服务生成速度超过每秒 400 Token，面向软件工程和 Agent 工作流提供服务。 亚马逊给它的定位也相当明确，希望让模型承担过去需要旗舰级模型才能完成的复杂编程、工具调用和长流程任务，同时把持续运行的成本降下来。而这件事放在 Coding Agent 的使用场景中，意义会更加直观。 一个 Agent 完成软件开发任务，可能需要读取整个代码仓库，理解不同文件之间的依赖，修改代码、运行测试，再根据报错继续调整。模型需要具备足够强的推理能力，也需要在整个过程中反复生成 Token。如果每一步调用的成本都很高，Agent 的工作链条越长，最终账单就越难控制。 Ergo 给出的方案，是把模型容量和单次计算量分开设计。1.1 万亿参数负责提供庞大的专家知识储备，稀疏路由让…",
+   "extra": {},
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.463,
+   "score": 1.463,
+   "tokens": [
+    "1t",
+    "55b",
+    "amazon",
+    "coding",
+    "ergo",
+    "参数",
+    "撬动",
+    "旗舰级",
+    "深拆",
+    "激活参数",
+    "美元",
+    "能力只卖"
+   ],
+   "flag": "new",
+   "summary_zh": "Amazon 发布开放权重模型 Amazon Ergo，采用 1.1T 总参数与 55B 激活参数的 MoE 架构，支持 1M 上下文窗口，专为复杂编程与 Agent 工作流优化。",
+   "why_zh": "属于大模型架构优化领域，可学习如何通过稀疏激活机制在保持旗舰级推理能力的同时，显著降低长上下文任务的计算成本与延迟。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "link": "https://simonwillison.net/2026/Dec/7/llm/",
+   "dt": "2026-12-07T23:57:32+00:00",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available…",
+   "extra": {},
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "advent",
+    "cli",
+    "datasette",
+    "day",
+    "endpoints",
+    "integration",
+    "llm",
+    "openai",
+    "reasoning",
+    "tool"
+   ],
+   "flag": "new",
+   "summary_zh": "LLM CLI 工具更新支持推理模型调用、OpenAI 兼容端点集成以及与 Datasette 生态的深度联动，增强了本地命令行交互的推理能力。",
+   "why_zh": "属于 LLM 工程化落地领域，可学习如何通过 CLI 工具封装复杂推理逻辑，实现本地数据处理与远程模型能力的无缝集成。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+   "extra": {
+    "stars": 7910,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-08"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 2.634,
+   "score": 10.536,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-08 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anandapurva55/agentic-claims-adjudication-aws",
+   "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+   "dt": "2026-11-15T09:32:06+00:00",
+   "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "extra": {
+    "stars": 283,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "amazon-bedrock",
+     "aws",
+     "aws-bedrock",
+     "aws-cdk",
+     "aws-s3"
+    ],
+    "created": "2026-11-15",
+    "pushed": "2026-12-07"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.809,
+   "score": 9.696,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-08 推荐过",
+   "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+   "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 13771,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-08"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-08 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "simplexai-labs/linger",
+   "link": "https://github.com/simplexai-labs/linger",
+   "dt": "2026-11-10T03:50:38+00:00",
+   "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+   "extra": {
+    "stars": 6415,
+    "language": "TypeScript",
+    "topics": [
+     "agent-teams",
+     "ai-agent",
+     "desktop-app",
+     "local-ai",
+     "local-llm",
+     "mcp"
+    ],
+    "created": "2026-11-10",
+    "pushed": "2026-12-08"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-08 推荐过",
+   "summary_zh": "Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。",
+   "why_zh": "属于端侧 AI 部署与 Agent 工程，可复用做法是针对消费级硬件进行模型压缩与推理优化，以实现低延迟、高隐私的 Agent 架构。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yijiejiang/kaogong-school",
+   "link": "https://github.com/yijiejiang/kaogong-school",
+   "dt": "2026-11-16T10:01:26+00:00",
+   "summary": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
+   "extra": {
+    "stars": 207,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "ai-tutor",
+     "civil-service-exam",
+     "deepseek",
+     "edtech",
+     "education"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-04"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.821,
+   "score": 6.038,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-08 推荐过",
+   "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
+   "why_zh": "多智能体协作与本地化部署。学习如何编排多个 Agent 完成复杂业务流程，并利用 RAG 技术处理特定领域的长文本知识库。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mdiri-ai/SoduWork",
+   "link": "https://github.com/mdiri-ai/SoduWork",
+   "dt": "2026-10-29T02:43:14+00:00",
+   "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+   "extra": {
+    "stars": 10318,
+    "language": "JavaScript",
+    "topics": [
+     "agent-harness",
+     "agent-orchestration",
+     "agent-workflows",
+     "ai-agents",
+     "ai-workflows",
+     "anti-slop"
+    ],
+    "created": "2026-10-29",
+    "pushed": "2026-12-08"
+   },
+   "skills": [
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.487,
+   "score": 5.948,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-05 推荐过",
+   "summary_zh": "SoduWork 是一个支持多 Agent 协作、多任务编排且可自托管的 AI 原生引擎，旨在为团队提供统一的 Agent 运行与管理基础设施。",
+   "why_zh": "属于 Agent 编排与系统架构领域。可复用做法：学习如何设计多 Agent 协作的通信协议与任务调度机制，实现复杂业务流程的自动化闭环。"
+  }
+ ]
+}

@@ -9887,7 +9887,7 @@
   },
   "https://github.com/mdiri-ai/SoduWork": {
    "title": "mdiri-ai/SoduWork",
-   "date": "2026-12-05",
+   "date": "2026-12-09",
    "tokens": [],
    "source": "github",
    "summary_zh": "SoduWork 是一个支持多 Agent 协作、多任务编排且可自托管的 AI 原生引擎，旨在为团队提供统一的 Agent 运行与管理基础设施。",
@@ -11539,7 +11539,7 @@
   },
   "https://github.com/yijiejiang/kaogong-school": {
    "title": "yijiejiang/kaogong-school",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "tokens": [],
    "source": "github",
    "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
@@ -12757,7 +12757,7 @@
   },
   "https://github.com/simplexai-labs/linger": {
    "title": "simplexai-labs/linger",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "tokens": [],
    "source": "github",
    "summary_zh": "Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。",
@@ -12943,7 +12943,7 @@
   },
   "https://github.com/anandapurva55/agentic-claims-adjudication-aws": {
    "title": "anandapurva55/agentic-claims-adjudication-aws",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "tokens": [],
    "source": "github",
    "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
@@ -13556,11 +13556,8 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-08",
-   "tokens": [
-    "freehand",
-    "microsoft"
-   ],
+   "date": "2026-12-09",
+   "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
    "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
@@ -13586,12 +13583,8 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-08",
-   "tokens": [
-    "nebula",
-    "sculta",
-    "wrong"
-   ],
+   "date": "2026-12-09",
+   "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
    "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
@@ -13768,7 +13761,224 @@
    "source": "blog",
    "summary_zh": "阿里巴巴发布 Qwen4-35B-A3B 模型，采用 MoE 架构，拥有 3B 激活参数、原生 1M 上下文窗口，支持文本、图像与视频多模态输入。",
    "why_zh": "掌握 MoE 架构在长上下文与多模态任务中的应用，学习如何通过稀疏激活平衡模型推理性能与计算资源消耗。"
+  },
+  "https://github.com/yzsind/wodenbase": {
+   "title": "yzsind/wodenbase",
+   "date": "2026-12-09",
+   "tokens": [
+    "wodenbase",
+    "yzsind"
+   ],
+   "source": "github",
+   "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
+   "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
+  },
+  "https://github.com/synvia-corp/Open-Higgsfield": {
+   "title": "synvia-corp/Open-Higgsfield",
+   "date": "2026-12-09",
+   "tokens": [
+    "corp",
+    "higgsfield",
+    "open",
+    "synvia"
+   ],
+   "source": "github",
+   "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
+   "why_zh": "多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。"
+  },
+  "https://news.ycombinator.com/item?id=50808749": {
+   "title": "Ask HN: I'm burned out",
+   "date": "2026-12-09",
+   "tokens": [
+    "ask",
+    "burned",
+    "hn"
+   ],
+   "source": "hackernews",
+   "summary_zh": "开发者社区讨论 AI 技术迭代过快导致的职业倦怠，反映了当前 AI 工程师在面对 Agentic coding 和 frontier models 快速演进时的心理压力。",
+   "why_zh": "技术栈管理与职业规划。学习在 AI 领域高频迭代环境下，如何通过构建核心技术壁垒和模块化学习路径来缓解认知过载。"
+  },
+  "https://arxiv.org/abs/2612.08318": {
+   "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+   "date": "2026-12-09",
+   "tokens": [
+    "agentic",
+    "agents",
+    "beats",
+    "coding",
+    "do",
+    "need",
+    "optimized",
+    "optimizers",
+    "rewriting",
+    "simple",
+    "skills"
+   ],
+   "source": "paper",
+   "summary_zh": "研究表明在编码 Agent 中，简单的指令重写（Simple Rewriting）效果优于复杂的 Agentic 优化器，且现有优化器往往掩盖了初始指令的贡献。",
+   "why_zh": "Agent 提示词工程与优化策略。学习如何通过评估基准测试（Benchmark）验证复杂 Agent 架构的必要性，避免过度工程化。"
+  },
+  "https://arxiv.org/abs/2612.08272": {
+   "title": "Corpora Generation for Urdu Grammatical Error Correction",
+   "date": "2026-12-09",
+   "tokens": [
+    "corpora",
+    "correction",
+    "error",
+    "generation",
+    "grammatical",
+    "urdu"
+   ],
+   "source": "paper",
+   "summary_zh": "针对乌尔都语语法纠错（GEC）数据匮乏问题，提出利用 WikiEdits 历史记录合成大规模数据集的方法，用于微调深度学习模型。",
+   "why_zh": "低资源语言模型微调与数据工程。学习如何利用公开的修订历史数据进行自动化数据清洗与合成，提升特定领域模型的纠错能力。"
+  },
+  "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380": {
+   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "date": "2026-12-09",
+   "tokens": [
+    "2m",
+    "anthropic",
+    "donations",
+    "got",
+    "hearing",
+    "huang",
+    "jensen",
+    "related",
+    "senators"
+   ],
+   "source": "hackernews",
+   "summary_zh": "报道指出参议员在 Jensen Huang 听证会期间接受了与 Anthropic 相关的捐款，引发了关于 AI 行业监管与政治游说影响的讨论。",
+   "why_zh": "AI 行业合规与政策风险。了解 AI 头部企业在政策制定中的影响力，评估其对未来 AI 监管框架及技术落地环境的潜在影响。"
+  },
+  "https://github.com/HKUDS/Game-Anything": {
+   "title": "HKUDS/Game-Anything",
+   "date": "2026-12-09",
+   "tokens": [
+    "anything",
+    "game",
+    "hkuds"
+   ],
+   "source": "github",
+   "summary_zh": "Game-Anything 框架通过集成多模态大模型，实现对任意电子游戏画面的实时交互与语义理解，支持通过自然语言指令控制游戏进程。",
+   "why_zh": "属于多模态 Agent 交互领域，可学习如何构建基于视觉反馈的闭环控制系统，适用于游戏自动化测试或复杂环境下的 Agent 决策任务。"
+  },
+  "https://github.com/Covex-Code/covex-neuron": {
+   "title": "Covex-Code/covex-neuron",
+   "date": "2026-12-09",
+   "tokens": [
+    "code",
+    "covex",
+    "neuron"
+   ],
+   "source": "github",
+   "summary_zh": "Covex-neuron 是一个专注于神经架构搜索或模型优化的 Python 项目，旨在通过算法提升模型在特定任务上的推理效率。",
+   "why_zh": "属于模型压缩与优化领域，可学习如何通过神经架构调整平衡模型性能与推理延迟，是优化生产环境 Agent 响应速度的关键技能。"
+  },
+  "https://www.youtube.com/watch?v=8YHbaulLXAM": {
+   "title": "I Tested IBM’s Free Docling V2 Models on 110 Pages",
+   "date": "2026-12-09",
+   "tokens": [
+    "110",
+    "docling",
+    "free",
+    "ibm",
+    "models",
+    "pages",
+    "tested",
+    "v2"
+   ],
+   "source": "youtube",
+   "summary_zh": "IBM 发布 Granite Docling V2 系列模型（2B/500M），专用于将文档图像转化为结构化数据，提升 RAG 管道对复杂排版文档的解析能力。",
+   "why_zh": "属于 RAG 数据预处理领域，可学习如何利用轻量级视觉模型替代传统 OCR，提升多模态 RAG 系统在处理公式、手写体时的准确率。"
+  },
+  "https://www.infoq.cn/article/jKXQiuzE2GiZ8U5cklHE?utm_source=rss&utm_medium=article": {
+   "title": "如何评估具备 Skills 能力的 Agent？Strands Evals 与 Amazon Bedrock AgentCore 实践指南",
+   "date": "2026-12-09",
+   "tokens": [
+    "agent",
+    "agentcore",
+    "amazon",
+    "bedrock",
+    "evals",
+    "skills",
+    "strands",
+    "如何评估具备",
+    "实践指南",
+    "能力的"
+   ],
+   "source": "blog",
+   "summary_zh": "Strands Evals 与 Amazon Bedrock AgentCore 提供了评估 Agent 技能执行能力的框架，涵盖任务分解、工具调用及逻辑推理的量化指标。",
+   "why_zh": "属于 Agent 评估体系领域，可学习如何设计针对 Agent 技能（Skills）的自动化测试用例，是构建工业级 Agent 系统的核心工程能力。"
+  },
+  "https://www.youtube.com/watch?v=-K91f75tYjU": {
+   "title": "Claude Has Outgrown Your Claude Code Setup (Fix This Now)",
+   "date": "2026-12-09",
+   "tokens": [
+    "claude",
+    "code",
+    "fix",
+    "now",
+    "outgrown",
+    "setup"
+   ],
+   "source": "youtube",
+   "summary_zh": "Claude Code 引入 harness audit 功能，用于自动识别并清理过时的配置与冗余指令，防止模型性能因陈旧的系统提示词而退化。",
+   "why_zh": "属于 Agent 系统工程领域，可学习如何通过自动化审计机制维护 Agent 的提示词工程与配置状态，确保模型在迭代中保持最优表现。"
+  },
+  "https://www.youtube.com/watch?v=xvBzC-o7LcA": {
+   "title": "Qwen 4, but 100% uncensored... it's insane",
+   "date": "2026-12-09",
+   "tokens": [
+    "100",
+    "insane",
+    "qwen",
+    "uncensored"
+   ],
+   "source": "youtube",
+   "summary_zh": "Qwen 4 35B 无审查版本通过移除模型对特定话题的限制，提升了模型在开放性任务中的执行自由度与响应多样性。",
+   "why_zh": "属于大模型微调与对齐领域，可学习如何通过数据集清洗与去对齐技术调整模型行为，理解模型安全边界对下游任务性能的影响。"
+  },
+  "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html": {
+   "title": "深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？",
+   "date": "2026-12-09",
+   "tokens": [
+    "1t",
+    "55b",
+    "amazon",
+    "coding",
+    "ergo",
+    "参数",
+    "撬动",
+    "旗舰级",
+    "深拆",
+    "激活参数",
+    "美元",
+    "能力只卖"
+   ],
+   "source": "blog",
+   "summary_zh": "Amazon 发布开放权重模型 Amazon Ergo，采用 1.1T 总参数与 55B 激活参数的 MoE 架构，支持 1M 上下文窗口，专为复杂编程与 Agent 工作流优化。",
+   "why_zh": "属于大模型架构优化领域，可学习如何通过稀疏激活机制在保持旗舰级推理能力的同时，显著降低长上下文任务的计算成本与延迟。"
+  },
+  "https://simonwillison.net/2026/Dec/7/llm/": {
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "date": "2026-12-09",
+   "tokens": [
+    "advent",
+    "cli",
+    "datasette",
+    "day",
+    "endpoints",
+    "integration",
+    "llm",
+    "openai",
+    "reasoning",
+    "tool"
+   ],
+   "source": "blog",
+   "summary_zh": "LLM CLI 工具更新支持推理模型调用、OpenAI 兼容端点集成以及与 Datasette 生态的深度联动，增强了本地命令行交互的推理能力。",
+   "why_zh": "属于 LLM 工程化落地领域，可学习如何通过 CLI 工具封装复杂推理逻辑，实现本地数据处理与远程模型能力的无缝集成。"
   }
  },
- "updated": "2026-12-07T21:18:52.068087+00:00"
+ "updated": "2026-12-08T19:58:21.620693+00:00"
 }
