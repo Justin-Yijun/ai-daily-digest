@@ -12757,7 +12757,7 @@
   },
   "https://github.com/simplexai-labs/linger": {
    "title": "simplexai-labs/linger",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "tokens": [],
    "source": "github",
    "summary_zh": "Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。",
@@ -12943,7 +12943,7 @@
   },
   "https://github.com/anandapurva55/agentic-claims-adjudication-aws": {
    "title": "anandapurva55/agentic-claims-adjudication-aws",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "tokens": [],
    "source": "github",
    "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
@@ -13556,7 +13556,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13583,7 +13583,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -13764,24 +13764,16 @@
   },
   "https://github.com/yzsind/wodenbase": {
    "title": "yzsind/wodenbase",
-   "date": "2026-12-09",
-   "tokens": [
-    "wodenbase",
-    "yzsind"
-   ],
+   "date": "2026-12-10",
+   "tokens": [],
    "source": "github",
    "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
    "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
   },
   "https://github.com/synvia-corp/Open-Higgsfield": {
    "title": "synvia-corp/Open-Higgsfield",
-   "date": "2026-12-09",
-   "tokens": [
-    "corp",
-    "higgsfield",
-    "open",
-    "synvia"
-   ],
+   "date": "2026-12-10",
+   "tokens": [],
    "source": "github",
    "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
    "why_zh": "多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。"
@@ -13978,7 +13970,223 @@
    "source": "blog",
    "summary_zh": "LLM CLI 工具更新支持推理模型调用、OpenAI 兼容端点集成以及与 Datasette 生态的深度联动，增强了本地命令行交互的推理能力。",
    "why_zh": "属于 LLM 工程化落地领域，可学习如何通过 CLI 工具封装复杂推理逻辑，实现本地数据处理与远程模型能力的无缝集成。"
+  },
+  "https://arxiv.org/abs/2612.11826": {
+   "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+   "date": "2026-12-10",
+   "tokens": [
+    "671b",
+    "70b",
+    "8b",
+    "agentic",
+    "ai",
+    "full",
+    "guardrails",
+    "language",
+    "llms",
+    "model",
+    "neuro",
+    "orthogonal",
+    "outperforms",
+    "platform",
+    "safety",
+    "scaling",
+    "small",
+    "stack",
+    "symbolic",
+    "ypipe"
+   ],
+   "source": "paper",
+   "summary_zh": "YPipe 平台通过正交缩放技术，利用 0.8B 参数的小模型在 AI 安全防护任务中超越了 70B-671B 参数的 LLM。",
+   "why_zh": "模型优化与架构设计。学习如何通过神经符号 AI 架构替代单纯的参数规模堆叠，实现特定任务的高效能表现。"
+  },
+  "https://arxiv.org/abs/2612.11766": {
+   "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+   "date": "2026-12-10",
+   "tokens": [
+    "agent",
+    "graph",
+    "grounded",
+    "line",
+    "maintenance",
+    "multimodal",
+    "operations",
+    "power",
+    "trustworthy"
+   ],
+   "source": "paper",
+   "summary_zh": "提出一种图基础且具备物理感知的多模态 Agent 框架，用于电力基础设施的故障检测、风险评估及决策支持。",
+   "why_zh": "多模态 Agent 落地。掌握将领域知识图谱与视觉模型结合的方法，解决 Agent 在高可靠性工业场景下的可信度问题。"
+  },
+  "https://github.com/RUC-NLPIR/CoworkOS": {
+   "title": "RUC-NLPIR/CoworkOS",
+   "date": "2026-12-10",
+   "tokens": [
+    "coworkos",
+    "nlpir",
+    "ruc"
+   ],
+   "source": "github",
+   "summary_zh": "CoworkOS 是一个支持长周期任务执行与人机协作的 Agent 框架，旨在优化复杂工作流中的人机交互。",
+   "why_zh": "Agent 编排与人机协作。学习如何设计长周期任务的执行 harness，提升 Agent 在复杂业务流程中的可控性与协作效率。"
+  },
+  "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": {
+   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+   "date": "2026-12-10",
+   "tokens": [
+    "art",
+    "claude",
+    "computer",
+    "donald",
+    "knuth",
+    "lecture",
+    "programming"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Donald Knuth 在讲座中探讨了 Claude 等现代 AI 工具在计算机程序设计艺术中的角色与影响。",
+   "why_zh": "AI 工程哲学。通过计算机科学泰斗视角审视 AI 辅助编程，反思工具对算法思维与代码质量的深层影响。"
+  },
+  "https://news.ycombinator.com/item?id=50822944": {
+   "title": "Why are we taking AI executives seriously?",
+   "date": "2026-12-10",
+   "tokens": [
+    "ai",
+    "executives",
+    "seriously",
+    "taking",
+    "we"
+   ],
+   "source": "hackernews",
+   "summary_zh": "探讨 AI 行业中对高管言论的盲目追捧现象，呼吁在 AI 发展评估中保持批判性思维与理性分析。",
+   "why_zh": "技术评估与行业洞察。培养在 AI  hype 周期中识别技术实质与商业叙事的能力，避免盲从技术路线图。"
+  },
+  "https://github.com/AetherLabsAI/GameAnything": {
+   "title": "AetherLabsAI/GameAnything",
+   "date": "2026-12-10",
+   "tokens": [
+    "aetherlabsai",
+    "gameanything"
+   ],
+   "source": "github",
+   "summary_zh": "GameAnything 利用编码 Agent 将多媒体内容自动转化为游戏模组，通过对话即可完成构建、测试与迭代。",
+   "why_zh": "Agent 工作流自动化。学习如何集成多种编码 Agent 实现端到端的复杂内容生成与自动化测试闭环。"
+  },
+  "https://github.com/onuncapca1973/patchmind-free-api-for-blender": {
+   "title": "onuncapca1973/patchmind-free-api-for-blender",
+   "date": "2026-12-10",
+   "tokens": [
+    "api",
+    "blender",
+    "free",
+    "onuncapca1973",
+    "patchmind"
+   ],
+   "source": "github",
+   "summary_zh": "PatchMind 为 Blender 提供免费 AI 插件，支持通过选区、面或对象进行局部重绘、重塑及材质替换，无需 API Key。",
+   "why_zh": "属于 AI 辅助创作工具开发。可学习如何通过 Blender Python API 结合本地推理模型实现局部图像生成与几何编辑。"
+  },
+  "https://github.com/earayu/Mingle": {
+   "title": "earayu/Mingle",
+   "date": "2026-12-10",
+   "tokens": [
+    "earayu",
+    "mingle"
+   ],
+   "source": "github",
+   "summary_zh": "Mingle 是一个本地运行的 Agent 框架，支持将 AI 助手集成至主流聊天应用中，无需后端服务器。",
+   "why_zh": "属于端侧 Agent 架构设计。可学习如何利用本地 LLM 运行环境与即时通讯协议进行低延迟的 Agent 交互集成。"
+  },
+  "https://huggingface.co/blog/allenai/specter3": {
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "date": "2026-12-10",
+   "tokens": [
+    "embeddings",
+    "patent",
+    "retrieval",
+    "scientific",
+    "search",
+    "specter3"
+   ],
+   "source": "blog",
+   "summary_zh": "SPECTER3 专为科学文献搜索与专利检索优化的 Embedding 模型，提升了学术领域语义匹配的准确度。",
+   "why_zh": "属于 RAG 与向量检索优化。可学习针对特定垂直领域（如学术、专利）进行 Embedding 模型微调与检索增强策略。"
+  },
+  "https://www.youtube.com/watch?v=q3b7xJ_6svY": {
+   "title": "How coding agents like Codex are expanding Netlify’s audience",
+   "date": "2026-12-10",
+   "tokens": [
+    "agents",
+    "audience",
+    "codex",
+    "coding",
+    "expanding",
+    "like",
+    "netlify"
+   ],
+   "source": "youtube",
+   "summary_zh": "Netlify 通过集成 Codex 等编码 Agent，将开发平台受众从专业开发者扩展至普通用户，日均新增用户达 9.5 万。",
+   "why_zh": "属于 AI 赋能产品增长。可学习如何通过编码 Agent 降低开发门槛，实现产品从专业工具向大众化平台的转型。"
+  },
+  "https://www.youtube.com/watch?v=-sltx43yKww": {
+   "title": "LangSmith Managed Agents: Build and Deploy Persistent Agents",
+   "date": "2026-12-10",
+   "tokens": [
+    "agents",
+    "build",
+    "deploy",
+    "langsmith",
+    "managed",
+    "persistent"
+   ],
+   "source": "youtube",
+   "summary_zh": "LangSmith Managed Agents 提供了一套构建、部署及优化持久化 Agent 的基础设施，支持自然语言定义与实时修正。",
+   "why_zh": "属于 AgentOps 与持续集成。可学习如何构建 Agent 运行时环境，以及如何通过反馈闭环实现 Agent 的记忆更新与迭代。"
+  },
+  "https://huggingface.co/blog/recall-eval": {
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "date": "2026-12-10",
+   "tokens": [
+    "agent",
+    "answer",
+    "eval",
+    "find",
+    "introducing",
+    "memory",
+    "recall"
+   ],
+   "source": "blog",
+   "summary_zh": "recall-eval 是一个用于评估 Agent 记忆检索能力的工具，旨在量化 Agent 在复杂任务中从历史记录提取信息的效果。",
+   "why_zh": "属于 Agent 评估体系。可学习如何设计针对长短期记忆（Memory）的基准测试，以量化评估 Agent 的上下文召回准确率。"
+  },
+  "https://www.langchain.com/blog/citizen-evaluator-developer": {
+   "title": "The Citizen Evaluator: the missing half of the Citizen Developer",
+   "date": "2026-12-10",
+   "tokens": [
+    "citizen",
+    "developer",
+    "evaluator",
+    "half",
+    "missing"
+   ],
+   "source": "blog",
+   "summary_zh": "LangChain 提出 Citizen Evaluator 概念，强调业务专家 (SMEs) 在 Agent 生产环境中的评估与持续优化作用。",
+   "why_zh": "属于 LLM Ops 领域，掌握通过人机协作闭环优化 Agent 行为的评估流程，是构建生产级 Agent 系统的核心能力。"
+  },
+  "https://www.youtube.com/watch?v=9f252QTA8XE": {
+   "title": "How Frontier LLMs Actually Run on Thousands of GPUs",
+   "date": "2026-12-10",
+   "tokens": [
+    "actually",
+    "frontier",
+    "gpus",
+    "llms",
+    "run",
+    "thousands"
+   ],
+   "source": "youtube",
+   "summary_zh": "Verda Inference 提供兼容 OpenAI API 的推理服务，支持 GLM-5.4 和 DeepSeek V4.1 Flash 等前沿模型。",
+   "why_zh": "属于 LLM 推理工程，了解如何通过 API 聚合服务降低大规模模型部署成本，是优化 Agent 架构成本效益的实践路径。"
   }
  },
- "updated": "2026-12-08T19:58:21.620693+00:00"
+ "updated": "2026-12-09T23:00:10.681907+00:00"
 }
