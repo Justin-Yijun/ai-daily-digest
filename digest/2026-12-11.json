@@ -1,0 +1,639 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11 09:00",
+ "source_count": {
+  "github": 67,
+  "youtube": 38,
+  "blog": 80,
+  "paper": 24,
+  "hackernews": 10
+ },
+ "failures": {},
+ "failure_errors": {},
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+   "link": "https://arxiv.org/abs/2612.13750",
+   "dt": "2026-12-10T00:00:00-05:00",
+   "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct teacher using teacher-generated one-sentence summaries, requiring no human-written training summaries. The distillation targets a strict output contract: every summary is constrained",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "adaptation",
+    "compact",
+    "enterprise",
+    "finesum",
+    "issue",
+    "kb",
+    "llm",
+    "retrieval",
+    "summarization"
+   ],
+   "flag": "new",
+   "summary_zh": "FineSum 提出一种基于 LLaMA-3.3-70B 蒸馏的 8B 参数模型，专门用于企业技术支持日志的降噪与单句摘要生成，以提升检索与分类系统的准确性。",
+   "why_zh": "属于 LLM 蒸馏与领域适配范畴，可复用做法包括利用 Teacher 模型生成伪标签进行小模型微调，解决长文本日志的结构化处理问题。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling",
+   "link": "https://arxiv.org/abs/2612.13892",
+   "dt": "2026-12-10T00:00:00-05:00",
+   "summary": "arXiv:2612.13892v1 Announce Type: new Abstract: We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual bypass. Such architectures suffer from a training-test mismatch where intermediate self-attention layers tend to overfit during training, leading to to a severe covariate shift at inference time. We iden",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "training_serving",
+    "llm_fundamentals",
+    "system_design"
+   ],
+   "learn_score": 3.094,
+   "score": 6.188,
+   "tokens": [
+    "architecture",
+    "based",
+    "killed",
+    "labeling",
+    "model",
+    "refinement",
+    "revisiting",
+    "sequence",
+    "transformer",
+    "who"
+   ],
+   "flag": "new",
+   "summary_zh": "研究重新审视了序列标注中的迭代细化模型，通过将自注意力机制条件化于中间预测状态而非直接残差连接，解决了训练与推理时的分布偏移问题。",
+   "why_zh": "属于序列标注架构优化范畴，可复用做法是分析迭代式推理中的 Drift States 机制，优化多轮生成任务的稳定性。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "GitLab pushes a prompt injection to every instance",
+   "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "dt": "2026-12-10T20:13:06+00:00",
+   "summary": "",
+   "extra": {
+    "points": 370,
+    "comments": 221,
+    "hn_link": "https://news.ycombinator.com/item?id=50843712"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.7,
+   "score": 6.066,
+   "tokens": [
+    "every",
+    "gitlab",
+    "injection",
+    "instance",
+    "prompt",
+    "pushes"
+   ],
+   "flag": "new",
+   "summary_zh": "GitLab 在其系统中引入了可能导致提示词注入风险的 AI 功能，引发了关于企业级 AI 应用安全边界与防御机制的广泛讨论。",
+   "why_zh": "属于 AI 安全与防御范畴，可复用做法包括在 Agent 系统中实施严格的 Prompt 隔离与输入过滤，防止恶意指令劫持。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "AmphionTeam/AmphionLive",
+   "link": "https://github.com/AmphionTeam/AmphionLive",
+   "dt": "2026-11-12T12:28:13+00:00",
+   "summary": "AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness.",
+   "extra": {
+    "stars": 216,
+    "language": "TypeScript",
+    "topics": [
+     "agent",
+     "full-duplex",
+     "harness",
+     "speech",
+     "voice-agent"
+    ],
+    "created": "2026-11-12",
+    "pushed": "2026-12-10"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.756,
+   "score": 5.855,
+   "tokens": [
+    "amphionlive",
+    "amphionteam"
+   ],
+   "flag": "new",
+   "summary_zh": "AmphionLive 是一个开源的全双工语音交互 Agent，提供完整的模型、数据及交互框架，支持实时语音对话任务。",
+   "why_zh": "属于语音交互 Agent 开发范畴，可复用做法包括全双工流式处理架构与端到端语音模型集成，适用于构建低延迟实时对话系统。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Qwen-SVG",
+   "link": "https://github.com/QwenLM/Qwen-SVG",
+   "dt": "2026-12-10T12:50:21+00:00",
+   "summary": "",
+   "extra": {
+    "points": 637,
+    "comments": 88,
+    "hn_link": "https://news.ycombinator.com/item?id=50837516"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.804,
+   "tokens": [
+    "qwen",
+    "svg"
+   ],
+   "flag": "new",
+   "summary_zh": "Qwen-SVG 探索了利用 Qwen 系列模型直接生成 SVG 矢量图形的能力，展示了多模态模型在代码与图形生成任务上的潜力。",
+   "why_zh": "属于多模态生成范畴，可复用做法包括利用 LLM 编写结构化代码（如 SVG）实现复杂视觉输出，适用于需要精准控制图形布局的场景。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "gary23w/f-ck_data_brokers",
+   "link": "https://github.com/gary23w/f-ck_data_brokers",
+   "dt": "2026-11-26T17:53:07+00:00",
+   "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+   "extra": {
+    "stars": 5284,
+    "language": "Python",
+    "topics": [
+     "ccpa",
+     "cli",
+     "data-brokers",
+     "data-deletion",
+     "gdpr",
+     "lgpd"
+    ],
+    "created": "2026-11-26",
+    "pushed": "2026-12-10"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.06,
+   "tokens": [
+    "brokers",
+    "ck",
+    "data",
+    "gary23w"
+   ],
+   "flag": "new",
+   "summary_zh": "f-ck_data_brokers 是一个自动化 Python 脚本，通过模拟用户行为向数据经纪商发送删除请求，实现个人数据隐私保护。",
+   "why_zh": "属于自动化脚本与隐私工程范畴，可复用做法包括利用 Python 模拟 Web 交互与自动化表单提交，适用于构建数据合规与隐私保护工具。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "alibaba/open-guardrail",
+   "link": "https://github.com/alibaba/open-guardrail",
+   "dt": "2026-11-04T08:56:04+00:00",
+   "summary": "Don't just filter what AI agents say — gate what they do. Deterministic, evidence-based action guardrails for AI agents & production workflows.",
+   "extra": {
+    "stars": 164,
+    "language": "Go",
+    "topics": [
+     "agent",
+     "agent-safety",
+     "ai-agents",
+     "ai-security",
+     "ci-cd",
+     "harness"
+    ],
+    "created": "2026-11-04",
+    "pushed": "2026-12-10"
+   },
+   "skills": [],
+   "learn_score": 0.675,
+   "score": 2.17,
+   "tokens": [
+    "alibaba",
+    "guardrail",
+    "open"
+   ],
+   "flag": "new",
+   "summary_zh": "Alibaba 开源的 Open-Guardrail 提供了一套确定性、基于证据的 AI Agent 动作防护机制，用于在生产工作流中限制 Agent 的具体操作行为。",
+   "why_zh": "属于 AI 安全与治理领域，可学习如何通过确定性规则而非仅靠 Prompt 约束 Agent 的执行边界，提升生产环境的安全性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "NandhaKishorM/laya",
+   "link": "https://github.com/NandhaKishorM/laya",
+   "dt": "2026-09-18T04:46:33+00:00",
+   "summary": "Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.",
+   "extra": {
+    "stars": 36294,
+    "language": "Python",
+    "topics": [
+     "calibration",
+     "classification",
+     "decision-model",
+     "huggingface",
+     "jev",
+     "modernbert"
+    ],
+    "created": "2026-09-18",
+    "pushed": "2026-12-09"
+   },
+   "skills": [],
+   "learn_score": 0.54,
+   "score": 2.16,
+   "tokens": [
+    "laya",
+    "nandhakishorm"
+   ],
+   "flag": "new",
+   "summary_zh": "Laya 是一个非自回归 System 1 决策引擎，支持在单次前向传播中完成多语言文本的类型化选择、评分及是非判断，并具备自动路由功能。",
+   "why_zh": "属于推理优化与 Agent 决策架构，学习如何通过非自回归架构降低复杂决策任务的延迟，以及如何构建高效的路由分发机制。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)",
+   "link": "https://www.youtube.com/watch?v=pswPMk4qqr4",
+   "dt": "2026-12-10T01:00:06+00:00",
+   "summary": "Anthropic plants fake keys to catch its own AI agents, and it's one of the easiest security wins you can add to your coding agent right now. Your guardrails are still worth having, but a good prompt injection or a really determined agent is going to find a way around them. A honeytoken stops your agent the moment it touches a fake key, no matter how it got there! I'll also show you the hook and how you can set this up yourself in just a few minutes. ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Arcade lets your …",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "pswPMk4qqr4"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "against",
+    "agents",
+    "anthropic",
+    "defense",
+    "genius",
+    "just",
+    "now",
+    "rogue",
+    "set",
+    "shared",
+    "up"
+   ],
+   "flag": "new",
+   "summary_zh": "通过在代码库中植入 Honeytoken（诱饵密钥），当 AI Agent 触碰该密钥时立即触发警报，从而有效防御 Agent 越权或恶意行为。",
+   "why_zh": "属于 Agent 安全防御工程，学习利用诱饵机制（Honeytoken）作为最后一道防线，实现对 Agent 异常行为的实时监控与阻断。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Latent Space",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "link": "https://latent.space/p/lovable/",
+   "dt": "2026-12-10T21:51:50+00:00",
+   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable cofounder and CTO Fabian ...",
+   "extra": {},
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "13b",
+    "coding",
+    "engineering",
+    "fm",
+    "inside",
+    "latent",
+    "lovable",
+    "machine",
+    "space",
+    "special",
+    "syntax",
+    "vibe"
+   ],
+   "flag": "new",
+   "summary_zh": "Lovable 团队分享了构建 AI 编程平台的技术细节，重点介绍了通过大规模并行 Agent 采样与自动化编译验证来提升代码生成质量的方法。",
+   "why_zh": "属于 Agent 协作与代码生成领域，学习如何利用大规模并行采样与自动化验证流水线（Verification Pipeline）提升 Agent 任务的鲁棒性。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "Getting started with ChatGPT Space",
+   "link": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+   "dt": "2026-12-10T17:00:02+00:00",
+   "summary": "ChatGPT Space is a place to create, organize, and share your work in ChatGPT. You can build interactive pages and presentations with ChatGPT and invite others to work on them with you. In this video, we’ll show you how to create your first page from scratch or from an existing chat, edit it with ChatGPT, and invite others to collaborate. We’ll also cover how to use connected apps to keep your page up to date automatically. Get started with ChatGPT Space: https://chatgpt.com/space?utm_source=yout…",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "2JThQ9PPw7s"
+   },
+   "skills": [
+    "system_design"
+   ],
+   "learn_score": 1.913,
+   "score": 1.913,
+   "tokens": [
+    "chatgpt",
+    "getting",
+    "space",
+    "started"
+   ],
+   "flag": "new",
+   "summary_zh": "ChatGPT Space 允许用户在 ChatGPT 中创建、组织并共享交互式页面，支持通过对话实时编辑内容并进行多人协作。",
+   "why_zh": "属于 AI 应用交互设计，了解如何将非结构化的对话内容转化为结构化的交互式页面，提升 AI 辅助生产力的协作效率。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed",
+   "link": "https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/",
+   "dt": "2026-12-10T04:21:02+00:00",
+   "summary": "MiniMax has open-sourced MFlashKV, a GPU-driven NVMe engine that serves sparse-attention KV cache from SSDs. On MiniMax-M4 agent traces it matched all-HBM throughput, then scaled to 53.8K tokens/s. The post MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "training_serving",
+    "llm_fundamentals"
+   ],
+   "learn_score": 1.734,
+   "score": 1.734,
+   "tokens": [
+    "cache",
+    "engine",
+    "hbm",
+    "kv",
+    "mflashkv",
+    "minimax",
+    "open",
+    "sources",
+    "speed",
+    "ssd"
+   ],
+   "flag": "new",
+   "summary_zh": "MiniMax 开源了 MFlashKV，这是一款 GPU 驱动的 NVMe 引擎，通过将稀疏注意力 KV Cache 卸载至 SSD，实现了接近 HBM 的吞吐性能。",
+   "why_zh": "属于大模型推理优化领域，学习如何通过 KV Cache 卸载技术解决长上下文推理中的显存瓶颈，实现高吞吐的推理服务部署。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Google DeepMind",
+   "title": "Nano Banana 3: Built for creative work",
+   "link": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+   "dt": "2026-12-08T16:56:53+00:00",
+   "summary": "Nano Banana 3 moves beyond one-shot image generation to give you hands-on control over your visuals. Instead of starting over with every turn, the model understands the individual parts of your image, so you can isolate, move, or resize elements while keeping the rest of your picture consistent, using a simple tap, movement, scribble, or prompt. Nano Banana 3 is rolling out globally across Google products including the Gemini app, the Gemini API, Gemini for business and more. Features, limits an…",
+   "extra": {
+    "channel": "Google DeepMind",
+    "video_id": "Np09kWcQXzU"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.454,
+   "score": 1.454,
+   "tokens": [
+    "banana",
+    "built",
+    "creative",
+    "nano",
+    "work"
+   ],
+   "flag": "new",
+   "summary_zh": "Google DeepMind 发布 Nano Banana 3，支持对生成图像中的特定元素进行隔离、移动和缩放，通过交互式操作保持图像整体的一致性。",
+   "why_zh": "属于图像生成与编辑领域，掌握基于掩码或语义分割的局部重绘技术，可复用于构建具备精细化控制能力的 AI 视觉创作工具。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "dt": "2026-12-09T23:56:27+00:00",
+   "summary": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve local models that can then be prompted through Datasette Agent . In this video I demonstrate the new plugin running both Qwen 3.5 4B (2.7 GB) and Qwen 4 35B-A3B (58.8 GB) to explore data in Datasette, answer questions, and even build a custom dashboard using Datasette Apps . Sin…",
+   "extra": {},
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "advent",
+    "analyze",
+    "apps",
+    "build",
+    "custom",
+    "data",
+    "datasette",
+    "day",
+    "inside",
+    "like",
+    "llms",
+    "local",
+    "qwen",
+    "running"
+   ],
+   "flag": "new",
+   "summary_zh": "Datasette 推出 datasette-llama-server 插件，通过 llama.cpp 子进程在本地运行 Qwen 等模型，实现数据分析与自定义 Agent 应用开发。",
+   "why_zh": "属于本地化 LLM 部署与数据工程领域，学习将轻量级推理引擎集成至数据分析工具链的方法，可复用于构建隐私敏感型数据处理 Agent。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 9810,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-10"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 2.634,
+   "score": 10.536,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-10 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anandapurva55/agentic-claims-adjudication-aws",
+   "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+   "dt": "2026-11-15T09:32:06+00:00",
+   "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "extra": {
+    "stars": 284,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "amazon-bedrock",
+     "aws",
+     "aws-bedrock",
+     "aws-cdk",
+     "aws-s3"
+    ],
+    "created": "2026-11-15",
+    "pushed": "2026-12-07"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.809,
+   "score": 9.7,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-10 推荐过",
+   "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+   "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/wodenbase",
+   "link": "https://github.com/yzsind/wodenbase",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 274,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "postgresql",
+     "rag"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-10"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.243,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-10 推荐过",
+   "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
+   "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 17479,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-10"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-10 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "simplexai-labs/linger",
+   "link": "https://github.com/simplexai-labs/linger",
+   "dt": "2026-11-10T03:50:38+00:00",
+   "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own.",
+   "extra": {
+    "stars": 6519,
+    "language": "TypeScript",
+    "topics": [
+     "agent-teams",
+     "ai-agent",
+     "desktop-app",
+     "local-ai",
+     "local-llm",
+     "mcp"
+    ],
+    "created": "2026-11-10",
+    "pushed": "2026-12-10"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-10 推荐过",
+   "summary_zh": "Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。",
+   "why_zh": "属于端侧 AI 部署与 Agent 工程，可复用做法是针对消费级硬件进行模型压缩与推理优化，以实现低延迟、高隐私的 Agent 架构。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "synvia-corp/Open-Higgsfield",
+   "link": "https://github.com/synvia-corp/Open-Higgsfield",
+   "dt": "2026-12-04T00:36:38+00:00",
+   "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "extra": {
+    "stars": 254,
+    "language": "JavaScript",
+    "topics": [
+     "ai-agent",
+     "ai-video",
+     "fastapi",
+     "flux",
+     "generative-ai",
+     "higgsfield"
+    ],
+    "created": "2026-12-04",
+    "pushed": "2026-12-09"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.859,
+   "score": 6.33,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-10 推荐过",
+   "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
+   "why_zh": "多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。"
+  }
+ ]
+}

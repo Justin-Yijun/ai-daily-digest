@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-11 · AI 前沿日报</title>
+<meta name="description" content="2026-12-11 AI / LLM / Agent 前沿日报">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/rss+xml" title="AI 前沿日报" href="https://aivulcan.de5.net/feed.xml">
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+<div class="brand">
+<span class="logo" aria-hidden="true"></span>
+<div class="titles">
+<p class="en">AI Frontier Digest</p>
+<h1><a href="../">AI 前沿日报</a></h1>
+</div>
+</div>
+<p class="desc">每天自动采集 GitHub / YouTube / 博客 / 论文 / Hacker News 上关于 AI、LLM、Agent、Harness 的前沿动态，生成中文摘要。</p>
+<div class="stats"><span>今日 <b>20</b> 条</span><span>源 <b>5</b> 个</span><span>累计 <b>67</b> 期</span></div><nav><a href="../">最新</a><a href="../archive">归档</a><a href="../feed.xml">RSS</a><a href="../about">关于</a></nav>
+</header>
+<h1>2026-12-11 日报</h1>
+<p class="meta">生成时间 2026-12-11 09:00 (CST) ｜ 共 20 条（新增 14 · 重复/相似 6）</p>
+<p class="meta">源命中数：GitHub 67 · YouTube 38 · 博客 80 · 论文 24 · Hacker News 10</p>
+<h2>📌 今日精选 Top 6</h2>
+<article class="pick" data-src="paper">
+<h3><span class="num">01</span> <a href="https://arxiv.org/abs/2612.13750" target="_blank" rel="noopener">FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval</a></h3>
+<p class="meta"><span class="tag src">arXiv cs.CL</span><span class="tag">论文</span><span class="date">12-10</span></p>
+<p class="sum">FineSum 提出一种基于 LLaMA-3.3-70B 蒸馏的 8B 参数模型，专门用于企业技术支持日志的降噪与单句摘要生成，以提升检索与分类系统的准确性。</p>
+<p class="why">为什么值得看：属于 LLM 蒸馏与领域适配范畴，可复用做法包括利用 Teacher 模型生成伪标签进行小模型微调，解决长文本日志的结构化处理问题。</p>
+</article>
+<article class="pick" data-src="paper">
+<h3><span class="num">02</span> <a href="https://arxiv.org/abs/2612.13892" target="_blank" rel="noopener">Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling</a></h3>
+<p class="meta"><span class="tag src">arXiv cs.CL</span><span class="tag">论文</span><span class="date">12-10</span></p>
+<p class="sum">研究重新审视了序列标注中的迭代细化模型，通过将自注意力机制条件化于中间预测状态而非直接残差连接，解决了训练与推理时的分布偏移问题。</p>
+<p class="why">为什么值得看：属于序列标注架构优化范畴，可复用做法是分析迭代式推理中的 Drift States 机制，优化多轮生成任务的稳定性。</p>
+</article>
+<article class="pick" data-src="hackernews">
+<h3><span class="num">03</span> <a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/" target="_blank" rel="noopener">GitLab pushes a prompt injection to every instance</a></h3>
+<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 370 分</span><span class="tag">💬 221</span><span class="date">12-11</span></p>
+<p class="sum">GitLab 在其系统中引入了可能导致提示词注入风险的 AI 功能，引发了关于企业级 AI 应用安全边界与防御机制的广泛讨论。</p>
+<p class="why">为什么值得看：属于 AI 安全与防御范畴，可复用做法包括在 Agent 系统中实施严格的 Prompt 隔离与输入过滤，防止恶意指令劫持。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">04</span> <a href="https://github.com/AmphionTeam/AmphionLive" target="_blank" rel="noopener">AmphionTeam/AmphionLive</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 216</span><span class="tag">TypeScript</span><span class="tag">新建 2026-11-12</span><span class="date">11-12</span></p>
+<p class="sum">AmphionLive 是一个开源的全双工语音交互 Agent，提供完整的模型、数据及交互框架，支持实时语音对话任务。</p>
+<p class="why">为什么值得看：属于语音交互 Agent 开发范畴，可复用做法包括全双工流式处理架构与端到端语音模型集成，适用于构建低延迟实时对话系统。</p>
+</article>
+<article class="pick" data-src="hackernews">
+<h3><span class="num">05</span> <a href="https://github.com/QwenLM/Qwen-SVG" target="_blank" rel="noopener">Qwen-SVG</a></h3>
+<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 637 分</span><span class="tag">💬 88</span><span class="date">12-10</span></p>
+<p class="sum">Qwen-SVG 探索了利用 Qwen 系列模型直接生成 SVG 矢量图形的能力，展示了多模态模型在代码与图形生成任务上的潜力。</p>
+<p class="why">为什么值得看：属于多模态生成范畴，可复用做法包括利用 LLM 编写结构化代码（如 SVG）实现复杂视觉输出，适用于需要精准控制图形布局的场景。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">06</span> <a href="https://github.com/gary23w/f-ck_data_brokers" target="_blank" rel="noopener">gary23w/f-ck_data_brokers</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 5284</span><span class="tag">Python</span><span class="tag">新建 2026-11-26</span><span class="date">11-27</span></p>
+<p class="sum">f-ck_data_brokers 是一个自动化 Python 脚本，通过模拟用户行为向数据经纪商发送删除请求，实现个人数据隐私保护。</p>
+<p class="why">为什么值得看：属于自动化脚本与隐私工程范畴，可复用做法包括利用 Python 模拟 Web 交互与自动化表单提交，适用于构建数据合规与隐私保护工具。</p>
+</article>
+<h2>🐙 GitHub（2）</h2>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/alibaba/open-guardrail" target="_blank" rel="noopener">alibaba/open-guardrail</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 164</span><span class="tag">Go</span><span class="tag">新建 2026-11-04</span><span class="date">11-04</span></p>
+<p class="sum">Alibaba 开源的 Open-Guardrail 提供了一套确定性、基于证据的 AI Agent 动作防护机制，用于在生产工作流中限制 Agent 的具体操作行为。</p>
+<p class="why">为什么值得看：属于 AI 安全与治理领域，可学习如何通过确定性规则而非仅靠 Prompt 约束 Agent 的执行边界，提升生产环境的安全性。</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/NandhaKishorM/laya" target="_blank" rel="noopener">NandhaKishorM/laya</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 36294</span><span class="tag">Python</span><span class="tag">新建 2026-09-18</span><span class="date">09-18</span></p>
+<p class="sum">Laya 是一个非自回归 System 1 决策引擎，支持在单次前向传播中完成多语言文本的类型化选择、评分及是非判断，并具备自动路由功能。</p>
+<p class="why">为什么值得看：属于推理优化与 Agent 决策架构，学习如何通过非自回归架构降低复杂决策任务的延迟，以及如何构建高效的路由分发机制。</p>
+</article>
+<h2>📺 YouTube（3）</h2>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/watch?v=pswPMk4qqr4" target="_blank" rel="noopener">Anthropic Just Shared a Genius Defense Against Rogue Agents (Set This Up Now)</a></h3>
+<p class="meta"><span class="tag src">YouTube · Cole Medin</span><span class="tag">视频</span><span class="date">12-10</span></p>
+<p class="sum">通过在代码库中植入 Honeytoken（诱饵密钥），当 AI Agent 触碰该密钥时立即触发警报，从而有效防御 Agent 越权或恶意行为。</p>
+<p class="why">为什么值得看：属于 Agent 安全防御工程，学习利用诱饵机制（Honeytoken）作为最后一道防线，实现对 Agent 异常行为的实时监控与阻断。</p>
+</article>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/watch?v=2JThQ9PPw7s" target="_blank" rel="noopener">Getting started with ChatGPT Space</a></h3>
+<p class="meta"><span class="tag src">YouTube · OpenAI</span><span class="tag">视频</span><span class="date">12-11</span></p>
+<p class="sum">ChatGPT Space 允许用户在 ChatGPT 中创建、组织并共享交互式页面，支持通过对话实时编辑内容并进行多人协作。</p>
+<p class="why">为什么值得看：属于 AI 应用交互设计，了解如何将非结构化的对话内容转化为结构化的交互式页面，提升 AI 辅助生产力的协作效率。</p>
+</article>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/watch?v=Np09kWcQXzU" target="_blank" rel="noopener">Nano Banana 3: Built for creative work</a></h3>
+<p class="meta"><span class="tag src">YouTube · Google DeepMind</span><span class="tag">视频</span><span class="date">12-09</span></p>
+<p class="sum">Google DeepMind 发布 Nano Banana 3，支持对生成图像中的特定元素进行隔离、移动和缩放，通过交互式操作保持图像整体的一致性。</p>
+<p class="why">为什么值得看：属于图像生成与编辑领域，掌握基于掩码或语义分割的局部重绘技术，可复用于构建具备精细化控制能力的 AI 视觉创作工具。</p>
+</article>
+<h2>📝 博客（3）</h2>
+<article class="item" data-src="blog">
+<h3><a href="https://latent.space/p/lovable/" target="_blank" rel="noopener">Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special</a></h3>
+<p class="meta"><span class="tag src">Latent Space</span><span class="tag">文章</span><span class="date">12-11</span></p>
+<p class="sum">Lovable 团队分享了构建 AI 编程平台的技术细节，重点介绍了通过大规模并行 Agent 采样与自动化编译验证来提升代码生成质量的方法。</p>
+<p class="why">为什么值得看：属于 Agent 协作与代码生成领域，学习如何利用大规模并行采样与自动化验证流水线（Verification Pipeline）提升 Agent 任务的鲁棒性。</p>
+</article>
+<article class="item" data-src="blog">
+<h3><a href="https://www.marktechpost.com/2026/12/09/minimax-mflashkv-ssd-kv-cache-engine/" target="_blank" rel="noopener">MiniMax Open-Sources MFlashKV, an SSD KV Cache Engine at HBM Speed</a></h3>
+<p class="meta"><span class="tag src">MarkTechPost</span><span class="tag">文章</span><span class="date">12-10</span></p>
+<p class="sum">MiniMax 开源了 MFlashKV，这是一款 GPU 驱动的 NVMe 引擎，通过将稀疏注意力 KV Cache 卸载至 SSD，实现了接近 HBM 的吞吐性能。</p>
+<p class="why">为什么值得看：属于大模型推理优化领域，学习如何通过 KV Cache 卸载技术解决长上下文推理中的显存瓶颈，实现高吞吐的推理服务部署。</p>
+</article>
+<article class="item" data-src="blog">
+<h3><a href="https://simonwillison.net/2026/Dec/9/running-local-llms/" target="_blank" rel="noopener">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></h3>
+<p class="meta"><span class="tag src">Simon Willison</span><span class="tag">文章</span><span class="date">12-10</span></p>
+<p class="sum">Datasette 推出 datasette-llama-server 插件，通过 llama.cpp 子进程在本地运行 Qwen 等模型，实现数据分析与自定义 Agent 应用开发。</p>
+<p class="why">为什么值得看：属于本地化 LLM 部署与数据工程领域，学习将轻量级推理引擎集成至数据分析工具链的方法，可复用于构建隐私敏感型数据处理 Agent。</p>
+</article>
+<h2>🔁 重复 / 相似提醒（6）</h2>
+<blockquote><p>以下条目此前推荐过，或与历史条目高度相似，仅列出供参考。</p></blockquote>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">microsoft/FreeHand</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 9810</span><span class="tag">Python</span><span class="tag">新建 2026-11-17</span><span class="date">11-17</span></p>
+<p class="sum">Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。</p>
+<p class="why">为什么值得看：Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。</p>
+<p class="dup">🔁 已于 2026-12-10 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/anandapurva55/agentic-claims-adjudication-aws" target="_blank" rel="noopener">anandapurva55/agentic-claims-adjudication-aws</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 284</span><span class="tag">Python</span><span class="tag">新建 2026-11-15</span><span class="date">11-15</span></p>
+<p class="sum">基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。</p>
+<p class="why">为什么值得看：多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。</p>
+<p class="dup">🔁 已于 2026-12-10 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/yzsind/wodenbase" target="_blank" rel="noopener">yzsind/wodenbase</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 274</span><span class="tag">Rust</span><span class="tag">新建 2026-11-16</span><span class="date">11-17</span></p>
+<p class="sum">Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。</p>
+<p class="why">为什么值得看：数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。</p>
+<p class="dup">🔁 已于 2026-12-10 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 17479</span><span class="tag">Rust</span><span class="tag">新建 2026-12-02</span><span class="date">12-03</span></p>
+<p class="sum">Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。</p>
+<p class="why">为什么值得看：Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。</p>
+<p class="dup">🔁 已于 2026-12-10 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/simplexai-labs/linger" target="_blank" rel="noopener">simplexai-labs/linger</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 6519</span><span class="tag">TypeScript</span><span class="tag">新建 2026-11-10</span><span class="date">11-10</span></p>
+<p class="sum">Linger 是一个完全在本地 PC 运行的开源个人 Agent，通过模型与硬件协同设计，实现高效的本地化 AI 部署。</p>
+<p class="why">为什么值得看：属于端侧 AI 部署与 Agent 工程，可复用做法是针对消费级硬件进行模型压缩与推理优化，以实现低延迟、高隐私的 Agent 架构。</p>
+<p class="dup">🔁 已于 2026-12-10 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/synvia-corp/Open-Higgsfield" target="_blank" rel="noopener">synvia-corp/Open-Higgsfield</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 254</span><span class="tag">JavaScript</span><span class="tag">新建 2026-12-04</span><span class="date">12-04</span></p>
+<p class="sum">Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。</p>
+<p class="why">为什么值得看：多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。</p>
+<p class="dup">🔁 已于 2026-12-10 推荐过</p>
+</article>
+<p class="meta" style="margin-top:26px">永久链接：<a href="https://aivulcan.de5.net/d/2026-12-11">https://aivulcan.de5.net/d/2026-12-11</a></p>
+<footer>
+<p>AI 前沿日报 · 由 GitHub Actions 每天 16:00 (CST) 自动生成 · 内容版权归原作者所有，链接均为原始出处</p>
+</footer>
+</div>
+</body>
+</html>
