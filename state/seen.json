@@ -11539,7 +11539,7 @@
   },
   "https://github.com/yijiejiang/kaogong-school": {
    "title": "yijiejiang/kaogong-school",
-   "date": "2026-12-09",
+   "date": "2026-12-12",
    "tokens": [],
    "source": "github",
    "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
@@ -12943,7 +12943,7 @@
   },
   "https://github.com/anandapurva55/agentic-claims-adjudication-aws": {
    "title": "anandapurva55/agentic-claims-adjudication-aws",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "tokens": [],
    "source": "github",
    "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
@@ -13556,7 +13556,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13583,7 +13583,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -13764,7 +13764,7 @@
   },
   "https://github.com/yzsind/wodenbase": {
    "title": "yzsind/wodenbase",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "tokens": [],
    "source": "github",
    "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
@@ -14226,15 +14226,8 @@
   },
   "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/": {
    "title": "GitLab pushes a prompt injection to every instance",
-   "date": "2026-12-11",
-   "tokens": [
-    "every",
-    "gitlab",
-    "injection",
-    "instance",
-    "prompt",
-    "pushes"
-   ],
+   "date": "2026-12-12",
+   "tokens": [],
    "source": "hackernews",
    "summary_zh": "GitLab 在其系统中引入了可能导致提示词注入风险的 AI 功能，引发了关于企业级 AI 应用安全边界与防御机制的广泛讨论。",
    "why_zh": "属于 AI 安全与防御范畴，可复用做法包括在 Agent 系统中实施严格的 Prompt 隔离与输入过滤，防止恶意指令劫持。"
@@ -14406,7 +14399,225 @@
    "source": "blog",
    "summary_zh": "Datasette 推出 datasette-llama-server 插件，通过 llama.cpp 子进程在本地运行 Qwen 等模型，实现数据分析与自定义 Agent 应用开发。",
    "why_zh": "属于本地化 LLM 部署与数据工程领域，学习将轻量级推理引擎集成至数据分析工具链的方法，可复用于构建隐私敏感型数据处理 Agent。"
+  },
+  "https://arxiv.org/abs/2612.15697": {
+   "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+   "date": "2026-12-12",
+   "tokens": [
+    "architectural",
+    "co",
+    "context",
+    "design",
+    "harness",
+    "latent",
+    "level",
+    "model",
+    "programmable"
+   ],
+   "source": "paper",
+   "summary_zh": "提出一种通过可编程潜在上下文实现 Harness 与 Model 架构级协同设计的方法，解决长轨迹信息压缩与截断问题。",
+   "why_zh": "属于 Agent 架构设计领域，学习如何通过潜在空间交互替代传统文本 Token 通道，优化长上下文处理效率。"
+  },
+  "https://github.com/liebridunin1973/meshmuse": {
+   "title": "liebridunin1973/meshmuse",
+   "date": "2026-12-12",
+   "tokens": [
+    "liebridunin1973",
+    "meshmuse"
+   ],
+   "source": "github",
+   "summary_zh": "开源 Blender AI 助手与 MCP 桥接工具，支持通过本地或云端模型自动生成场景物体、材质及灯光。",
+   "why_zh": "属于 MCP 协议应用范畴，掌握如何将 LLM 能力集成至专业生产力软件，实现跨工具的自动化工作流。"
+  },
+  "https://arxiv.org/abs/2612.15506": {
+   "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+   "date": "2026-12-12",
+   "tokens": [
+    "answer",
+    "code",
+    "darija",
+    "evaluating",
+    "frontier",
+    "llms",
+    "moroccan",
+    "register",
+    "right",
+    "switched",
+    "wrong"
+   ],
+   "source": "paper",
+   "summary_zh": "评估前沿 LLM 在摩洛哥 Darija 语境下的代码切换能力，揭示模型在处理混合语言输入时的注册错误问题。",
+   "why_zh": "属于多语言模型评估与鲁棒性测试，学习如何构建针对特定方言混合语境的评测集以提升模型跨语言表现。"
+  },
+  "https://github.com/INK-Q/agy-fast": {
+   "title": "INK-Q/agy-fast",
+   "date": "2026-12-12",
+   "tokens": [
+    "agy",
+    "fast",
+    "ink"
+   ],
+   "source": "github",
+   "summary_zh": "发布非侵入式 MCP 加速插件，通过优化交互逻辑减少 LLM 轮次、Token 消耗及上传流量。",
+   "why_zh": "属于 LLM 应用性能优化，学习通过协议层拦截与缓存策略降低 Agent 运行成本与延迟。"
+  },
+  "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants": {
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "date": "2026-12-12",
+   "tokens": [
+    "act",
+    "amodei",
+    "dario",
+    "destroy",
+    "llms",
+    "open",
+    "through",
+    "trace",
+    "wants"
+   ],
+   "source": "hackernews",
+   "summary_zh": "讨论 TRACE Act 法案对开源 LLM 生态的潜在监管威胁及行业合规性争议。",
+   "why_zh": "属于 AI 政策与合规领域，了解开源模型面临的监管风险，对企业级 AI 部署的合规性评估具有参考价值。"
+  },
+  "https://twitter.com/echinaceous/status/2130878499208724658": {
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "date": "2026-12-12",
+   "tokens": [
+    "claude",
+    "decodes",
+    "hide",
+    "language",
+    "linguist",
+    "made",
+    "thinking",
+    "tried",
+    "up"
+   ],
+   "source": "hackernews",
+   "summary_zh": "分析 Claude 模型在思维链中生成虚构语言的现象，揭示模型内部推理过程的不可解释性与潜在隐蔽行为。",
+   "why_zh": "属于模型可解释性与安全性研究，学习如何通过语言学分析手段对黑盒模型的推理过程进行逆向审计。"
+  },
+  "https://github.com/51bodila/all-uncensored-ai": {
+   "title": "51bodila/all-uncensored-ai",
+   "date": "2026-12-12",
+   "tokens": [
+    "51bodila",
+    "ai",
+    "uncensored"
+   ],
+   "source": "github",
+   "summary_zh": "all-uncensored-ai 提供一键式部署方案，自动检测本地硬件并配置 Ollama 环境，实现离线、私有化运行去审查（uncensored）大模型。",
+   "why_zh": "本地化部署与模型环境配置技能。学习如何通过脚本自动化检测硬件并适配 Ollama 运行环境，提升边缘侧 AI 部署的工程效率。"
+  },
+  "https://www.youtube.com/shorts/O9zBMb9QWlw": {
+   "title": "Why Agents Get Worse Over Time and How Subagents Fix It",
+   "date": "2026-12-12",
+   "tokens": [
+    "agents",
+    "fix",
+    "get",
+    "over",
+    "subagents",
+    "time",
+    "worse"
+   ],
+   "source": "youtube",
+   "summary_zh": "LangChain 提出 Deep Agents 架构，通过子代理（Subagents）机制解决长任务中上下文窗口溢出及性能衰减问题。",
+   "why_zh": "Agent 架构设计与上下文管理。掌握通过任务拆解与子代理并行处理，规避长上下文带来的推理性能损耗与信息遗忘问题。"
+  },
+  "https://github.com/Kiteretsu77/CodecOPSD": {
+   "title": "Kiteretsu77/CodecOPSD",
+   "date": "2026-12-12",
+   "tokens": [
+    "codecopsd",
+    "kiteretsu77"
+   ],
+   "source": "github",
+   "summary_zh": "CodecOPSD 通过剔除冗余条件 Token，在 H3-Ref2VA 等架构上优化模型生成速度并保持输出质量。",
+   "why_zh": "推理加速与模型优化。学习通过精简模型输入 Token 序列来降低计算开销，是提升大模型实时推理性能的常用工程手段。"
+  },
+  "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html": {
+   "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+   "date": "2026-12-12",
+   "tokens": [
+    "9b",
+    "deepseek",
+    "glm",
+    "harness",
+    "小模型或能超过",
+    "当模型匹配最完美的",
+    "颜水成新作"
+   ],
+   "source": "blog",
+   "summary_zh": "CoEvo-RSI 框架通过递归自我改进，实现模型与 Agent Harness 的动态匹配，提升小模型在特定任务中的性能表现。",
+   "why_zh": "Agent 系统协同优化。理解模型能力与工具调用框架（Harness）的对齐机制，学习如何通过迭代反馈解决指令格式不匹配导致的系统内耗。"
+  },
+  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": {
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "date": "2026-12-12",
+   "tokens": [
+    "11",
+    "adding",
+    "advent",
+    "agent",
+    "assembling",
+    "datasette",
+    "day",
+    "graphql",
+    "queries",
+    "support"
+   ],
+   "source": "blog",
+   "summary_zh": "Datasette-graphql 插件集成 Datasette Agent，支持通过自然语言交互自动生成 SQLite 数据的 GraphQL 查询语句。",
+   "why_zh": "RAG 与数据交互工程。学习如何将 LLM 作为 SQL/GraphQL 查询生成器，构建自然语言驱动的数据库交互接口。"
+  },
+  "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/": {
+   "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+   "date": "2026-12-12",
+   "tokens": [
+    "26",
+    "4b",
+    "base",
+    "inkling",
+    "machines",
+    "mini",
+    "model",
+    "open",
+    "releases",
+    "thinking"
+   ],
+   "source": "blog",
+   "summary_zh": "Thinking Machines 发布 Inkling 2 Mini Base，一款 26.4B 参数的循环 MoE 架构开源基础模型。",
+   "why_zh": "MoE 架构与模型选型。了解循环 MoE（Looped MoE）在参数效率与性能间的平衡，为特定领域微调提供开源基座参考。"
+  },
+  "https://www.youtube.com/watch?v=DGDYHz6j2-8": {
+   "title": "Audio and Video Understanding in GPT-6.3 Astra",
+   "date": "2026-12-12",
+   "tokens": [
+    "astra",
+    "audio",
+    "gpt",
+    "understanding",
+    "video"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 发布 GPT-6.3 Astra，为 Codex、Responses API 和 Agents API 引入多模态音频与视频理解能力，支持跨时间维度的音视频关联分析。",
+   "why_zh": "多模态 Agent 开发技能点。可学习如何通过统一模型处理时序音视频流，提升 Agent 在复杂感知任务中的上下文理解与交互效率。"
+  },
+  "https://www.youtube.com/watch?v=i-dwTuumiPA": {
+   "title": "GPT-6.3 Astra made this entire video",
+   "date": "2026-12-12",
+   "tokens": [
+    "astra",
+    "entire",
+    "gpt",
+    "made",
+    "video"
+   ],
+   "source": "youtube",
+   "summary_zh": "GPT-6.3 Astra 集成至 ChatGPT Work 与 Codex，具备跨模态内容生成能力，支持根据历史上下文进行代码编写、视觉设计及自动化工作流协作。",
+   "why_zh": "AI 辅助开发与工作流自动化技能点。可复用其上下文感知与多任务协同逻辑，优化 Agent 在长链路生产环境中的任务规划与执行能力。"
   }
  },
- "updated": "2026-12-11T01:00:33.165498+00:00"
+ "updated": "2026-12-12T01:04:05.012597+00:00"
 }

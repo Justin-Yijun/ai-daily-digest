@@ -1,0 +1,627 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12 09:04",
+ "source_count": {
+  "github": 64,
+  "youtube": 38,
+  "blog": 83,
+  "paper": 24,
+  "hackernews": 10
+ },
+ "failures": {},
+ "failure_errors": {},
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+   "link": "https://arxiv.org/abs/2612.15697",
+   "dt": "2026-12-11T00:00:00-05:00",
+   "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "eval_observability",
+    "system_design"
+   ],
+   "learn_score": 4.774,
+   "score": 9.548,
+   "tokens": [
+    "architectural",
+    "co",
+    "context",
+    "design",
+    "harness",
+    "latent",
+    "level",
+    "model",
+    "programmable"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种通过可编程潜在上下文实现 Harness 与 Model 架构级协同设计的方法，解决长轨迹信息压缩与截断问题。",
+   "why_zh": "属于 Agent 架构设计领域，学习如何通过潜在空间交互替代传统文本 Token 通道，优化长上下文处理效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "liebridunin1973/meshmuse",
+   "link": "https://github.com/liebridunin1973/meshmuse",
+   "dt": "2026-12-07T01:16:07+00:00",
+   "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "extra": {
+    "stars": 1435,
+    "language": "",
+    "topics": [
+     "3d-modeling",
+     "ai-3d",
+     "ai-assistant",
+     "automation",
+     "blender",
+     "blender-addon"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2026-12-10"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "tokens": [
+    "liebridunin1973",
+    "meshmuse"
+   ],
+   "flag": "new",
+   "summary_zh": "开源 Blender AI 助手与 MCP 桥接工具，支持通过本地或云端模型自动生成场景物体、材质及灯光。",
+   "why_zh": "属于 MCP 协议应用范畴，掌握如何将 LLM 能力集成至专业生产力软件，实现跨工具的自动化工作流。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+   "link": "https://arxiv.org/abs/2612.15506",
+   "dt": "2026-12-11T00:00:00-05:00",
+   "summary": "arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messaging does none of these consistently; it code-switches between French, Arabic-script Darija, and Arabizi, often within a single sentence. We introduce a small, native-reviewed diagnostic benchmark of 60",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "answer",
+    "code",
+    "darija",
+    "evaluating",
+    "frontier",
+    "llms",
+    "moroccan",
+    "register",
+    "right",
+    "switched",
+    "wrong"
+   ],
+   "flag": "new",
+   "summary_zh": "评估前沿 LLM 在摩洛哥 Darija 语境下的代码切换能力，揭示模型在处理混合语言输入时的注册错误问题。",
+   "why_zh": "属于多语言模型评估与鲁棒性测试，学习如何构建针对特定方言混合语境的评测集以提升模型跨语言表现。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "INK-Q/agy-fast",
+   "link": "https://github.com/INK-Q/agy-fast",
+   "dt": "2026-11-19T04:58:46+00:00",
+   "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+   "extra": {
+    "stars": 5442,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "ai-coding",
+     "antigravity",
+     "antigravity-cli",
+     "antigravity-ide",
+     "antigravity-plugins"
+    ],
+    "created": "2026-11-19",
+    "pushed": "2026-12-11"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "tokens": [
+    "agy",
+    "fast",
+    "ink"
+   ],
+   "flag": "new",
+   "summary_zh": "发布非侵入式 MCP 加速插件，通过优化交互逻辑减少 LLM 轮次、Token 消耗及上传流量。",
+   "why_zh": "属于 LLM 应用性能优化，学习通过协议层拦截与缓存策略降低 Agent 运行成本与延迟。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+   "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+   "dt": "2026-12-11T12:28:05+00:00",
+   "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856",
+   "extra": {
+    "points": 1793,
+    "comments": 883,
+    "hn_link": "https://news.ycombinator.com/item?id=50852005"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 4.0,
+   "tokens": [
+    "act",
+    "amodei",
+    "dario",
+    "destroy",
+    "llms",
+    "open",
+    "through",
+    "trace",
+    "wants"
+   ],
+   "flag": "new",
+   "summary_zh": "讨论 TRACE Act 法案对开源 LLM 生态的潜在监管威胁及行业合规性争议。",
+   "why_zh": "属于 AI 政策与合规领域，了解开源模型面临的监管风险，对企业级 AI 部署的合规性评估具有参考价值。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "link": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "dt": "2026-12-11T01:58:35+00:00",
+   "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre...",
+   "extra": {
+    "points": 515,
+    "comments": 280,
+    "hn_link": "https://news.ycombinator.com/item?id=50847550"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.712,
+   "tokens": [
+    "claude",
+    "decodes",
+    "hide",
+    "language",
+    "linguist",
+    "made",
+    "thinking",
+    "tried",
+    "up"
+   ],
+   "flag": "new",
+   "summary_zh": "分析 Claude 模型在思维链中生成虚构语言的现象，揭示模型内部推理过程的不可解释性与潜在隐蔽行为。",
+   "why_zh": "属于模型可解释性与安全性研究，学习如何通过语言学分析手段对黑盒模型的推理过程进行逆向审计。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "51bodila/all-uncensored-ai",
+   "link": "https://github.com/51bodila/all-uncensored-ai",
+   "dt": "2026-12-10T16:25:28+00:00",
+   "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+   "extra": {
+    "stars": 4988,
+    "language": "Python",
+    "topics": [
+     "abliterated",
+     "cli",
+     "gguf",
+     "llm",
+     "local-ai",
+     "local-llm"
+    ],
+    "created": "2026-12-10",
+    "pushed": "2026-12-10"
+   },
+   "skills": [],
+   "learn_score": 0.9,
+   "score": 3.6,
+   "tokens": [
+    "51bodila",
+    "ai",
+    "uncensored"
+   ],
+   "flag": "new",
+   "summary_zh": "all-uncensored-ai 提供一键式部署方案，自动检测本地硬件并配置 Ollama 环境，实现离线、私有化运行去审查（uncensored）大模型。",
+   "why_zh": "本地化部署与模型环境配置技能。学习如何通过脚本自动化检测硬件并适配 Ollama 运行环境，提升边缘侧 AI 部署的工程效率。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "Why Agents Get Worse Over Time and How Subagents Fix It",
+   "link": "https://www.youtube.com/shorts/O9zBMb9QWlw",
+   "dt": "2026-12-11T20:10:15+00:00",
+   "summary": "Give an agent ten companies to research and by company seven its context window is buried in notes from the first six. Deep Agents, LangChain's open-source agent harness, has subagents built in, so the main agent can hand each task to a separate agent with a fresh context window and get back only the final result. The short also shows how to run subagents in parallel and when you shouldn't use them. The full Introduction to Deep Agents course is free on LangChain Academy. #DeepAgents #Subagents …",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": ""
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.582,
+   "score": 2.582,
+   "tokens": [
+    "agents",
+    "fix",
+    "get",
+    "over",
+    "subagents",
+    "time",
+    "worse"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain 提出 Deep Agents 架构，通过子代理（Subagents）机制解决长任务中上下文窗口溢出及性能衰减问题。",
+   "why_zh": "Agent 架构设计与上下文管理。掌握通过任务拆解与子代理并行处理，规避长上下文带来的推理性能损耗与信息遗忘问题。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Kiteretsu77/CodecOPSD",
+   "link": "https://github.com/Kiteretsu77/CodecOPSD",
+   "dt": "2026-11-22T23:07:35+00:00",
+   "summary": "Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image & more",
+   "extra": {
+    "stars": 172,
+    "language": "Python",
+    "topics": [
+     "codec",
+     "comfyui",
+     "diffusion-models",
+     "distillation",
+     "generative-ai",
+     "minimax-h3"
+    ],
+    "created": "2026-11-22",
+    "pushed": "2026-12-10"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 2.475,
+   "tokens": [
+    "codecopsd",
+    "kiteretsu77"
+   ],
+   "flag": "new",
+   "summary_zh": "CodecOPSD 通过剔除冗余条件 Token，在 H3-Ref2VA 等架构上优化模型生成速度并保持输出质量。",
+   "why_zh": "推理加速与模型优化。学习通过精简模型输入 Token 序列来降低计算开销，是提升大模型实时推理性能的常用工程手段。"
+  },
+  {
+   "source": "blog",
+   "source_label": "雷锋网",
+   "title": "颜水成新作：当模型匹配最完美的 Harness，9B 小模型或能超过 DeepSeek、GLM",
+   "link": "https://www.leiphone.com/category/yanxishe/G5qKd028bpLX9CMI.html",
+   "dt": "2026-12-11T18:42:00+08:00",
+   "summary": "RSI 的关键，在于找到模型与 Harness 最优配对 作者丨 高允毅 编辑丨岑 峰 大家都在追求更强的模型，更强的 Harness，但当两者各自迭代升级却不匹配，这正是 Agent 进化史上的最大“内耗”。 比如，模型习惯调用工具时，输出 XML 格式，但进化后的 Harness 却只接受 JSON 格式，那会导致任务失败；或者 Harness 新增了“上下文管理工具”，大模型还没学会，效率反而低下。 颜水成团队的最新研究，想要解决的就是“如何让模型与 Harness 在每轮迭代中匹配”的问题。 10 月 18 日，颜水成团队联合新加坡科技研究局（A*STAR）、商汤科技发表了 递归自我改进框架 CoEvo-RSI ，让模型与 Harness 完美匹配后，即使一个 9B 的小模型，也可以在特别任务中超越 DeepSeek-V4-Pro 和 GLM-5.3 这样的超大模型。 自 2025 年 1 月，颜水成回归学术界、担任新加坡国立大学计算机学院教授以来，他一直深耕e-AGI，探索如何“以小博大”，走一条高效的 AGI 之路。这篇论文，正是其在“可演化智能体（Evolving Age…",
+   "extra": {},
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "9b",
+    "deepseek",
+    "glm",
+    "harness",
+    "小模型或能超过",
+    "当模型匹配最完美的",
+    "颜水成新作"
+   ],
+   "flag": "new",
+   "summary_zh": "CoEvo-RSI 框架通过递归自我改进，实现模型与 Agent Harness 的动态匹配，提升小模型在特定任务中的性能表现。",
+   "why_zh": "Agent 系统协同优化。理解模型能力与工具调用框架（Harness）的对齐机制，学习如何通过迭代反馈解决指令格式不匹配导致的系统内耗。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "dt": "2026-12-11T23:52:35+00:00",
+   "summary": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creativ…",
+   "extra": {},
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "11",
+    "adding",
+    "advent",
+    "agent",
+    "assembling",
+    "datasette",
+    "day",
+    "graphql",
+    "queries",
+    "support"
+   ],
+   "flag": "new",
+   "summary_zh": "Datasette-graphql 插件集成 Datasette Agent，支持通过自然语言交互自动生成 SQLite 数据的 GraphQL 查询语句。",
+   "why_zh": "RAG 与数据交互工程。学习如何将 LLM 作为 SQL/GraphQL 查询生成器，构建自然语言驱动的数据库交互接口。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+   "link": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+   "dt": "2026-12-12T00:56:45+00:00",
+   "summary": "Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research. The post Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "llm_fundamentals"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "26",
+    "4b",
+    "base",
+    "inkling",
+    "machines",
+    "mini",
+    "model",
+    "open",
+    "releases",
+    "thinking"
+   ],
+   "flag": "new",
+   "summary_zh": "Thinking Machines 发布 Inkling 2 Mini Base，一款 26.4B 参数的循环 MoE 架构开源基础模型。",
+   "why_zh": "MoE 架构与模型选型。了解循环 MoE（Looped MoE）在参数效率与性能间的平衡，为特定领域微调提供开源基座参考。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "Audio and Video Understanding in GPT-6.3 Astra",
+   "link": "https://www.youtube.com/watch?v=DGDYHz6j2-8",
+   "dt": "2026-12-11T21:07:55+00:00",
+   "summary": "What will you build now that your projects can see and hear? GPT-6.3 Astra brings audio and video understanding to Codex, the Responses API, and the Agents API. Astra can understand how speech, sound, and motion fit together over time. https://openai.com/index/introducing-gpt-6-3-astra/",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "DGDYHz6j2-8"
+   },
+   "skills": [],
+   "learn_score": 1.215,
+   "score": 1.215,
+   "tokens": [
+    "astra",
+    "audio",
+    "gpt",
+    "understanding",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 发布 GPT-6.3 Astra，为 Codex、Responses API 和 Agents API 引入多模态音频与视频理解能力，支持跨时间维度的音视频关联分析。",
+   "why_zh": "多模态 Agent 开发技能点。可学习如何通过统一模型处理时序音视频流，提升 Agent 在复杂感知任务中的上下文理解与交互效率。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "GPT-6.3 Astra made this entire video",
+   "link": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+   "dt": "2026-12-11T19:26:15+00:00",
+   "summary": "GPT-6.3 Astra is all you need. It made this entire video. It’s a faster, better collaborator on the rest of your project, and advances the frontier on coding, visual design, and professional work. It picks up on the context you’ve already shared, whether you’re refining an animation or building a site where people will see it. GPT-6.3 Astra is rolling out today in ChatGPT Work and Codex. If you’re on Plus, Pro, or Business, you get 3× the usage you had with GPT-6.2 Astra on the same plan. We can…",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "i-dwTuumiPA"
+   },
+   "skills": [],
+   "learn_score": 1.215,
+   "score": 1.215,
+   "tokens": [
+    "astra",
+    "entire",
+    "gpt",
+    "made",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "GPT-6.3 Astra 集成至 ChatGPT Work 与 Codex，具备跨模态内容生成能力，支持根据历史上下文进行代码编写、视觉设计及自动化工作流协作。",
+   "why_zh": "AI 辅助开发与工作流自动化技能点。可复用其上下文感知与多任务协同逻辑，优化 Agent 在长链路生产环境中的任务规划与执行能力。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 10492,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-11"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 2.634,
+   "score": 10.536,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-11 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anandapurva55/agentic-claims-adjudication-aws",
+   "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+   "dt": "2026-11-15T09:32:06+00:00",
+   "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "extra": {
+    "stars": 285,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "amazon-bedrock",
+     "aws",
+     "aws-bedrock",
+     "aws-cdk",
+     "aws-s3"
+    ],
+    "created": "2026-11-15",
+    "pushed": "2026-12-07"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.809,
+   "score": 9.705,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-11 推荐过",
+   "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+   "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/wodenbase",
+   "link": "https://github.com/yzsind/wodenbase",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 274,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "postgresql",
+     "rag"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-11"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.243,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-11 推荐过",
+   "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
+   "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 18492,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-12"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-11 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "GitLab pushes a prompt injection to every instance",
+   "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "dt": "2026-12-10T20:13:06+00:00",
+   "summary": "",
+   "extra": {
+    "points": 770,
+    "comments": 402,
+    "hn_link": "https://news.ycombinator.com/item?id=50843712"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.7,
+   "score": 6.607,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-11 推荐过",
+   "summary_zh": "GitLab 在其系统中引入了可能导致提示词注入风险的 AI 功能，引发了关于企业级 AI 应用安全边界与防御机制的广泛讨论。",
+   "why_zh": "属于 AI 安全与防御范畴，可复用做法包括在 Agent 系统中实施严格的 Prompt 隔离与输入过滤，防止恶意指令劫持。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yijiejiang/kaogong-school",
+   "link": "https://github.com/yijiejiang/kaogong-school",
+   "dt": "2026-11-16T10:01:26+00:00",
+   "summary": "本地优先的考公（公务员考试 / 国考 / 省考）多智能体 AI 学习系统：资料解析、知识挖掘、技能地图、RAG 问答、AI 出卷改卷与学情闭环。Self-hosted AI tutor for Chinese civil service exam prep.",
+   "extra": {
+    "stars": 207,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "ai-tutor",
+     "civil-service-exam",
+     "deepseek",
+     "edtech",
+     "education"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-11"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.821,
+   "score": 6.038,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-09 推荐过",
+   "summary_zh": "构建本地优先的考公多智能体学习系统，集成 RAG 问答、知识挖掘与 AI 出卷改卷功能，实现全流程学情闭环。",
+   "why_zh": "多智能体协作与本地化部署。学习如何编排多个 Agent 完成复杂业务流程，并利用 RAG 技术处理特定领域的长文本知识库。"
+  }
+ ]
+}
