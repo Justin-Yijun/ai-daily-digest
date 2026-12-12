@@ -1,0 +1,786 @@
+{
+ "week": "2026-W50",
+ "start": "2026-12-07",
+ "end": "2026-12-13",
+ "generated": "2026-12-13 07:39",
+ "groups": [
+  {
+   "skill": "prompt_context",
+   "label": "提示 / 上下文工程",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+     "link": "https://arxiv.org/abs/2612.11826",
+     "dt": "2026-12-09T00:00:00-05:00",
+     "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), compari",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "prompt_context",
+      "tool_mcp"
+     ],
+     "learn_score": 4.475,
+     "score": 8.95,
+     "tokens": [
+      "671b",
+      "70b",
+      "8b",
+      "agentic",
+      "ai",
+      "full",
+      "guardrails",
+      "language",
+      "llms",
+      "model",
+      "neuro",
+      "orthogonal",
+      "outperforms",
+      "platform",
+      "safety",
+      "scaling",
+      "small",
+      "stack",
+      "symbolic",
+      "ypipe"
+     ],
+     "flag": "new",
+     "summary_zh": "YPipe 平台通过正交缩放技术，利用 0.8B 参数的小模型在 AI 安全防护任务中超越了 70B-671B 参数的 LLM。",
+     "why_zh": "模型优化与架构设计。学习如何通过神经符号 AI 架构替代单纯的参数规模堆叠，实现特定任务的高效能表现。"
+    },
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.CL",
+     "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+     "link": "https://arxiv.org/abs/2612.15506",
+     "dt": "2026-12-11T00:00:00-05:00",
+     "summary": "arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messaging does none of these consistently; it code-switches between French, Arabic-script Darija, and Arabizi, often within a single sentence. We introduce a small, native-reviewed diagnostic benchmark of 60",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "prompt_context",
+      "eval_observability"
+     ],
+     "learn_score": 3.58,
+     "score": 7.16,
+     "tokens": [
+      "answer",
+      "code",
+      "darija",
+      "evaluating",
+      "frontier",
+      "llms",
+      "moroccan",
+      "register",
+      "right",
+      "switched",
+      "wrong"
+     ],
+     "flag": "new",
+     "summary_zh": "评估前沿 LLM 在摩洛哥 Darija 语境下的代码切换能力，揭示模型在处理混合语言输入时的注册错误问题。",
+     "why_zh": "属于多语言模型评估与鲁棒性测试，学习如何构建针对特定方言混合语境的评测集以提升模型跨语言表现。"
+    },
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+     "link": "https://arxiv.org/abs/2612.06334",
+     "dt": "2026-12-07T00:00:00-05:00",
+     "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterat",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "prompt_context",
+      "eval_observability"
+     ],
+     "learn_score": 2.685,
+     "score": 5.37,
+     "tokens": [
+      "agents",
+      "ai",
+      "improving",
+      "optimization",
+      "self",
+      "structured",
+      "swo",
+      "workflow"
+     ],
+     "flag": "new",
+     "summary_zh": "SWO 框架提出了一种针对 AI Agent 的结构化工作流优化方法，通过自动化诊断与迭代来减少人工干预，提升系统鲁棒性。",
+     "why_zh": "Agent 自优化机制。学习如何构建自动化的故障诊断与工作流修正闭环，通过结构化反馈机制降低复杂 Agent 系统的维护成本。"
+    },
+    {
+     "source": "github",
+     "source_label": "GitHub",
+     "title": "microsoft/FreeHand",
+     "link": "https://github.com/microsoft/FreeHand",
+     "dt": "2026-11-17T09:07:41+00:00",
+     "summary": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+     "extra": {
+      "stars": 5674,
+      "language": "Python",
+      "topics": [
+       "agent-harness",
+       "agentopt",
+       "ai-agents",
+       "cli",
+       "coding-agent",
+       "llm-agents"
+      ],
+      "created": "2026-11-17",
+      "pushed": "2026-12-07"
+     },
+     "skills": [
+      "prompt_context",
+      "agent_architecture"
+     ],
+     "learn_score": 2.634,
+     "score": 10.536,
+     "tokens": [
+      "freehand",
+      "microsoft"
+     ],
+     "flag": "new",
+     "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+     "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+    }
+   ]
+  },
+  {
+   "skill": "rag",
+   "label": "RAG 检索增强",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+     "link": "https://arxiv.org/abs/2612.15697",
+     "dt": "2026-12-11T00:00:00-05:00",
+     "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "rag",
+      "agent_architecture",
+      "eval_observability",
+      "system_design"
+     ],
+     "learn_score": 4.774,
+     "score": 9.548,
+     "tokens": [
+      "architectural",
+      "co",
+      "context",
+      "design",
+      "harness",
+      "latent",
+      "level",
+      "model",
+      "programmable"
+     ],
+     "flag": "new",
+     "summary_zh": "提出一种通过可编程潜在上下文实现 Harness 与 Model 架构级协同设计的方法，解决长轨迹信息压缩与截断问题。",
+     "why_zh": "属于 Agent 架构设计领域，学习如何通过潜在空间交互替代传统文本 Token 通道，优化长上下文处理效率。"
+    },
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+     "link": "https://arxiv.org/abs/2612.06351",
+     "dt": "2026-12-07T00:00:00-05:00",
+     "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "rag",
+      "eval_observability",
+      "training_serving"
+     ],
+     "learn_score": 4.177,
+     "score": 8.354,
+     "tokens": [
+      "agentic",
+      "benchmarking",
+      "causal",
+      "covariate",
+      "estimation",
+      "posterior",
+      "shift",
+      "text",
+      "trace",
+      "under"
+     ],
+     "flag": "new",
+     "summary_zh": "TRACE 基准测试框架，用于评估 Agent 在协变量和后验偏移下，从非结构化文本中进行因果推断（ATE）的能力。",
+     "why_zh": "因果推理与数据鲁棒性。掌握在数据分布偏移场景下，如何构建评估 Agent 逻辑推理准确性的测试集，提升模型在复杂决策任务中的可靠性。"
+    },
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.CL",
+     "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+     "link": "https://arxiv.org/abs/2612.13750",
+     "dt": "2026-12-10T00:00:00-05:00",
+     "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct teacher using teacher-generated one-sentence summaries, requiring no human-written training summaries. The distillation targets a strict output contract: every summary is constrained",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "rag",
+      "eval_observability"
+     ],
+     "learn_score": 3.58,
+     "score": 7.16,
+     "tokens": [
+      "adaptation",
+      "compact",
+      "enterprise",
+      "finesum",
+      "issue",
+      "kb",
+      "llm",
+      "retrieval",
+      "summarization"
+     ],
+     "flag": "new",
+     "summary_zh": "FineSum 提出一种基于 LLaMA-3.3-70B 蒸馏的 8B 参数模型，专门用于企业技术支持日志的降噪与单句摘要生成，以提升检索与分类系统的准确性。",
+     "why_zh": "属于 LLM 蒸馏与领域适配范畴，可复用做法包括利用 Teacher 模型生成伪标签进行小模型微调，解决长文本日志的结构化处理问题。"
+    }
+   ]
+  },
+  {
+   "skill": "agent_architecture",
+   "label": "Agent 架构与循环",
+   "items": [
+    {
+     "source": "youtube",
+     "source_label": "YouTube · LangChain",
+     "title": "Why Agents Get Worse Over Time and How Subagents Fix It",
+     "link": "https://www.youtube.com/shorts/O9zBMb9QWlw",
+     "dt": "2026-12-11T20:10:15+00:00",
+     "summary": "Give an agent ten companies to research and by company seven its context window is buried in notes from the first six. Deep Agents, LangChain's open-source agent harness, has subagents built in, so the main agent can hand each task to a separate agent with a fresh context window and get back only the final result. The short also shows how to run subagents in parallel and when you shouldn't use them. The full Introduction to Deep Agents course is free on LangChain Academy. #DeepAgents #Subagents …",
+     "extra": {
+      "channel": "LangChain",
+      "video_id": ""
+     },
+     "skills": [
+      "agent_architecture"
+     ],
+     "learn_score": 2.582,
+     "score": 2.582,
+     "tokens": [
+      "agents",
+      "fix",
+      "get",
+      "over",
+      "subagents",
+      "time",
+      "worse"
+     ],
+     "flag": "new",
+     "summary_zh": "LangChain 提出 Deep Agents 架构，通过子代理（Subagents）机制解决长任务中上下文窗口溢出及性能衰减问题。",
+     "why_zh": "Agent 架构设计与上下文管理。掌握通过任务拆解与子代理并行处理，规避长上下文带来的推理性能损耗与信息遗忘问题。"
+    }
+   ]
+  },
+  {
+   "skill": "training_serving",
+   "label": "训练 / 推理部署",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.CL",
+     "title": "Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling",
+     "link": "https://arxiv.org/abs/2612.13892",
+     "dt": "2026-12-10T00:00:00-05:00",
+     "summary": "arXiv:2612.13892v1 Announce Type: new Abstract: We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual bypass. Such architectures suffer from a training-test mismatch where intermediate self-attention layers tend to overfit during training, leading to to a severe covariate shift at inference time. We iden",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "training_serving",
+      "llm_fundamentals",
+      "system_design"
+     ],
+     "learn_score": 3.094,
+     "score": 6.188,
+     "tokens": [
+      "architecture",
+      "based",
+      "killed",
+      "labeling",
+      "model",
+      "refinement",
+      "revisiting",
+      "sequence",
+      "transformer",
+      "who"
+     ],
+     "flag": "new",
+     "summary_zh": "研究重新审视了序列标注中的迭代细化模型，通过将自注意力机制条件化于中间预测状态而非直接残差连接，解决了训练与推理时的分布偏移问题。",
+     "why_zh": "属于序列标注架构优化范畴，可复用做法是分析迭代式推理中的 Drift States 机制，优化多轮生成任务的稳定性。"
+    },
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+     "link": "https://arxiv.org/abs/2612.11766",
+     "dt": "2026-12-09T00:00:00-05:00",
+     "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adap",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "training_serving"
+     ],
+     "learn_score": 2.983,
+     "score": 5.966,
+     "tokens": [
+      "agent",
+      "graph",
+      "grounded",
+      "line",
+      "maintenance",
+      "multimodal",
+      "operations",
+      "power",
+      "trustworthy"
+     ],
+     "flag": "new",
+     "summary_zh": "提出一种图基础且具备物理感知的多模态 Agent 框架，用于电力基础设施的故障检测、风险评估及决策支持。",
+     "why_zh": "多模态 Agent 落地。掌握将领域知识图谱与视觉模型结合的方法，解决 Agent 在高可靠性工业场景下的可信度问题。"
+    }
+   ]
+  },
+  {
+   "skill": "system_design",
+   "label": "系统设计 / 从零实现",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "OwnPI: Your Own Principal Investigator",
+     "link": "https://arxiv.org/abs/2612.06341",
+     "dt": "2026-12-07T00:00:00-05:00",
+     "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a ",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "system_design"
+     ],
+     "learn_score": 2.763,
+     "score": 5.526,
+     "tokens": [
+      "investigator",
+      "own",
+      "ownpi",
+      "principal"
+     ],
+     "flag": "new",
+     "summary_zh": "OwnPI 研究型 Agent，实现了从初始科学问题提出到最终论文撰写及配套材料生成的全流程自动化。",
+     "why_zh": "复杂任务编排。学习如何将长链路科学研究任务拆解为可控的子任务序列，并实现多阶段输出的闭环管理，适用于构建长周期自动化工作流。"
+    },
+    {
+     "source": "youtube",
+     "source_label": "YouTube · LangChain",
+     "title": "How to Build a Coding Agent with LangSmith Managed Agents",
+     "link": "https://www.youtube.com/watch?v=iMHmJ11AUNA",
+     "dt": "2026-12-07T17:59:00+00:00",
+     "summary": "Patch is a coding agent built with Managed Deep Agents. When someone tags it in a Slack thread and describes a feature, it opens a GitHub pull request with the code change and a description. In this demo it adds a share button to a homemade Tetris game and then turns the background purple, and a person reviews and merges each PR before the game redeploys. The second half opens the agent's directory. agent.py sets the name and the model, Claude Sonnet, and instructions.md points Patch at the game…",
+     "extra": {
+      "channel": "LangChain",
+      "video_id": "iMHmJ11AUNA"
+     },
+     "skills": [
+      "system_design"
+     ],
+     "learn_score": 2.582,
+     "score": 2.582,
+     "tokens": [
+      "agent",
+      "agents",
+      "build",
+      "coding",
+      "langsmith",
+      "managed"
+     ],
+     "flag": "new",
+     "summary_zh": "利用 LangSmith Managed Agents 构建 Patch 编码智能体，实现 Slack 触发 GitHub PR 自动化工作流。",
+     "why_zh": "掌握 Agent 自动化开发流程，学习如何将 LLM 集成至 CI/CD 管道以实现端到端代码变更自动化。"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+   "link": "https://arxiv.org/abs/2612.15697",
+   "dt": "2026-12-11T00:00:00-05:00",
+   "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "agent_architecture",
+    "eval_observability",
+    "system_design"
+   ],
+   "learn_score": 4.774,
+   "score": 9.548,
+   "tokens": [
+    "architectural",
+    "co",
+    "context",
+    "design",
+    "harness",
+    "latent",
+    "level",
+    "model",
+    "programmable"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种通过可编程潜在上下文实现 Harness 与 Model 架构级协同设计的方法，解决长轨迹信息压缩与截断问题。",
+   "why_zh": "属于 Agent 架构设计领域，学习如何通过潜在空间交互替代传统文本 Token 通道，优化长上下文处理效率。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+   "link": "https://arxiv.org/abs/2612.11826",
+   "dt": "2026-12-09T00:00:00-05:00",
+   "summary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o1, o3, DeepSeek-R1) are widely deployed in agentic AI and Model Context Protocol (MCP) workflows under the assumption that scaling parameters or test-time compute achieves deterministic AI safety. In this working preprint, we report preliminary empirical results testing that assumption across 11 suites (3,829 test cases) of the Berkeley Function Calling Leaderboard (BFCL V4), compari",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "prompt_context",
+    "tool_mcp"
+   ],
+   "learn_score": 4.475,
+   "score": 8.95,
+   "tokens": [
+    "671b",
+    "70b",
+    "8b",
+    "agentic",
+    "ai",
+    "full",
+    "guardrails",
+    "language",
+    "llms",
+    "model",
+    "neuro",
+    "orthogonal",
+    "outperforms",
+    "platform",
+    "safety",
+    "scaling",
+    "small",
+    "stack",
+    "symbolic",
+    "ypipe"
+   ],
+   "flag": "new",
+   "summary_zh": "YPipe 平台通过正交缩放技术，利用 0.8B 参数的小模型在 AI 安全防护任务中超越了 70B-671B 参数的 LLM。",
+   "why_zh": "模型优化与架构设计。学习如何通过神经符号 AI 架构替代单纯的参数规模堆叠，实现特定任务的高效能表现。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift",
+   "link": "https://arxiv.org/abs/2612.06351",
+   "dt": "2026-12-07T00:00:00-05:00",
+   "summary": "arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 4.177,
+   "score": 8.354,
+   "tokens": [
+    "agentic",
+    "benchmarking",
+    "causal",
+    "covariate",
+    "estimation",
+    "posterior",
+    "shift",
+    "text",
+    "trace",
+    "under"
+   ],
+   "flag": "new",
+   "summary_zh": "TRACE 基准测试框架，用于评估 Agent 在协变量和后验偏移下，从非结构化文本中进行因果推断（ATE）的能力。",
+   "why_zh": "因果推理与数据鲁棒性。掌握在数据分布偏移场景下，如何构建评估 Agent 逻辑推理准确性的测试集，提升模型在复杂决策任务中的可靠性。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+   "link": "https://arxiv.org/abs/2612.13750",
+   "dt": "2026-12-10T00:00:00-05:00",
+   "summary": "arXiv:2612.13750v1 Announce Type: new Abstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaMA-3.3-70B-Instruct teacher using teacher-generated one-sentence summaries, requiring no human-written training summaries. The distillation targets a strict output contract: every summary is constrained",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "adaptation",
+    "compact",
+    "enterprise",
+    "finesum",
+    "issue",
+    "kb",
+    "llm",
+    "retrieval",
+    "summarization"
+   ],
+   "flag": "new",
+   "summary_zh": "FineSum 提出一种基于 LLaMA-3.3-70B 蒸馏的 8B 参数模型，专门用于企业技术支持日志的降噪与单句摘要生成，以提升检索与分类系统的准确性。",
+   "why_zh": "属于 LLM 蒸馏与领域适配范畴，可复用做法包括利用 Teacher 模型生成伪标签进行小模型微调，解决长文本日志的结构化处理问题。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Right Answer, Wrong Register: Evaluating Frontier LLMs on Code-Switched Moroccan Darija",
+   "link": "https://arxiv.org/abs/2612.15506",
+   "dt": "2026-12-11T00:00:00-05:00",
+   "summary": "arXiv:2612.15506v1 Announce Type: new Abstract: Published benchmarks for Moroccan Arabic (Darija) evaluate large language models (LLMs) on clean, single-register input: a prompt written wholly in Darija, wholly in Modern Standard Arabic (MSA), or wholly in Latin-script Arabizi. Real Moroccan messaging does none of these consistently; it code-switches between French, Arabic-script Darija, and Arabizi, often within a single sentence. We introduce a small, native-reviewed diagnostic benchmark of 60",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "answer",
+    "code",
+    "darija",
+    "evaluating",
+    "frontier",
+    "llms",
+    "moroccan",
+    "register",
+    "right",
+    "switched",
+    "wrong"
+   ],
+   "flag": "new",
+   "summary_zh": "评估前沿 LLM 在摩洛哥 Darija 语境下的代码切换能力，揭示模型在处理混合语言输入时的注册错误问题。",
+   "why_zh": "属于多语言模型评估与鲁棒性测试，学习如何构建针对特定方言混合语境的评测集以提升模型跨语言表现。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling",
+   "link": "https://arxiv.org/abs/2612.13892",
+   "dt": "2026-12-10T00:00:00-05:00",
+   "summary": "arXiv:2612.13892v1 Announce Type: new Abstract: We revisit iterative refinement for sequence labeling, where a model progressively revises its predictions. Our architecture conditions self-attention on embedded intermediate predictions (drift states), without directly adding them to the residual bypass. Such architectures suffer from a training-test mismatch where intermediate self-attention layers tend to overfit during training, leading to to a severe covariate shift at inference time. We iden",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "training_serving",
+    "llm_fundamentals",
+    "system_design"
+   ],
+   "learn_score": 3.094,
+   "score": 6.188,
+   "tokens": [
+    "architecture",
+    "based",
+    "killed",
+    "labeling",
+    "model",
+    "refinement",
+    "revisiting",
+    "sequence",
+    "transformer",
+    "who"
+   ],
+   "flag": "new",
+   "summary_zh": "研究重新审视了序列标注中的迭代细化模型，通过将自注意力机制条件化于中间预测状态而非直接残差连接，解决了训练与推理时的分布偏移问题。",
+   "why_zh": "属于序列标注架构优化范畴，可复用做法是分析迭代式推理中的 Drift States 机制，优化多轮生成任务的稳定性。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+   "link": "https://arxiv.org/abs/2612.11766",
+   "dt": "2026-12-09T00:00:00-05:00",
+   "summary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maintenance (O&M) decision support for power transmission infrastructure requires more than detecting faults in UAV imagery: defects must be linked to component information, severity, engineering knowledge, and operational risk. We propose a graph-grounded, physics-aware multimodal agentic framework that combines three evidence streams: structured visual claims from a fine-tuned YOLO model and a vision-language model adap",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 2.983,
+   "score": 5.966,
+   "tokens": [
+    "agent",
+    "graph",
+    "grounded",
+    "line",
+    "maintenance",
+    "multimodal",
+    "operations",
+    "power",
+    "trustworthy"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种图基础且具备物理感知的多模态 Agent 框架，用于电力基础设施的故障检测、风险评估及决策支持。",
+   "why_zh": "多模态 Agent 落地。掌握将领域知识图谱与视觉模型结合的方法，解决 Agent 在高可靠性工业场景下的可信度问题。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "OwnPI: Your Own Principal Investigator",
+   "link": "https://arxiv.org/abs/2612.06341",
+   "dt": "2026-12-07T00:00:00-05:00",
+   "summary": "arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a ",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "system_design"
+   ],
+   "learn_score": 2.763,
+   "score": 5.526,
+   "tokens": [
+    "investigator",
+    "own",
+    "ownpi",
+    "principal"
+   ],
+   "flag": "new",
+   "summary_zh": "OwnPI 研究型 Agent，实现了从初始科学问题提出到最终论文撰写及配套材料生成的全流程自动化。",
+   "why_zh": "复杂任务编排。学习如何将长链路科学研究任务拆解为可控的子任务序列，并实现多阶段输出的闭环管理，适用于构建长周期自动化工作流。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+   "link": "https://arxiv.org/abs/2612.06334",
+   "dt": "2026-12-07T00:00:00-05:00",
+   "summary": "arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterat",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 2.685,
+   "score": 5.37,
+   "tokens": [
+    "agents",
+    "ai",
+    "improving",
+    "optimization",
+    "self",
+    "structured",
+    "swo",
+    "workflow"
+   ],
+   "flag": "new",
+   "summary_zh": "SWO 框架提出了一种针对 AI Agent 的结构化工作流优化方法，通过自动化诊断与迭代来减少人工干预，提升系统鲁棒性。",
+   "why_zh": "Agent 自优化机制。学习如何构建自动化的故障诊断与工作流修正闭环，通过结构化反馈机制降低复杂 Agent 系统的维护成本。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
+   "extra": {
+    "stars": 5674,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-07"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 2.634,
+   "score": 10.536,
+   "tokens": [
+    "freehand",
+    "microsoft"
+   ],
+   "flag": "new",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "How to Build a Coding Agent with LangSmith Managed Agents",
+   "link": "https://www.youtube.com/watch?v=iMHmJ11AUNA",
+   "dt": "2026-12-07T17:59:00+00:00",
+   "summary": "Patch is a coding agent built with Managed Deep Agents. When someone tags it in a Slack thread and describes a feature, it opens a GitHub pull request with the code change and a description. In this demo it adds a share button to a homemade Tetris game and then turns the background purple, and a person reviews and merges each PR before the game redeploys. The second half opens the agent's directory. agent.py sets the name and the model, Claude Sonnet, and instructions.md points Patch at the game…",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "iMHmJ11AUNA"
+   },
+   "skills": [
+    "system_design"
+   ],
+   "learn_score": 2.582,
+   "score": 2.582,
+   "tokens": [
+    "agent",
+    "agents",
+    "build",
+    "coding",
+    "langsmith",
+    "managed"
+   ],
+   "flag": "new",
+   "summary_zh": "利用 LangSmith Managed Agents 构建 Patch 编码智能体，实现 Slack 触发 GitHub PR 自动化工作流。",
+   "why_zh": "掌握 Agent 自动化开发流程，学习如何将 LLM 集成至 CI/CD 管道以实现端到端代码变更自动化。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "Why Agents Get Worse Over Time and How Subagents Fix It",
+   "link": "https://www.youtube.com/shorts/O9zBMb9QWlw",
+   "dt": "2026-12-11T20:10:15+00:00",
+   "summary": "Give an agent ten companies to research and by company seven its context window is buried in notes from the first six. Deep Agents, LangChain's open-source agent harness, has subagents built in, so the main agent can hand each task to a separate agent with a fresh context window and get back only the final result. The short also shows how to run subagents in parallel and when you shouldn't use them. The full Introduction to Deep Agents course is free on LangChain Academy. #DeepAgents #Subagents …",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": ""
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.582,
+   "score": 2.582,
+   "tokens": [
+    "agents",
+    "fix",
+    "get",
+    "over",
+    "subagents",
+    "time",
+    "worse"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain 提出 Deep Agents 架构，通过子代理（Subagents）机制解决长任务中上下文窗口溢出及性能衰减问题。",
+   "why_zh": "Agent 架构设计与上下文管理。掌握通过任务拆解与子代理并行处理，规避长上下文带来的推理性能损耗与信息遗忘问题。"
+  }
+ ]
+}

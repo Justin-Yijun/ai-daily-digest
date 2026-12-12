@@ -1,0 +1,656 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13 07:37",
+ "source_count": {
+  "github": 66,
+  "youtube": 38,
+  "blog": 83,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {
+  "export.arxiv.org": 1
+ },
+ "failure_errors": {
+  "export.arxiv.org": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "priyankavergadia/fde-cookbook",
+   "link": "https://github.com/priyankavergadia/fde-cookbook",
+   "dt": "2026-12-11T06:53:10+00:00",
+   "summary": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+   "extra": {
+    "stars": 69,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "ai-engineer",
+     "ai-engineering",
+     "career",
+     "claude"
+    ],
+    "created": "2026-12-11",
+    "pushed": "2026-12-11"
+   },
+   "skills": [
+    "system_design"
+   ],
+   "learn_score": 1.913,
+   "score": 5.431,
+   "tokens": [
+    "cookbook",
+    "fde",
+    "priyankavergadia"
+   ],
+   "flag": "new",
+   "summary_zh": "提供 30 个 AI 系统设计实战案例，涵盖 Forward Deployed Engineer 核心技能及客户沟通与工程落地经验。",
+   "why_zh": "系统设计能力。可学习如何将复杂业务需求转化为可运行的 AI 系统架构，掌握工程化交付的实战逻辑。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "sherwinvishesh/Intelligent-Model-Router",
+   "link": "https://github.com/sherwinvishesh/Intelligent-Model-Router",
+   "dt": "2026-11-25T20:49:21+00:00",
+   "summary": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest model that can do it. Up to 76% less.",
+   "extra": {
+    "stars": 519,
+    "language": "Python",
+    "topics": [
+     "ai",
+     "ai-agents",
+     "anthropic",
+     "claude",
+     "claude-code",
+     "cost-optimization"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-12"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.3,
+   "score": 4.83,
+   "tokens": [
+    "intelligent",
+    "model",
+    "router",
+    "sherwinvishesh"
+   ],
+   "flag": "new",
+   "summary_zh": "开源智能模型路由工具，通过本地评分机制将 Prompt 分发至成本最低且能胜任的模型，最高可降低 76% 的调用成本。",
+   "why_zh": "Agent 架构优化。学习基于任务复杂度的动态路由策略，掌握在生产环境中平衡模型性能与推理成本的技术方案。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+   "link": "https://huggingface.co/papers/2612.16400",
+   "dt": "2026-12-09T19:00:00+00:00",
+   "summary": "LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a na",
+   "extra": {
+    "upvotes": 5,
+    "arxiv": "https://arxiv.org/abs/2612.16400"
+   },
+   "skills": [
+    "rag",
+    "training_serving"
+   ],
+   "learn_score": 2.301,
+   "score": 4.602,
+   "tokens": [
+    "agents",
+    "belief",
+    "grounded",
+    "knowledge",
+    "llm",
+    "mem",
+    "procedural",
+    "use"
+   ],
+   "flag": "new",
+   "summary_zh": "提出 B-MEM 框架，通过将过往经验蒸馏为程序化知识并在推理时检索，解决 LLM Agent 在执行任务时盲目遵循冗余或不可行步骤的问题。",
+   "why_zh": "Agent 规划与推理。学习如何通过知识蒸馏与检索增强提升 Agent 的决策可靠性，避免上下文过载带来的负面影响。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+   "link": "https://huggingface.co/papers/2612.07307",
+   "dt": "2026-12-07T19:00:00+00:00",
+   "summary": "LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass. We present GoodCodeBench, a benchmark of 100 code-review tasks across 91 GitHub repositories, 13 languages, and 7 offline Docker lanes s",
+   "extra": {
+    "upvotes": 4,
+    "arxiv": "https://arxiv.org/abs/2612.07307"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.962,
+   "score": 3.924,
+   "tokens": [
+    "agents",
+    "code",
+    "evaluating",
+    "goodcodebench",
+    "level",
+    "maintainability",
+    "real",
+    "repository",
+    "reviews"
+   ],
+   "flag": "new",
+   "summary_zh": "发布 GoodCodeBench 基准测试，通过真实代码评审数据评估 Agent 在代码可维护性、解耦及逻辑简化方面的表现。",
+   "why_zh": "代码生成与评估。学习如何构建超越单元测试的评估指标，掌握衡量 Agent 生产级代码质量的工程化评价体系。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+   "link": "https://twitter.com/jcenters/status/2131159012800626885",
+   "dt": "2026-12-11T16:36:22+00:00",
+   "summary": "",
+   "extra": {
+    "points": 507,
+    "comments": 354,
+    "hn_link": "https://news.ycombinator.com/item?id=50855390"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.705,
+   "tokens": [
+    "books",
+    "claude",
+    "down",
+    "drm",
+    "itself",
+    "kindle",
+    "own",
+    "removing",
+    "shut",
+    "suspected",
+    "was"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude 因触发 DRM 移除相关安全策略而拒绝执行任务，引发关于 AI 模型安全合规边界与误判机制的讨论。",
+   "why_zh": "AI 安全与合规。了解大模型内容安全过滤机制的触发逻辑，掌握在 Agent 开发中处理敏感操作的合规性设计原则。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "dt": "2026-12-11T21:12:51+00:00",
+   "summary": "",
+   "extra": {
+    "points": 497,
+    "comments": 225,
+    "hn_link": "https://news.ycombinator.com/item?id=50859326"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.696,
+   "tokens": [
+    "4x",
+    "astra",
+    "behind",
+    "claude",
+    "cost",
+    "fable",
+    "gpt",
+    "lower",
+    "per",
+    "point",
+    "task"
+   ],
+   "flag": "new",
+   "summary_zh": "对比 GPT-6.3 Astra 与 Claude Fable 5.2 的性能与成本，指出在同等任务下模型性价比差异对生产环境选型的影响。",
+   "why_zh": "模型选型与评估。学习如何建立多维度模型对比基准，掌握在实际业务中基于性价比进行模型替换与优化的决策方法。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "HimanshuMohanty-Git24/gitaviswa",
+   "link": "https://github.com/HimanshuMohanty-Git24/gitaviswa",
+   "dt": "2026-11-04T05:20:11+00:00",
+   "summary": "GitaViśva (गीताविश्व): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical commentaries, listen to recitations, ask a GraphRAG companion with your own free API key, and keep a private journal. Works offline.",
+   "extra": {
+    "stars": 165,
+    "language": "Cypher",
+    "topics": [
+     "bhagavad-gita",
+     "byok",
+     "graphrag",
+     "knowledge-graph",
+     "llm",
+     "nextjs"
+    ],
+    "created": "2026-11-04",
+    "pushed": "2026-12-08"
+   },
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 0.918,
+   "score": 2.954,
+   "tokens": [
+    "git24",
+    "gitaviswa",
+    "himanshumohanty"
+   ],
+   "flag": "new",
+   "summary_zh": "GitaViśva 将《薄伽梵歌》构建为 3D 知识图谱，集成 20 种经典注释、语音朗读及支持私有 API Key 的 GraphRAG 问答系统。",
+   "why_zh": "属于 GraphRAG 应用范畴，可学习如何将非结构化文本转化为结构化知识图谱，并结合本地化存储实现离线知识检索。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "gogoymh/ontology-anything",
+   "link": "https://github.com/gogoymh/ontology-anything",
+   "dt": "2026-12-06T03:33:08+00:00",
+   "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+   "extra": {
+    "stars": 366,
+    "language": "Rust",
+    "topics": [
+     "ai-agents",
+     "entity-extraction",
+     "grpc",
+     "information-extraction",
+     "json-ld",
+     "knowledge-graph"
+    ],
+    "created": "2026-12-06",
+    "pushed": "2026-12-12"
+   },
+   "skills": [],
+   "learn_score": 0.81,
+   "score": 2.886,
+   "tokens": [
+    "anything",
+    "gogoymh",
+    "ontology"
+   ],
+   "flag": "new",
+   "summary_zh": "ontology-anything 是一个基于 Rust 的 CLI 及服务端引擎，支持将多模态数据转换为具有溯源能力的模式化本体数据。",
+   "why_zh": "属于数据工程与知识工程领域，可学习如何构建高性能、无状态的数据解析流水线，实现非结构化数据到结构化本体的自动化映射。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Wes Roth",
+   "title": "OpenAI's first \"PERSISTENT\" model is here...",
+   "link": "https://www.youtube.com/watch?v=KuKJjWeTKxw",
+   "dt": "2026-12-12T00:49:58+00:00",
+   "summary": "My two game benchmarks are coming soon, let me know if you want to participate! quick note: at 11:58 I say \"15% percent, for some reason the audio makes it sound like 50%\" ______________________________________________ My Links 🔗 ➡️ Twitter: https://x.com/WesRoth ➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe Want to work with me? Brand, sponsorship & business inquiries: wesroth@smoothmedia.co Check out my AI Podcast where me and Dylan interview AI experts: https://www.youtube.com/pla…",
+   "extra": {
+    "channel": "Wes Roth",
+    "video_id": "KuKJjWeTKxw"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "first",
+    "here",
+    "model",
+    "openai",
+    "persistent"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 发布具备持久化模式的 AI 模型，支持原生音视频处理，在 3D 渲染任务及任务成本优化方面表现显著。",
+   "why_zh": "属于 Agent 架构设计范畴，可学习持久化模型对长周期任务处理的意义，以及多模态原生模型在复杂推理任务中的性能边界。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Latent Space",
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "dt": "2026-12-12T04:30:34+00:00",
+   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "11th",
+    "3d",
+    "3x",
+    "ainews",
+    "astra",
+    "audio",
+    "birthday",
+    "cheaper",
+    "cost",
+    "gift",
+    "gpt",
+    "incredible",
+    "mode",
+    "native",
+    "openai",
+    "per",
+    "persistent",
+    "rendering",
+    "smarter",
+    "task",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "GPT-6.3 Astra 具备原生多模态能力，在 3D 渲染任务中表现优异，且通过优化内核实现了任务成本 3 倍下降。",
+   "why_zh": "属于大模型工程化范畴，可学习如何通过内核优化降低推理成本，以及多模态模型在特定垂直领域（如 3D 建模）的落地应用。"
+  },
+  {
+   "source": "blog",
+   "source_label": "雷锋网",
+   "title": "AI办公进企业，WPS Comate的To B生意怎么做？",
+   "link": "https://www.leiphone.com/category/industrynews/J5rGIiYgmY53kRig.html",
+   "dt": "2026-12-12T21:49:00+08:00",
+   "summary": "过去半年，AI办公赛道持续升温。雷峰网与多位业内人士交流市场竞争态势时，有一个玩家常被视为有力竞争者——金山办公。 今年7月，金山办公正式推出面向组织级场景的AI办公智能体WPS Comate。金山办公何以被视为有力竞争者？ 一方面，金山办公在办公领域已积累了政企与民企的客户基本盘；另一方面，在AI办公竞争逐渐转向企业上下文的过程中，WPS 365也有自己的优势：几乎每家企业都离不开文字处理、电子表格和演示文稿。 但从整个赛道看，热度之下，AI办公落地仍是难题。 企业AI和上一代SaaS、信息化、数字化建设有着明显不同：企业不再只是采购一套标准化软件，而是希望AI进入具体业务场景，帮助员工提效，甚至把原本依赖个人经验的工作沉淀下来。 在12月9日WPS Comate先锋先行年终峰会上，金山办公CEO章庆元也谈到AI落地时指出，企业真正关心的不是AI会写多少PPT、文档， 而是能否帮助公司降本增收、提升运营效率。 金山办公副总裁黄志军则从一线客户的实践中观察到，企业正从局部场景开始尝试AI，采购方式、付费逻辑和服务模式也在发生变化。 在AI办公的热潮里，当企业开始愿意为AI付费之后，办公…",
+   "extra": {},
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.806,
+   "score": 1.806,
+   "tokens": [
+    "ai办公进企业",
+    "b生意怎么做",
+    "comate的to",
+    "wps"
+   ],
+   "flag": "new",
+   "summary_zh": "WPS Comate 针对企业级场景提供 AI 办公智能体，通过嵌入企业上下文与业务流程，解决 AI 在办公场景的落地难题。",
+   "why_zh": "属于企业级 AI 应用开发范畴，可学习如何利用企业私有数据构建上下文感知能力，以及如何将 AI 能力深度集成至成熟的办公软件生态。"
+  },
+  {
+   "source": "blog",
+   "source_label": "InfoQ 中文 AI",
+   "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+   "link": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
+   "dt": "2026-12-12T15:00:00+00:00",
+   "summary": "点击查看原文>",
+   "extra": {},
+   "skills": [
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.734,
+   "score": 1.734,
+   "tokens": [
+    "agent",
+    "aicon北京",
+    "vision",
+    "快手",
+    "的多智能体与人机协同实践",
+    "设计"
+   ],
+   "flag": "new",
+   "summary_zh": "快手 Vision 设计团队通过多智能体协作与人机交互机制，优化设计工作流，实现 AI 在复杂设计场景的落地实践。",
+   "why_zh": "属于多智能体系统（MAS）设计范畴，可学习如何通过任务拆解与人机协同机制，解决 AI 在专业创作领域的可控性与协作效率问题。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "My Claude Code Second Brain Saves Me 25+ Hours a Week (Steal It)",
+   "link": "https://www.youtube.com/watch?v=TNUPV_hMCo0",
+   "dt": "2026-12-11T19:00:07+00:00",
+   "summary": "Get started with Claude Code on the Max plan: https://clau.de/ColeMedin I built my second brain on Claude Code back in February, and it saves me 25 to 30 hours every single week (seriously). I've shared a lot of ideas for building one, but I've never shown you exactly how mine works until now. So this is the full tour of the memory, connections, skills and routines behind it, plus a brand new piece built live that keeps running even when my computer is off! This video is sponsored by Anthropic! …",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "TNUPV_hMCo0"
+   },
+   "skills": [],
+   "learn_score": 1.215,
+   "score": 1.215,
+   "tokens": [
+    "25",
+    "brain",
+    "claude",
+    "code",
+    "hours",
+    "me",
+    "my",
+    "saves",
+    "second",
+    "steal",
+    "week"
+   ],
+   "flag": "new",
+   "summary_zh": "利用 Claude Code 构建个人知识库与自动化工作流，通过自定义记忆模块、技能集与执行脚本，实现开发任务的自动化处理。",
+   "why_zh": "Agent 开发与工作流自动化技能点。学习如何通过结构化上下文管理与 CLI 工具集成，提升 AI 辅助编程的生产力与任务执行效率。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "GPT-6.3 Astra: First Impressions with Anton Biryukov at Ramp",
+   "link": "https://www.youtube.com/watch?v=w8gtRpm40QA",
+   "dt": "2026-12-11T21:26:27+00:00",
+   "summary": "“I have not seen a model do that before.” Anton Biryukov at Ramp used GPT-6.3 Astra to build a physics puzzle game for testing how AI models solve problems and learn from mistakes. When he asked Astra to explain part of the game, he expected a text answer. Astra created a detailed video walkthrough instead. Watch Anton share his “holy moly” moment and his first impressions of GPT-6.3 Astra. Explore GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "w8gtRpm40QA"
+   },
+   "skills": [],
+   "learn_score": 1.125,
+   "score": 1.125,
+   "tokens": [
+    "anton",
+    "astra",
+    "biryukov",
+    "first",
+    "gpt",
+    "impressions",
+    "ramp"
+   ],
+   "flag": "new",
+   "summary_zh": "GPT-6.3 Astra 展示了多模态推理能力，在物理游戏开发场景中，模型能根据需求自动生成视频演示而非仅提供文本解释。",
+   "why_zh": "多模态 Agent 交互与推理技能点。学习如何利用模型的多模态输出能力，优化复杂任务的反馈机制，提升人机协作的直观性与效率。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 10936,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-12"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 2.634,
+   "score": 10.536,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-12 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anandapurva55/agentic-claims-adjudication-aws",
+   "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+   "dt": "2026-11-15T09:32:06+00:00",
+   "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "extra": {
+    "stars": 285,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "amazon-bedrock",
+     "aws",
+     "aws-bedrock",
+     "aws-cdk",
+     "aws-s3"
+    ],
+    "created": "2026-11-15",
+    "pushed": "2026-12-07"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.809,
+   "score": 9.705,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-12 推荐过",
+   "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+   "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "liebridunin1973/meshmuse",
+   "link": "https://github.com/liebridunin1973/meshmuse",
+   "dt": "2026-12-07T01:16:07+00:00",
+   "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "extra": {
+    "stars": 1437,
+    "language": "",
+    "topics": [
+     "3d-modeling",
+     "ai-3d",
+     "ai-assistant",
+     "automation",
+     "blender",
+     "blender-addon"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2026-12-10"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-12 推荐过",
+   "summary_zh": "开源 Blender AI 助手与 MCP 桥接工具，支持通过本地或云端模型自动生成场景物体、材质及灯光。",
+   "why_zh": "属于 MCP 协议应用范畴，掌握如何将 LLM 能力集成至专业生产力软件，实现跨工具的自动化工作流。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/wodenbase",
+   "link": "https://github.com/yzsind/wodenbase",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 274,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "postgresql",
+     "rag"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-12"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.243,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-12 推荐过",
+   "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
+   "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 19527,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-12"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-12 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "INK-Q/agy-fast",
+   "link": "https://github.com/INK-Q/agy-fast",
+   "dt": "2026-11-19T04:58:46+00:00",
+   "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+   "extra": {
+    "stars": 5512,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "ai-coding",
+     "antigravity",
+     "antigravity-cli",
+     "antigravity-ide",
+     "antigravity-plugins"
+    ],
+    "created": "2026-11-19",
+    "pushed": "2026-12-11"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-12 推荐过",
+   "summary_zh": "发布非侵入式 MCP 加速插件，通过优化交互逻辑减少 LLM 轮次、Token 消耗及上传流量。",
+   "why_zh": "属于 LLM 应用性能优化，学习通过协议层拦截与缓存策略降低 Agent 运行成本与延迟。"
+  }
+ ]
+}
