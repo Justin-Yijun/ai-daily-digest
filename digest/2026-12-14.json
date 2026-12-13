@@ -1,0 +1,627 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14 07:26",
+ "source_count": {
+  "github": 68,
+  "youtube": 38,
+  "blog": 83,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {
+  "export.arxiv.org": 1
+ },
+ "failure_errors": {
+  "export.arxiv.org": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "How to Train a Frontier LLM-based ASR Model",
+   "link": "https://huggingface.co/papers/2612.15931",
+   "dt": "2026-12-09T19:00:00+00:00",
+   "summary": "Public Automatic Speech Recognition (ASR) leaderboards are dominated by systems that attach an acoustic encoder to a pre-trained large language model (LLM). These models' training stages mirror those of LLMs: pre-training, supervised fine-tuning (SFT), and reinforcement learning (RL). Yet progress in state-of-the-art (SoTA) ASR models is almost exclusively documented through technical reports that omit many training and ablation details, leaving it unclear which decisions drive frontier performa",
+   "extra": {
+    "upvotes": 3,
+    "arxiv": "https://arxiv.org/abs/2612.15931"
+   },
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.817,
+   "score": 3.634,
+   "tokens": [
+    "asr",
+    "based",
+    "frontier",
+    "llm",
+    "model",
+    "train"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种基于 Frontier LLM 的 ASR 模型训练范式，通过预训练、SFT 和 RL 三阶段对齐声学编码器与 LLM，实现语音识别性能提升。",
+   "why_zh": "多模态对齐技能点。学习如何将非文本模态编码器与 LLM 进行多阶段对齐，掌握大规模语音模型训练的 Pipeline 设计。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mirabase/mirabase",
+   "link": "https://github.com/mirabase/mirabase",
+   "dt": "2026-12-07T09:34:39+00:00",
+   "summary": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+   "extra": {
+    "stars": 180,
+    "language": "TypeScript",
+    "topics": [
+     "agent-memory",
+     "agentic-ai",
+     "ai-agents",
+     "ai-memory",
+     "claude-code",
+     "context-engineering"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2026-12-13"
+   },
+   "skills": [],
+   "learn_score": 1.094,
+   "score": 3.561,
+   "tokens": [
+    "mirabase"
+   ],
+   "flag": "new",
+   "summary_zh": "构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。",
+   "why_zh": "Agent 记忆系统技能点。学习如何设计多 Agent 协作下的上下文共享架构，掌握 RAG 与长短期记忆存储的工程化实现。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "dt": "2026-12-12T21:18:38+00:00",
+   "summary": "",
+   "extra": {
+    "points": 332,
+    "comments": 104,
+    "hn_link": "https://news.ycombinator.com/item?id=50869724"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.521,
+   "tokens": [
+    "303",
+    "agent",
+    "ai",
+    "cracks",
+    "encryption",
+    "hdcp",
+    "hdmi",
+    "keys",
+    "monitors"
+   ],
+   "flag": "new",
+   "summary_zh": "利用 AI Agent 自动化分析 303 台显示器的固件，成功破解 HDMI HDCP 2.x 加密协议，展示了 AI 在自动化逆向工程中的潜力。",
+   "why_zh": "AI 自动化安全测试技能点。学习如何利用 Agent 编排自动化工具链进行大规模数据分析与漏洞挖掘，理解 Agent 在复杂任务中的执行逻辑。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
+   "link": "https://huggingface.co/papers/2612.08451",
+   "dt": "2026-12-04T19:00:00+00:00",
+   "summary": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem ",
+   "extra": {
+    "upvotes": 4,
+    "arxiv": "https://arxiv.org/abs/2612.08451"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.716,
+   "score": 3.432,
+   "tokens": [
+    "agent",
+    "cache",
+    "efficient",
+    "effimem",
+    "fidelity",
+    "joint",
+    "memory",
+    "multimodal",
+    "optimization",
+    "through"
+   ],
+   "flag": "new",
+   "summary_zh": "提出 EffiMem 框架，通过联合保真度控制与 KV Cache 优化，解决多模态 Agent 在长序列任务中视觉记忆存储成本过高的问题。",
+   "why_zh": "长上下文优化技能点。学习多模态记忆压缩与缓存管理策略，掌握在有限计算资源下平衡 Agent 记忆精度与推理效率的方法。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Show HN: No Slop UI",
+   "link": "https://no-slop-ui.dev/",
+   "dt": "2026-12-12T12:34:40+00:00",
+   "summary": "My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo.",
+   "extra": {
+    "points": 197,
+    "comments": 131,
+    "hn_link": "https://news.ycombinator.com/item?id=50865101"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.294,
+   "tokens": [
+    "hn",
+    "no",
+    "show",
+    "slop",
+    "ui"
+   ],
+   "flag": "new",
+   "summary_zh": "提供一套 UI 规范化工具，旨在修正 AI Agent 生成的粗糙界面，通过设计模式约束提升 Agent 输出界面的可用性与美观度。",
+   "why_zh": "Agent 输出控制技能点。学习如何通过 Prompt 工程或中间层约束 Agent 的 UI 生成质量，掌握 Agent 交互设计的工程化落地。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "varium-ai/bosapi",
+   "link": "https://github.com/varium-ai/bosapi",
+   "dt": "2026-11-06T02:26:03+00:00",
+   "summary": "Open-source, self-hosted AI security gateway in Go. Manage Claude Code, Codex & LLM APIs with team keys, OAuth subscriptions, rolling quotas & secret redaction.",
+   "extra": {
+    "stars": 87,
+    "language": "Go",
+    "topics": [
+     "ai-agents",
+     "ai-gateway",
+     "ai-security",
+     "anthropic",
+     "api-gateway",
+     "claude-code"
+    ],
+    "created": "2026-11-06",
+    "pushed": "2026-12-11"
+   },
+   "skills": [],
+   "learn_score": 0.729,
+   "score": 2.143,
+   "tokens": [
+    "ai",
+    "bosapi",
+    "varium"
+   ],
+   "flag": "new",
+   "summary_zh": "开源基于 Go 语言的 AI 安全网关，支持团队密钥管理、OAuth 订阅、配额限制及敏感信息脱敏，保障企业级 LLM API 调用安全。",
+   "why_zh": "AI 工程化运维技能点。学习如何构建 LLM 中间件，掌握 API 流量控制、安全审计及多租户管理的架构设计。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "sernote/drylay",
+   "link": "https://github.com/sernote/drylay",
+   "dt": "2026-12-02T13:46:52+00:00",
+   "summary": "Runnable platform model: test changes in browser or CLI on the same JSON before prod.",
+   "extra": {
+    "stars": 26,
+    "language": "JavaScript",
+    "topics": [
+     "capacity-planning",
+     "discrete-event-simulation",
+     "inference",
+     "llm",
+     "llmops",
+     "prefix-caching"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-13"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 1.847,
+   "tokens": [
+    "drylay",
+    "sernote"
+   ],
+   "flag": "new",
+   "summary_zh": "drylay 提供了一个可运行的平台模型，支持在浏览器或 CLI 中针对同一 JSON 数据进行测试，从而在生产部署前验证逻辑变更。",
+   "why_zh": "属于 CI/CD 与开发工作流优化。可学习如何构建统一的测试接口，实现本地环境与生产环境的数据一致性验证。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+   "link": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+   "dt": "2026-12-13T11:27:32+00:00",
+   "summary": "LLMs are trained in 2 phases. Pretraining predicts the next token over trillions of tokens. Post-training adds SFT, preference optimization and RL. Here is each stage, with the numbers from Llama 3, Chinchilla, InstructGPT and DeepSeek. The post How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.806,
+   "score": 1.806,
+   "tokens": [
+    "guide",
+    "llms",
+    "models",
+    "raw",
+    "reasoning",
+    "step",
+    "text",
+    "trained",
+    "web"
+   ],
+   "flag": "new",
+   "summary_zh": "梳理了 LLM 从原始文本到推理模型的训练全流程，涵盖预训练阶段的 Token 预测以及后训练阶段的 SFT、偏好优化与 RL 策略。",
+   "why_zh": "属于大模型训练工程。掌握模型生命周期各阶段的关键技术指标与优化路径，有助于理解模型训练的资源分配与策略选择。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "jutsuhq/open-source-higgsfield",
+   "link": "https://github.com/jutsuhq/open-source-higgsfield",
+   "dt": "2026-10-30T08:36:08+00:00",
+   "summary": "Open-source Higgsfield AI alternatives on GitHub: 138 projects, 129 of them from ComfyUI's #OpenSourceHiggsfield challenge, with its 16 prize winners. Character swap (OPENjutsu), effects, camera re-shoots, films and full studios, with stars and licenses. CC0.",
+   "extra": {
+    "stars": 170,
+    "language": "JavaScript",
+    "topics": [
+     "ai-video",
+     "ai-video-generator",
+     "awesome",
+     "awesome-list",
+     "character-swap",
+     "comfyui"
+    ],
+    "created": "2026-10-30",
+    "pushed": "2026-12-07"
+   },
+   "skills": [],
+   "learn_score": 0.54,
+   "score": 1.744,
+   "tokens": [
+    "higgsfield",
+    "jutsuhq",
+    "open",
+    "source"
+   ],
+   "flag": "new",
+   "summary_zh": "汇总了 138 个开源 Higgsfield 替代项目，涵盖角色替换、特效处理、摄像机重拍及全流程影视创作工具，多数基于 ComfyUI 开发。",
+   "why_zh": "属于 AI 视频生成工作流。了解 ComfyUI 生态下的模块化组合方式，可复用其节点化处理视频生成的工程架构。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "You're overcomplicating your prompts",
+   "link": "https://www.youtube.com/shorts/l0fjieerBMM",
+   "dt": "2026-12-13T18:36:32+00:00",
+   "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "overcomplicating",
+    "prompts",
+    "re"
+   ],
+   "flag": "new",
+   "summary_zh": "探讨提示词工程的简化策略，强调通过精简指令而非堆砌复杂逻辑来提升模型输出质量。",
+   "why_zh": "属于 Prompt Engineering 优化。学习如何通过结构化、简洁的指令设计降低模型幻觉，提升复杂任务下的执行稳定性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "dt": "2026-12-13T22:16:51+00:00",
+   "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iO…",
+   "extra": {},
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "3d",
+    "astra",
+    "beast",
+    "creation",
+    "gpt",
+    "modeling",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "GPT-6.3 Astra 在 2D 动画与 3D 建模领域表现出显著能力，支持快速生成高质量动画内容。",
+   "why_zh": "属于多模态生成应用。关注模型在特定垂类任务中的推理与生成能力，可学习如何利用多模态大模型辅助自动化设计工作流。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+   "link": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+   "dt": "2026-12-13T03:17:46+00:00",
+   "summary": "OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1. The post OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "system_design"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "67",
+    "astra",
+    "bench",
+    "gpt",
+    "openai",
+    "price",
+    "releases",
+    "same",
+    "terminal"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 发布 GPT-6.3 Astra，在保持原有 API 价格基础上，新增 24 小时持久化推理模式，并在 Terminal-Bench 4.1 取得 67.3% 分数。",
+   "why_zh": "属于大模型性能评估与工程应用。掌握持久化推理模式对长任务处理的价值，以及如何通过基准测试评估模型在编程与设计任务中的表现。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "Can You Really Trust an LLM Judge? Agent Eval Questions, Answered",
+   "link": "https://www.youtube.com/watch?v=ft1asCiFVGM",
+   "dt": "2026-12-08T03:58:43+00:00",
+   "summary": "Divya Santhanam, an education engineer at LangChain, takes ten agent eval questions from developers and answers each one in under a minute. Start here if you're building your first eval suite or deciding whether a check belongs in code or with an LLM judge. Everything she covers works in LangSmith, whatever framework your agent is built on. Chapters: 0:00 Intro 0:10 Where to start with agent evals 0:42 Offline vs online evaluation 1:15 The four types of agent evaluators 1:59 Evals vs benchmarks …",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "ft1asCiFVGM"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.115,
+   "score": 1.115,
+   "tokens": [
+    "agent",
+    "answered",
+    "eval",
+    "judge",
+    "llm",
+    "questions",
+    "really",
+    "trust"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain 工程师解答了 Agent 评估中的 10 个核心问题，涵盖了从评估起步到代码逻辑与 LLM Judge 选型的决策标准。",
+   "why_zh": "属于 LLM 应用评估体系技能点，可复用其在 LangSmith 中构建自动化评估流水线及平衡确定性检查与模型评估的工程实践。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "Anthropic Is WAY Further Ahead Than We Thought",
+   "link": "https://www.youtube.com/watch?v=ykamGE8Eghg",
+   "dt": "2026-12-13T20:26:40+00:00",
+   "summary": "Dario Amodei on 60 Minutes https://www.youtube.com/watch?v=V91ZRr9XsZ4 Dwarkesh Patel — Anthropic & OpenAI should release their secret internal models https://www.dwarkesh.com/p/no-internal-external-gap Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.…",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": "ykamGE8Eghg"
+   },
+   "skills": [],
+   "learn_score": 0.9,
+   "score": 0.9,
+   "tokens": [
+    "ahead",
+    "anthropic",
+    "further",
+    "than",
+    "thought",
+    "way",
+    "we"
+   ],
+   "flag": "new",
+   "summary_zh": "基于 Anthropic CEO Dario Amodei 的访谈，探讨了 Anthropic 在模型研发进度、内部模型能力与行业透明度方面的最新进展。",
+   "why_zh": "属于大模型技术路线与行业趋势分析技能点，可复用其对前沿模型 Scaling Law 边界及闭源模型演进方向的判断逻辑。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 11342,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-13"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 2.634,
+   "score": 10.536,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-13 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anandapurva55/agentic-claims-adjudication-aws",
+   "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+   "dt": "2026-11-15T09:32:06+00:00",
+   "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "extra": {
+    "stars": 285,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "amazon-bedrock",
+     "aws",
+     "aws-bedrock",
+     "aws-cdk",
+     "aws-s3"
+    ],
+    "created": "2026-11-15",
+    "pushed": "2026-12-07"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 2.809,
+   "score": 9.705,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-13 推荐过",
+   "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+   "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "liebridunin1973/meshmuse",
+   "link": "https://github.com/liebridunin1973/meshmuse",
+   "dt": "2026-12-07T01:16:07+00:00",
+   "summary": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+   "extra": {
+    "stars": 1444,
+    "language": "",
+    "topics": [
+     "3d-modeling",
+     "ai-3d",
+     "ai-assistant",
+     "automation",
+     "blender",
+     "blender-addon"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2026-12-10"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-13 推荐过",
+   "summary_zh": "开源 Blender AI 助手与 MCP 桥接工具，支持通过本地或云端模型自动生成场景物体、材质及灯光。",
+   "why_zh": "属于 MCP 协议应用范畴，掌握如何将 LLM 能力集成至专业生产力软件，实现跨工具的自动化工作流。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/wodenbase",
+   "link": "https://github.com/yzsind/wodenbase",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 275,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "postgresql",
+     "rag"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-13"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.247,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-13 推荐过",
+   "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
+   "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 23376,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-13"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-13 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "EL4CTEO/fast-anything",
+   "link": "https://github.com/EL4CTEO/fast-anything",
+   "dt": "2026-11-21T14:40:27+00:00",
+   "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+   "extra": {
+    "stars": 7474,
+    "language": "Rust",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "claude-code-plugin",
+     "codex",
+     "developer-tools"
+    ],
+    "created": "2026-11-21",
+    "pushed": "2026-12-13"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-11-24 推荐过",
+   "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
+   "why_zh": "属于性能工程与 AI 辅助开发，可学习如何构建「分析-重写-验证」的自动化性能优化流水线，提升生产环境代码执行效率。"
+  }
+ ]
+}
