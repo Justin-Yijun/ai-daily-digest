@@ -10996,7 +10996,7 @@
   },
   "https://github.com/EL4CTEO/fast-anything": {
    "title": "EL4CTEO/fast-anything",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "tokens": [],
    "source": "github",
    "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -13760,7 +13760,7 @@
   },
   "https://github.com/yzsind/wodenbase": {
    "title": "yzsind/wodenbase",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "tokens": [],
    "source": "github",
    "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
@@ -14416,7 +14416,7 @@
   },
   "https://github.com/liebridunin1973/meshmuse": {
    "title": "liebridunin1973/meshmuse",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "tokens": [],
    "source": "github",
    "summary_zh": "开源 Blender AI 助手与 MCP 桥接工具，支持通过本地或云端模型自动生成场景物体、材质及灯光。",
@@ -14444,7 +14444,7 @@
   },
   "https://github.com/INK-Q/agy-fast": {
    "title": "INK-Q/agy-fast",
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "tokens": [],
    "source": "github",
    "summary_zh": "发布非侵入式 MCP 加速插件，通过优化交互逻辑减少 LLM 轮次、Token 消耗及上传流量。",
@@ -15047,7 +15047,218 @@
    "source": "youtube",
    "summary_zh": "基于 Anthropic CEO Dario Amodei 的访谈，探讨了 Anthropic 在模型研发进度、内部模型能力与行业透明度方面的最新进展。",
    "why_zh": "属于大模型技术路线与行业趋势分析技能点，可复用其对前沿模型 Scaling Law 边界及闭源模型演进方向的判断逻辑。"
+  },
+  "https://arxiv.org/abs/2612.17422": {
+   "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+   "date": "2026-12-15",
+   "tokens": [
+    "answer",
+    "augmented",
+    "correctness",
+    "disentangling",
+    "engineering",
+    "evidence",
+    "generation",
+    "provenance",
+    "retrieval",
+    "standards"
+   ],
+   "source": "paper",
+   "summary_zh": "研究揭示了 RAG 系统中答案正确性与证据溯源的解耦问题，通过 Qwen3-14B 对比实验验证了领域监督微调对可验证引用生成的提升作用。",
+   "why_zh": "属于 RAG 评估与可靠性优化技能点，可学习如何通过控制变量法评估模型在复杂工程标准任务中的引用准确率与溯源能力。"
+  },
+  "https://github.com/StanislavV01/pdfctx": {
+   "title": "StanislavV01/pdfctx",
+   "date": "2026-12-15",
+   "tokens": [
+    "pdfctx",
+    "stanislavv01"
+   ],
+   "source": "github",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  "https://arxiv.org/abs/2612.17405": {
+   "title": "LLMs as Automated Trading Strategy Generators",
+   "date": "2026-12-15",
+   "tokens": [
+    "automated",
+    "generators",
+    "llms",
+    "strategy",
+    "trading"
+   ],
+   "source": "paper",
+   "summary_zh": "提出一种用于合成可检查执行制品的 Agent 框架，通过外部工具接地解决大模型在处理大规模数据集时推理不透明及非确定性的问题。",
+   "why_zh": "属于 Agent 决策与推理工程技能点，可学习如何通过将推理过程接地（Grounding）来构建可审计、可执行的自动化策略生成系统。"
+  },
+  "https://arxiv.org/abs/2612.17348": {
+   "title": "The Answer Is Always First, and That Is Where Small Models Are Weakest: Position Bias in LLM Tool Selection on MetaTool Task2",
+   "date": "2026-12-15",
+   "tokens": [
+    "always",
+    "answer",
+    "bias",
+    "first",
+    "llm",
+    "metatool",
+    "models",
+    "position",
+    "selection",
+    "small",
+    "task2",
+    "tool",
+    "weakest",
+    "where"
+   ],
+   "source": "paper",
+   "summary_zh": "研究发现 MetaTool Task2 等基准测试存在严重的位置偏差，即正确选项倾向于出现在列表首位，导致小模型在工具选择任务中表现脆弱。",
+   "why_zh": "属于 LLM 评估与鲁棒性测试技能点，可学习如何识别并消除基准测试中的数据分布偏差，以更客观地评估模型在工具调用中的真实能力。"
+  },
+  "https://github.com/biTQ-m/awesome-antigravity-plugins": {
+   "title": "biTQ-m/awesome-antigravity-plugins",
+   "date": "2026-12-15",
+   "tokens": [
+    "antigravity",
+    "awesome",
+    "bitq",
+    "plugins"
+   ],
+   "source": "github",
+   "summary_zh": "整理了包含 Google Antigravity 插件、UI Sidecars、MCP bundles 及市场扩展在内的开发资源列表。",
+   "why_zh": "属于 Agent 生态与工具集成技能点，可学习如何利用 MCP 等标准协议构建跨平台、模块化的 Agent 插件体系。"
+  },
+  "https://huggingface.co/papers/2612.20369": {
+   "title": "MSP: From Weight-Space Programming to Model-Space Programming for Zero-Gradient Repair of Foundation Models",
+   "date": "2026-12-15",
+   "tokens": [
+    "foundation",
+    "gradient",
+    "model",
+    "models",
+    "msp",
+    "programming",
+    "repair",
+    "space",
+    "weight",
+    "zero"
+   ],
+   "source": "paper",
+   "summary_zh": "提出模型空间编程（MSP）范式，通过零梯度修复技术联合修改模型权重与架构，解决基础模型在特定领域不变性任务上的失效问题。",
+   "why_zh": "属于模型编辑与参数高效微调技能点，可学习如何通过非梯度更新方式直接干预模型内部逻辑，实现对特定领域知识的精准修复。"
+  },
+  "https://gemini.google/overview/agent/": {
+   "title": "Gemini Agent",
+   "date": "2026-12-15",
+   "tokens": [
+    "agent",
+    "gemini"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Gemini Agent 框架通过多模态交互与长上下文能力，实现对复杂任务的自动化处理与工具调用。",
+   "why_zh": "属于 Agent 架构设计技能点，可学习如何利用大模型原生能力构建端到端任务规划与执行流程。"
+  },
+  "https://github.com/woodfishhhh/obituary": {
+   "title": "woodfishhhh/obituary",
+   "date": "2026-12-15",
+   "tokens": [
+    "obituary",
+    "woodfishhhh"
+   ],
+   "source": "github",
+   "summary_zh": "FileTomb 为 AI 编程 Agent 提供文件生命周期管理，支持自动过期清理及 7 天内误删恢复功能。",
+   "why_zh": "属于 Agent 鲁棒性与系统工程技能点，可复用其作为中间件拦截文件操作以提升 Agent 运行安全性。"
+  },
+  "https://www.youtube.com/watch?v=Cnm1S_POLoI": {
+   "title": "I Tested the Smartest Small Open Models. One is 3.5x Slower",
+   "date": "2026-12-15",
+   "tokens": [
+    "5x",
+    "models",
+    "one",
+    "open",
+    "slower",
+    "small",
+    "smartest",
+    "tested"
+   ],
+   "source": "youtube",
+   "summary_zh": "对比 Nanbeige4.3-3B 与 MiniCPM5-15B-A2.5B 在 Agent 场景下的推理性能与效率差异。",
+   "why_zh": "属于端侧模型选型与性能优化技能点，可学习如何权衡模型参数量、推理延迟与 Agent 任务完成度。"
+  },
+  "https://www.langchain.com/blog/polly-langsmith-ga": {
+   "title": "Polly is generally available everywhere you work in LangSmith",
+   "date": "2026-12-15",
+   "tokens": [
+    "available",
+    "everywhere",
+    "generally",
+    "langsmith",
+    "polly",
+    "work"
+   ],
+   "source": "blog",
+   "summary_zh": "Polly 集成至 LangSmith 全平台，支持对复杂 Agent 链路进行实时调试、评估与实验对比。",
+   "why_zh": "属于 Agent 可观测性与开发工具链技能点，可学习如何通过自动化评估框架提升 Agent 迭代效率。"
+  },
+  "https://www.langchain.com/blog/how-we-build-evals-for-deep-agents": {
+   "title": "How we build evals for Deep Agents",
+   "date": "2026-12-15",
+   "tokens": [
+    "agents",
+    "build",
+    "deep",
+    "evals",
+    "we"
+   ],
+   "source": "blog",
+   "summary_zh": "针对 Deep Agents 构建定向评估体系，涵盖数据清洗、指标设计及提升准确率的测试策略。",
+   "why_zh": "属于 Agent 评估与测试工程技能点，可复用其针对复杂推理任务设计行为导向评估指标的方法论。"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/": {
+   "title": "BAIR at CDC 2026",
+   "date": "2026-12-15",
+   "tokens": [
+    "2026",
+    "bair",
+    "cdc"
+   ],
+   "source": "blog",
+   "summary_zh": "伯克利 AI 研究院在 CDC 2026 发表关于安全学习、预测控制及多智能体系统的 30 篇论文。",
+   "why_zh": "属于多智能体系统与控制理论技能点，可关注安全强化学习在复杂动态环境下的前沿控制策略。"
+  },
+  "https://www.youtube.com/watch?v=HyCI00V-rDA": {
+   "title": "Steve Way + Danny Kurtzman React to Skydive in ChatGPT",
+   "date": "2026-12-15",
+   "tokens": [
+    "chatgpt",
+    "danny",
+    "kurtzman",
+    "react",
+    "skydive",
+    "steve",
+    "way"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 发布 Skydive，这是一款集成在 ChatGPT 中的辅助工具，旨在通过语音交互和视觉辅助，帮助残障人士更便捷地获取信息与完成日常任务。",
+   "why_zh": "多模态交互设计。可学习如何通过实时语音与视觉反馈构建无障碍 Agent，提升复杂场景下的人机协作体验。"
+  },
+  "https://www.youtube.com/watch?v=pcAHBLaR3jY": {
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "date": "2026-12-15",
+   "tokens": [
+    "ai",
+    "always",
+    "deepmind",
+    "do",
+    "doing",
+    "hoped",
+    "would"
+   ],
+   "source": "youtube",
+   "summary_zh": "DeepMind 发布 AlphaFold Kinome，通过 AI 预测人类激酶组的结构，揭示了蛋白质激酶与药物分子间的相互作用机制。",
+   "why_zh": "AI for Science 落地。可学习如何利用大规模生物数据训练几何深度学习模型，解决分子对接与药物筛选中的结构预测难题。"
   }
  },
- "updated": "2026-12-13T23:26:04.171465+00:00"
+ "updated": "2026-12-15T04:23:10.810162+00:00"
 }
