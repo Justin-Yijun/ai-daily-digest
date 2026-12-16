@@ -10996,7 +10996,7 @@
   },
   "https://github.com/EL4CTEO/fast-anything": {
    "title": "EL4CTEO/fast-anything",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "tokens": [],
    "source": "github",
    "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -13760,7 +13760,7 @@
   },
   "https://github.com/yzsind/wodenbase": {
    "title": "yzsind/wodenbase",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "tokens": [],
    "source": "github",
    "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
@@ -13768,7 +13768,7 @@
   },
   "https://github.com/synvia-corp/Open-Higgsfield": {
    "title": "synvia-corp/Open-Higgsfield",
-   "date": "2026-12-11",
+   "date": "2026-12-16",
    "tokens": [],
    "source": "github",
    "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
@@ -15069,11 +15069,8 @@
   },
   "https://github.com/StanislavV01/pdfctx": {
    "title": "StanislavV01/pdfctx",
-   "date": "2026-12-15",
-   "tokens": [
-    "pdfctx",
-    "stanislavv01"
-   ],
+   "date": "2026-12-16",
+   "tokens": [],
    "source": "github",
    "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
    "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
@@ -15258,7 +15255,214 @@
    "source": "youtube",
    "summary_zh": "DeepMind 发布 AlphaFold Kinome，通过 AI 预测人类激酶组的结构，揭示了蛋白质激酶与药物分子间的相互作用机制。",
    "why_zh": "AI for Science 落地。可学习如何利用大规模生物数据训练几何深度学习模型，解决分子对接与药物筛选中的结构预测难题。"
+  },
+  "https://arxiv.org/abs/2612.19057": {
+   "title": "The Last Mile of Model Safety: Targeted Model Repair",
+   "date": "2026-12-16",
+   "tokens": [
+    "last",
+    "mile",
+    "model",
+    "repair",
+    "safety",
+    "targeted"
+   ],
+   "source": "paper",
+   "summary_zh": "提出针对性模型修复（Targeted Model Repair）框架，在不影响模型原有已验证能力的前提下，离线修正特定行为缺陷。",
+   "why_zh": "模型对齐与鲁棒性优化。掌握在不进行全量微调（Full Fine-tuning）的情况下，通过受控手段修复特定权重或行为的工程实践。"
+  },
+  "https://arxiv.org/abs/2612.19048": {
+   "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+   "date": "2026-12-16",
+   "tokens": [
+    "bias",
+    "cultural",
+    "culture",
+    "disentangling",
+    "fragility",
+    "llm",
+    "mathematical",
+    "numbers",
+    "numerical",
+    "reasoning"
+   ],
+   "source": "paper",
+   "summary_zh": "研究 LLM 数学推理中的文化偏见与数值脆弱性，揭示非西方语境下的性能下降并非单纯源于文化差异，而是数值处理机制的局限。",
+   "why_zh": "模型评估与鲁棒性分析。学习如何解耦模型在特定任务上的性能瓶颈，区分数据分布偏差与模型底层推理逻辑的缺陷。"
+  },
+  "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G": {
+   "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+   "date": "2026-12-16",
+   "tokens": [
+    "andrewngcanton",
+    "gif",
+    "mcp",
+    "superassistant"
+   ],
+   "source": "github",
+   "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
+   "why_zh": "Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。"
+  },
+  "https://arxiv.org/abs/2612.19200": {
+   "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+   "date": "2026-12-16",
+   "tokens": [
+    "abstract",
+    "agent",
+    "architecture",
+    "blueprint",
+    "evolution",
+    "failures",
+    "integrate",
+    "position",
+    "production",
+    "reflect",
+    "self"
+   ],
+   "source": "paper",
+   "summary_zh": "提出 RAI（Reflect-Abstract-Integrate）架构，通过对生产环境中的失败轨迹进行因果链提取，实现 Agent 的无参数自进化。",
+   "why_zh": "Agent 自我进化与错误恢复。掌握从生产环境错误日志中提取因果逻辑并转化为系统优化策略的闭环工程设计方法。"
+  },
+  "https://news.ycombinator.com/item?id=50906074": {
+   "title": "Ask HN: How do I stop getting dumber",
+   "date": "2026-12-16",
+   "tokens": [
+    "ask",
+    "do",
+    "dumber",
+    "getting",
+    "hn",
+    "stop"
+   ],
+   "source": "hackernews",
+   "summary_zh": "探讨初级开发者在 AI 辅助开发中面临的技能退化风险，强调在过度依赖 AI 生成代码时保持深度思考与核心工程能力的重要性。",
+   "why_zh": "工程实践与职业发展。理解 AI 辅助开发中的认知负荷分配，学习如何通过主动复盘 AI 输出而非被动接受来维持技术成长。"
+  },
+  "https://github.com/walidboulanouar/freefall": {
+   "title": "walidboulanouar/freefall",
+   "date": "2026-12-16",
+   "tokens": [
+    "freefall",
+    "walidboulanouar"
+   ],
+   "source": "github",
+   "summary_zh": "开源 macOS 语音与屏幕交互 Agent，支持接入任意模型，实现通过语音指令控制屏幕操作的自动化交互。",
+   "why_zh": "多模态 Agent 开发。学习如何构建实时屏幕捕获与语音输入流处理管道，以及如何将多模态输入映射为系统级操作指令。"
+  },
+  "https://github.com/erkamyaman/sleepytoken": {
+   "title": "erkamyaman/sleepytoken",
+   "date": "2026-12-16",
+   "tokens": [
+    "erkamyaman",
+    "sleepytoken"
+   ],
+   "source": "github",
+   "summary_zh": "sleepytoken 利用闲置 AI Token 将笔记中的创意自动转化为项目，实现后台自动化开发。",
+   "why_zh": "属于 Agent 自动化工作流设计，可学习如何利用 API 额度进行异步任务调度与代码生成。"
+  },
+  "https://github.com/agent0ai/a0lite": {
+   "title": "agent0ai/a0lite",
+   "date": "2026-12-16",
+   "tokens": [
+    "a0lite",
+    "agent0ai"
+   ],
+   "source": "github",
+   "summary_zh": "a0lite 是 Agent Zero 的轻量化版本，专注于提升 AI Agent 的执行效率与响应速度。",
+   "why_zh": "属于 Agent 架构优化，可学习如何通过精简组件与逻辑提升 Agent 在资源受限环境下的推理性能。"
+  },
+  "https://www.youtube.com/watch?v=doT2Ngir3KA": {
+   "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+   "date": "2026-12-16",
+   "tokens": [
+    "agents",
+    "ai",
+    "break",
+    "make",
+    "production",
+    "them",
+    "unbreakable"
+   ],
+   "source": "youtube",
+   "summary_zh": "Inngest 创始人探讨 AI Agent 在生产环境中的稳定性，强调将 Evals 作为 Agent 的单元测试。",
+   "why_zh": "属于 Agent 工程化与测试领域，可学习如何通过持久化执行（Durable Execution）保障 Agent 任务的可靠性。"
+  },
+  "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/": {
+   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "date": "2026-12-16",
+   "tokens": [
+    "agents",
+    "ai",
+    "alibaba",
+    "evidence",
+    "gate",
+    "open",
+    "openguardrail",
+    "sources"
+   ],
+   "source": "blog",
+   "summary_zh": "阿里巴巴开源 OpenGuardrail，作为 AI Agent 的证据网关，对 MCP 工具调用和敏感操作进行准入控制。",
+   "why_zh": "属于 Agent 安全与治理，可学习如何构建中间件层对 Agent 的行为进行实时审计与风险拦截。"
+  },
+  "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html": {
+   "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+   "date": "2026-12-16",
+   "tokens": [
+    "0上线",
+    "中文名",
+    "同步启用",
+    "美团ai浏览器tabbit",
+    "页问"
+   ],
+   "source": "blog",
+   "summary_zh": "美团页问 Tabbit 2.0 引入本地任务模式，利用 Codex CLI 实现 AI 在本地处理大文件及应用构建。",
+   "why_zh": "属于端侧 AI 与本地执行环境，可学习如何通过本地 CLI 引擎绕过云端上传限制，实现隐私安全的数据处理。"
+  },
+  "https://www.youtube.com/watch?v=BZaovfFnIqk": {
+   "title": "The New LLM Architecture That Is Changing Reasoning Forever",
+   "date": "2026-12-16",
+   "tokens": [
+    "architecture",
+    "changing",
+    "forever",
+    "llm",
+    "reasoning"
+   ],
+   "source": "youtube",
+   "summary_zh": "Thinking Machines Lab 发布 Inkling 2 Mini，探讨 Looped Transformer 架构在提升模型推理能力中的作用。",
+   "why_zh": "属于模型架构演进，可学习循环 Transformer 结构如何通过递归推理提升模型处理复杂逻辑的能力。"
+  },
+  "https://latent.space/p/harbor/": {
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "date": "2026-12-16",
+   "tokens": [
+    "agent",
+    "ai",
+    "alex",
+    "became",
+    "evals",
+    "harbor",
+    "manifest",
+    "shaw",
+    "standard"
+   ],
+   "source": "blog",
+   "summary_zh": "Harbor 团队通过 Terminal-Bench 积累经验，构建了 AI Agent 评估标准，重点解决 Agent 在复杂任务执行中的自动化测评与基准测试难题。",
+   "why_zh": "属于 Agent Evaluation 领域，学习如何构建标准化评估框架，掌握从特定任务基准测试向通用评估标准转化的工程方法。"
+  },
+  "https://www.youtube.com/watch?v=F0Dq9X8X9TY": {
+   "title": "Make ChatGPT sound like you",
+   "date": "2026-12-16",
+   "tokens": [
+    "chatgpt",
+    "like",
+    "make",
+    "sound"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 推出 ChatGPT 个性化写作风格功能，支持通过连接应用与自定义指令，使模型在撰写邮件和文档时自动匹配用户的语言习惯。",
+   "why_zh": "属于 Prompt Engineering 与 User Personalization 领域，学习如何通过 Few-shot Prompting 或 Context Injection 实现模型输出的风格化定制。"
   }
  },
- "updated": "2026-12-15T04:23:10.810162+00:00"
+ "updated": "2026-12-16T03:24:29.470342+00:00"
 }

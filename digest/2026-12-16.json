@@ -1,0 +1,621 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-16 11:24",
+ "source_count": {
+  "github": 64,
+  "youtube": 38,
+  "blog": 86,
+  "paper": 18,
+  "hackernews": 10
+ },
+ "failures": {},
+ "failure_errors": {},
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "The Last Mile of Model Safety: Targeted Model Repair",
+   "link": "https://arxiv.org/abs/2612.19057",
+   "dt": "2026-12-15T00:00:00-05:00",
+   "summary": "arXiv:2612.19057v1 Announce Type: new Abstract: An organization may depend on a foundation model that meets its requirements for capability, latency, infrastructure, and workflow integration, yet fails one bounded behavioral requirement. It then needs to correct the failed behavior without reopening behavior it has already tested and approved. We study targeted model repair: a controlled offline update to an existing checkpoint, evaluated against a specification of what must change and what must",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 3.729,
+   "score": 7.458,
+   "tokens": [
+    "last",
+    "mile",
+    "model",
+    "repair",
+    "safety",
+    "targeted"
+   ],
+   "flag": "new",
+   "summary_zh": "提出针对性模型修复（Targeted Model Repair）框架，在不影响模型原有已验证能力的前提下，离线修正特定行为缺陷。",
+   "why_zh": "模型对齐与鲁棒性优化。掌握在不进行全量微调（Full Fine-tuning）的情况下，通过受控手段修复特定权重或行为的工程实践。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+   "link": "https://arxiv.org/abs/2612.19048",
+   "dt": "2026-12-15T00:00:00-05:00",
+   "summary": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often mod",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "bias",
+    "cultural",
+    "culture",
+    "disentangling",
+    "fragility",
+    "llm",
+    "mathematical",
+    "numbers",
+    "numerical",
+    "reasoning"
+   ],
+   "flag": "new",
+   "summary_zh": "研究 LLM 数学推理中的文化偏见与数值脆弱性，揭示非西方语境下的性能下降并非单纯源于文化差异，而是数值处理机制的局限。",
+   "why_zh": "模型评估与鲁棒性分析。学习如何解耦模型在特定任务上的性能瓶颈，区分数据分布偏差与模型底层推理逻辑的缺陷。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+   "link": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+   "dt": "2026-11-25T00:19:47+00:00",
+   "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+   "extra": {
+    "stars": 905,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "aistudio",
+     "argon",
+     "assistant",
+     "carbon",
+     "chrome-extension"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-15"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.948,
+   "tokens": [
+    "andrewngcanton",
+    "gif",
+    "mcp",
+    "superassistant"
+   ],
+   "flag": "new",
+   "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
+   "why_zh": "Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Position: A Blueprint for the Reflect-Abstract-Integrate Architecture for Agent Self-Evolution from Production Failures",
+   "link": "https://arxiv.org/abs/2612.19200",
+   "dt": "2026-12-15T00:00:00-05:00",
+   "summary": "arXiv:2612.19200v1 Announce Type: new Abstract: Production AI agents fail regularly on multi-step tasks, yet most agent frameworks discard failure information after logging an error. We propose the Reflect-Abstract-Integrate (RAI) architecture for parameter-free agent self-evolution from production failures. Reflect performs causal chain extraction on a failed trajectory, identifying the step at which execution diverged from the goal state instead of only recording that the episode failed. Abstr",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "agent_architecture",
+    "system_design"
+   ],
+   "learn_score": 2.652,
+   "score": 5.304,
+   "tokens": [
+    "abstract",
+    "agent",
+    "architecture",
+    "blueprint",
+    "evolution",
+    "failures",
+    "integrate",
+    "position",
+    "production",
+    "reflect",
+    "self"
+   ],
+   "flag": "new",
+   "summary_zh": "提出 RAI（Reflect-Abstract-Integrate）架构，通过对生产环境中的失败轨迹进行因果链提取，实现 Agent 的无参数自进化。",
+   "why_zh": "Agent 自我进化与错误恢复。掌握从生产环境错误日志中提取因果逻辑并转化为系统优化策略的闭环工程设计方法。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Ask HN: How do I stop getting dumber",
+   "link": "https://news.ycombinator.com/item?id=50906074",
+   "dt": "2026-12-15T15:26:14+00:00",
+   "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information",
+   "extra": {
+    "points": 583,
+    "comments": 425,
+    "hn_link": "https://news.ycombinator.com/item?id=50906074"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.766,
+   "tokens": [
+    "ask",
+    "do",
+    "dumber",
+    "getting",
+    "hn",
+    "stop"
+   ],
+   "flag": "new",
+   "summary_zh": "探讨初级开发者在 AI 辅助开发中面临的技能退化风险，强调在过度依赖 AI 生成代码时保持深度思考与核心工程能力的重要性。",
+   "why_zh": "工程实践与职业发展。理解 AI 辅助开发中的认知负荷分配，学习如何通过主动复盘 AI 输出而非被动接受来维持技术成长。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "walidboulanouar/freefall",
+   "link": "https://github.com/walidboulanouar/freefall",
+   "dt": "2026-12-15T00:03:35+00:00",
+   "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "extra": {
+    "stars": 8320,
+    "language": "Python",
+    "topics": [
+     "ai-agent",
+     "claude",
+     "computer-use",
+     "gemini",
+     "llm",
+     "macos"
+    ],
+    "created": "2026-12-15",
+    "pushed": "2026-12-16"
+   },
+   "skills": [],
+   "learn_score": 0.9,
+   "score": 3.6,
+   "tokens": [
+    "freefall",
+    "walidboulanouar"
+   ],
+   "flag": "new",
+   "summary_zh": "开源 macOS 语音与屏幕交互 Agent，支持接入任意模型，实现通过语音指令控制屏幕操作的自动化交互。",
+   "why_zh": "多模态 Agent 开发。学习如何构建实时屏幕捕获与语音输入流处理管道，以及如何将多模态输入映射为系统级操作指令。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "erkamyaman/sleepytoken",
+   "link": "https://github.com/erkamyaman/sleepytoken",
+   "dt": "2026-12-08T11:07:44+00:00",
+   "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+   "extra": {
+    "stars": 1858,
+    "language": "Rust",
+    "topics": [
+     "ai",
+     "ai-agents",
+     "automation",
+     "claude-code",
+     "cli",
+     "codex"
+    ],
+    "created": "2026-12-08",
+    "pushed": "2026-12-14"
+   },
+   "skills": [],
+   "learn_score": 0.81,
+   "score": 3.24,
+   "tokens": [
+    "erkamyaman",
+    "sleepytoken"
+   ],
+   "flag": "new",
+   "summary_zh": "sleepytoken 利用闲置 AI Token 将笔记中的创意自动转化为项目，实现后台自动化开发。",
+   "why_zh": "属于 Agent 自动化工作流设计，可学习如何利用 API 额度进行异步任务调度与代码生成。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "agent0ai/a0lite",
+   "link": "https://github.com/agent0ai/a0lite",
+   "dt": "2026-12-09T15:43:28+00:00",
+   "summary": "Agent Zero Lite - the most efficient AI agent.",
+   "extra": {
+    "stars": 238,
+    "language": "Python",
+    "topics": [
+     "agent",
+     "artificial-intelligence",
+     "development"
+    ],
+    "created": "2026-12-09",
+    "pushed": "2026-12-15"
+   },
+   "skills": [],
+   "learn_score": 0.81,
+   "score": 2.735,
+   "tokens": [
+    "a0lite",
+    "agent0ai"
+   ],
+   "flag": "new",
+   "summary_zh": "a0lite 是 Agent Zero 的轻量化版本，专注于提升 AI Agent 的执行效率与响应速度。",
+   "why_zh": "属于 Agent 架构优化，可学习如何通过精简组件与逻辑提升 Agent 在资源受限环境下的推理性能。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "Why AI Agents Break in Production (And How to Make Them Unbreakable)",
+   "link": "https://www.youtube.com/watch?v=doT2Ngir3KA",
+   "dt": "2026-12-15T22:23:26+00:00",
+   "summary": "Evals are just unit tests for your agents. That's the take from Tony Holdstock-Brown, the founder of Inngest, who was building durable execution long before AI agents were a thing. (Quick note - my video encoding came out a bit weird for some reason, so I apologize for my face being blurry every once and a while for a split second!) The real signal is what happens in production, sometimes weeks later: did the PR actually get merged, did the ticket actually get resolved? We get into when you real…",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "doT2Ngir3KA"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.582,
+   "score": 2.582,
+   "tokens": [
+    "agents",
+    "ai",
+    "break",
+    "make",
+    "production",
+    "them",
+    "unbreakable"
+   ],
+   "flag": "new",
+   "summary_zh": "Inngest 创始人探讨 AI Agent 在生产环境中的稳定性，强调将 Evals 作为 Agent 的单元测试。",
+   "why_zh": "属于 Agent 工程化与测试领域，可学习如何通过持久化执行（Durable Execution）保障 Agent 任务的可靠性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents",
+   "link": "https://www.marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails/",
+   "dt": "2026-12-16T01:13:58+00:00",
+   "summary": "Alibaba OpenGuardrail is an open-source service that turns agent-submitted evidence into ALLOW or DENY decisions. It gates MCP tool calls, file deletions and production rollouts, but it remains an alpha preview without published benchmarks. The post Alibaba Open-Sources OpenGuardrail, an Evidence Gate for AI Agents appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.341,
+   "score": 2.341,
+   "tokens": [
+    "agents",
+    "ai",
+    "alibaba",
+    "evidence",
+    "gate",
+    "open",
+    "openguardrail",
+    "sources"
+   ],
+   "flag": "new",
+   "summary_zh": "阿里巴巴开源 OpenGuardrail，作为 AI Agent 的证据网关，对 MCP 工具调用和敏感操作进行准入控制。",
+   "why_zh": "属于 Agent 安全与治理，可学习如何构建中间件层对 Agent 的行为进行实时审计与风险拦截。"
+  },
+  {
+   "source": "blog",
+   "source_label": "雷锋网",
+   "title": "美团AI浏览器Tabbit 2.0上线，中文名“页问”同步启用",
+   "link": "https://www.leiphone.com/category/industrynews/EwpDnOIcoez0YJwt.html",
+   "dt": "2026-12-15T20:56:00+08:00",
+   "summary": "近日，美团上线旗下AI浏览器Tabbit 2.0版本，同时启用中文名“页问”。新版本将AI执行环境从云端延伸至本机，推出“本地任务模式”与“妙用”应用搭建功能，用户可直接在电脑上处理大文件、用一句话打造专属桌面小软件；同步上线定制首页、多账户数据隔离与全功能Linux客户端，推动AI浏览器从“能回答”迈向“帮完成”。 ▲12月14日，美团上线旗下AI浏览器Tabbit 2.0版本（资料图） 打通本机与网页协同：AI可本地干活并生成应用 用AI整理数 GB的音视频或大体积资料时，传统云端工具要求先上传再排队处理，既受网络带宽限制，也容易引发本地资料外传的顾虑。为从源头解决这一痛点，页问（Tabbit）团队在2.0版本中打造了“本地任务模式”，选用基于Apache-2.0开源协议的Codex CLI作为底层执行引擎。在FrontierHarness v1.1跨模型评测中，Codex CLI在任务通过率、费用成本与执行速度等指标的综合评测中处于最优区间。 依托这一高性能底座，页问打通了浏览器自研的网页控制接口（Tabbit CLI）与本地文件权限：处理涉及网页操作的任务时，AI可直接复用已登…",
+   "extra": {},
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.341,
+   "score": 2.341,
+   "tokens": [
+    "0上线",
+    "中文名",
+    "同步启用",
+    "美团ai浏览器tabbit",
+    "页问"
+   ],
+   "flag": "new",
+   "summary_zh": "美团页问 Tabbit 2.0 引入本地任务模式，利用 Codex CLI 实现 AI 在本地处理大文件及应用构建。",
+   "why_zh": "属于端侧 AI 与本地执行环境，可学习如何通过本地 CLI 引擎绕过云端上传限制，实现隐私安全的数据处理。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · bycloud",
+   "title": "The New LLM Architecture That Is Changing Reasoning Forever",
+   "link": "https://www.youtube.com/watch?v=BZaovfFnIqk",
+   "dt": "2026-12-15T15:09:57+00:00",
+   "summary": "Check out Crusoe Intelligence Foundry that made inference & finetuning much easier, with $5 in free credits on sign-up: https://console.crusoecloud.com/request-foundry?utm_source=bycloud&utm_medium=influencer&utm_campaign=mi-su-credits With how frontier models are all being speculated of using Looped Transformer, in today's video, I'll be diving into how Thinking Machines Lab’s new Inkling 2 Mini and Z.ai’s new GLM-5.4 are using looped Transformer architectures to improve reasoning, reuse model …",
+   "extra": {
+    "channel": "bycloud",
+    "video_id": "BZaovfFnIqk"
+   },
+   "skills": [
+    "training_serving",
+    "llm_fundamentals",
+    "system_design"
+   ],
+   "learn_score": 2.142,
+   "score": 2.142,
+   "tokens": [
+    "architecture",
+    "changing",
+    "forever",
+    "llm",
+    "reasoning"
+   ],
+   "flag": "new",
+   "summary_zh": "Thinking Machines Lab 发布 Inkling 2 Mini，探讨 Looped Transformer 架构在提升模型推理能力中的作用。",
+   "why_zh": "属于模型架构演进，可学习循环 Transformer 结构如何通过递归推理提升模型处理复杂逻辑的能力。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Latent Space",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "link": "https://latent.space/p/harbor/",
+   "dt": "2026-12-15T21:51:03+00:00",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "agent",
+    "ai",
+    "alex",
+    "became",
+    "evals",
+    "harbor",
+    "manifest",
+    "shaw",
+    "standard"
+   ],
+   "flag": "new",
+   "summary_zh": "Harbor 团队通过 Terminal-Bench 积累经验，构建了 AI Agent 评估标准，重点解决 Agent 在复杂任务执行中的自动化测评与基准测试难题。",
+   "why_zh": "属于 Agent Evaluation 领域，学习如何构建标准化评估框架，掌握从特定任务基准测试向通用评估标准转化的工程方法。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "Make ChatGPT sound like you",
+   "link": "https://www.youtube.com/watch?v=F0Dq9X8X9TY",
+   "dt": "2026-12-15T18:00:41+00:00",
+   "summary": "Personalize ChatGPT so it can draft emails, messages, and documents in your writing style. Choose which apps to connect, then try it on an email you need to answer. This video is part of a six-part series designed to help you get started with ChatGPT at work. Try it yourself. Get the prompts and step-by-step instructions on ChatGPT Learn. https://learn.chatgpt.com/training/walkthroughs/write-in-your-voice?utm_source=youtube&utm_medium=social&utm_campaign=CNT-chatgpt-101&utm_content=video_03_pers…",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "F0Dq9X8X9TY"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.913,
+   "score": 1.913,
+   "tokens": [
+    "chatgpt",
+    "like",
+    "make",
+    "sound"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 推出 ChatGPT 个性化写作风格功能，支持通过连接应用与自定义指令，使模型在撰写邮件和文档时自动匹配用户的语言习惯。",
+   "why_zh": "属于 Prompt Engineering 与 User Personalization 领域，学习如何通过 Few-shot Prompting 或 Context Injection 实现模型输出的风格化定制。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 12323,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-16"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 2.634,
+   "score": 10.536,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-15 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 485,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-14"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.06,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-15 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/wodenbase",
+   "link": "https://github.com/yzsind/wodenbase",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 418,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "postgresql",
+     "rag"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-16"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.63,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-15 推荐过",
+   "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
+   "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 28535,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-14"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-15 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "EL4CTEO/fast-anything",
+   "link": "https://github.com/EL4CTEO/fast-anything",
+   "dt": "2026-11-21T14:40:27+00:00",
+   "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+   "extra": {
+    "stars": 7643,
+    "language": "Rust",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "claude-code-plugin",
+     "codex",
+     "developer-tools"
+    ],
+    "created": "2026-11-21",
+    "pushed": "2026-12-13"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-15 推荐过",
+   "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
+   "why_zh": "属于性能工程与 AI 辅助开发，可学习如何构建「分析-重写-验证」的自动化性能优化流水线，提升生产环境代码执行效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "synvia-corp/Open-Higgsfield",
+   "link": "https://github.com/synvia-corp/Open-Higgsfield",
+   "dt": "2026-12-04T00:36:38+00:00",
+   "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "extra": {
+    "stars": 301,
+    "language": "JavaScript",
+    "topics": [
+     "ai-agent",
+     "ai-video",
+     "fastapi",
+     "flux",
+     "generative-ai",
+     "higgsfield"
+    ],
+    "created": "2026-12-04",
+    "pushed": "2026-12-15"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.108,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-11 推荐过",
+   "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
+   "why_zh": "多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。"
+  }
+ ]
+}
