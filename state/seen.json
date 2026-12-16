@@ -10996,7 +10996,7 @@
   },
   "https://github.com/EL4CTEO/fast-anything": {
    "title": "EL4CTEO/fast-anything",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tokens": [],
    "source": "github",
    "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -13760,7 +13760,7 @@
   },
   "https://github.com/yzsind/wodenbase": {
    "title": "yzsind/wodenbase",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tokens": [],
    "source": "github",
    "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
@@ -15069,7 +15069,7 @@
   },
   "https://github.com/StanislavV01/pdfctx": {
    "title": "StanislavV01/pdfctx",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "tokens": [],
    "source": "github",
    "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
@@ -15292,13 +15292,8 @@
   },
   "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G": {
    "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
-   "date": "2026-12-16",
-   "tokens": [
-    "andrewngcanton",
-    "gif",
-    "mcp",
-    "superassistant"
-   ],
+   "date": "2026-12-17",
+   "tokens": [],
    "source": "github",
    "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
    "why_zh": "Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。"
@@ -15462,7 +15457,234 @@
    "source": "youtube",
    "summary_zh": "OpenAI 推出 ChatGPT 个性化写作风格功能，支持通过连接应用与自定义指令，使模型在撰写邮件和文档时自动匹配用户的语言习惯。",
    "why_zh": "属于 Prompt Engineering 与 User Personalization 领域，学习如何通过 Few-shot Prompting 或 Context Injection 实现模型输出的风格化定制。"
+  },
+  "https://arxiv.org/abs/2612.22966": {
+   "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+   "date": "2026-12-17",
+   "tokens": [
+    "agent",
+    "analysis",
+    "auditable",
+    "closed",
+    "constrained",
+    "design",
+    "driven",
+    "evidence",
+    "framework",
+    "llm",
+    "loop",
+    "mechanical",
+    "multi",
+    "verification"
+   ],
+   "source": "paper",
+   "summary_zh": "提出一种证据约束的多智能体框架，通过闭环设计分析验证机制，解决机械设计中 RAG 检索知识未被强制执行及工程状态表示不可靠的问题。",
+   "why_zh": "涉及多智能体协同与知识约束。可学习如何通过显式依赖管理和验证循环，提升复杂工程任务中 LLM Agent 的决策准确性与可审计性。"
+  },
+  "https://arxiv.org/abs/2612.22981": {
+   "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+   "date": "2026-12-17",
+   "tokens": [
+    "achieve",
+    "act",
+    "agents",
+    "beyond",
+    "decoupling",
+    "done",
+    "getting",
+    "see",
+    "they"
+   ],
+   "source": "paper",
+   "summary_zh": "发布 ScreenPlay 基准测试，将计算机操作智能体的任务完成能力与视觉界面交互能力解耦，用于评估 Agent 在复杂环境下的操作瓶颈。",
+   "why_zh": "涉及 Agent 评估体系设计。可学习如何通过解耦评估指标，精准定位 Agent 在任务规划与 UI 交互层面的失败原因，优化系统鲁棒性。"
+  },
+  "https://github.com/watchingyourback1/ai-video-pricing-index": {
+   "title": "watchingyourback1/ai-video-pricing-index",
+   "date": "2026-12-17",
+   "tokens": [
+    "ai",
+    "index",
+    "pricing",
+    "video",
+    "watchingyourback1"
+   ],
+   "source": "github",
+   "summary_zh": "开源 AI 视频生成模型定价索引及 MCP 工具，提供 HappyWan、Seedance 2.5、Kling 4.0 等模型的 API 与订阅成本对比数据。",
+   "why_zh": "涉及 AI 工程化成本管理。可学习如何构建多模型成本评估工具，通过 MCP 协议将定价数据集成至 Agent 工作流中以实现自动化的成本优化。"
+  },
+  "https://huggingface.co/papers/2612.24502": {
+   "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+   "date": "2026-12-17",
+   "tokens": [
+    "codec",
+    "guided",
+    "model",
+    "offline",
+    "omni",
+    "streaming",
+    "tilestream",
+    "understanding",
+    "video"
+   ],
+   "source": "paper",
+   "summary_zh": "提出 TileStream 编解码器引导的通用视觉语言模型，通过利用视频预测性减少 Token 消耗，同时支持离线与流式视频理解任务。",
+   "why_zh": "涉及长视频理解与模型压缩。可学习如何利用编解码器技术优化视觉 Token 序列，在保持时空信息完整性的前提下降低长视频推理的计算成本。"
+  },
+  "https://huggingface.co/papers/2612.24280": {
+   "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+   "date": "2026-12-17",
+   "tokens": [
+    "agent",
+    "agents",
+    "echo",
+    "knows",
+    "llm",
+    "multi",
+    "one",
+    "only",
+    "overlook",
+    "systems"
+   ],
+   "source": "paper",
+   "summary_zh": "分析多智能体系统中的隐藏档案陷阱，指出当关键信息分散时，智能体间的共鸣效应会导致系统倾向于共享错误信息而非挖掘真相。",
+   "why_zh": "涉及多智能体系统架构设计。可学习如何识别并缓解 Agent 间的群体决策偏差，通过优化信息聚合机制避免系统性错误放大。"
+  },
+  "https://go.dev/blog/llm-era": {
+   "title": "Go Contributions in the LLM Era",
+   "date": "2026-12-17",
+   "tokens": [
+    "contributions",
+    "era",
+    "go",
+    "llm"
+   ],
+   "source": "hackernews",
+   "summary_zh": "探讨 LLM 时代 Go 语言在 AI 基础设施开发中的贡献与角色，分析其在高性能推理服务与分布式系统构建中的技术优势。",
+   "why_zh": "涉及 AI 工程基础设施选型。可学习如何利用 Go 语言的并发模型与高性能特性，构建稳定、可扩展的 LLM 推理后端与 Agent 调度系统。"
+  },
+  "https://github.com/Root0ne/gguf-radar": {
+   "title": "Root0ne/gguf-radar",
+   "date": "2026-12-17",
+   "tokens": [
+    "gguf",
+    "radar",
+    "root0ne"
+   ],
+   "source": "github",
+   "summary_zh": "gguf-radar 通过静态扫描 GGUF 模型文件，检测其中隐藏的恶意软件及中毒的聊天模板，并生成干净的模型副本。",
+   "why_zh": "模型安全与供应链防御技能点，学习在不执行模型的前提下进行二进制文件审计与安全加固的方法。"
+  },
+  "https://www.youtube.com/watch?v=RsK_2eLVZH8": {
+   "title": "Open Source AI Just Got Scary Good",
+   "date": "2026-12-17",
+   "tokens": [
+    "ai",
+    "good",
+    "got",
+    "just",
+    "open",
+    "scary",
+    "source"
+   ],
+   "source": "youtube",
+   "summary_zh": "DeepSeek 发布 V4.1 Flash 1214 模型，在 Blender 和 Photoshop 等自动化工作流场景中表现出接近 Claude Opus 5.5 的性能。",
+   "why_zh": "模型选型与推理成本优化技能点，学习如何根据硬件约束评估轻量化模型在复杂自动化任务中的性价比。"
+  },
+  "https://github.com/TGrpg/awesome-telegram": {
+   "title": "TGrpg/awesome-telegram",
+   "date": "2026-12-17",
+   "tokens": [
+    "awesome",
+    "telegram",
+    "tgrpg"
+   ],
+   "source": "github",
+   "summary_zh": "awesome-telegram 汇总了各类 Telegram 频道、群组及机器人资源，提供每日更新的导航合集。",
+   "why_zh": "Agent 生态与工具链获取技能点，学习如何利用开源导航库快速定位特定领域的 AI 辅助工具与自动化 Bot。"
+  },
+  "https://www.youtube.com/watch?v=65RiSOu0ZX0": {
+   "title": "raven-1: A Model for Evaluating Agent Trajectories",
+   "date": "2026-12-17",
+   "tokens": [
+    "agent",
+    "evaluating",
+    "model",
+    "raven",
+    "trajectories"
+   ],
+   "source": "youtube",
+   "summary_zh": "LangChain 推出的 raven-1 轨迹评估模型，专为评估 Agent 执行路径设计，支持百万级 Token 的长轨迹分析且成本极低。",
+   "why_zh": "Agent 评估与可观测性技能点，学习如何通过专用轨迹模型实现对 Agent 决策过程的低成本自动化监控与质量评估。"
+  },
+  "https://www.youtube.com/shorts/iUk8zzzqHkU": {
+   "title": "You NEED to Stop Using One LLM for All Your AI Coding",
+   "date": "2026-12-17",
+   "tokens": [
+    "ai",
+    "coding",
+    "llm",
+    "need",
+    "one",
+    "stop"
+   ],
+   "source": "youtube",
+   "summary_zh": "Tirion 编码 Agent 支持混合模型架构，通过将规划与代码编写任务分配给不同模型，在保持代码质量的同时大幅降低推理成本。",
+   "why_zh": "Agent 架构设计技能点，学习如何通过多模型协作（Model Routing）优化复杂任务的执行效率与成本结构。"
+  },
+  "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories": {
+   "title": "How we built raven-1 to evaluate million-token agent trajectories",
+   "date": "2026-12-17",
+   "tokens": [
+    "agent",
+    "built",
+    "evaluate",
+    "million",
+    "raven",
+    "token",
+    "trajectories",
+    "we"
+   ],
+   "source": "blog",
+   "summary_zh": "raven-1 架构结合 70M 参数投影模型与剪枝后的 MoE 决策模型，实现对长达 500 万 Token 的 Agent 轨迹进行高效评估。",
+   "why_zh": "长上下文处理与模型压缩技能点，学习如何通过投影映射与专家模型剪枝技术解决超长序列评估的计算瓶颈。"
+  },
+  "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/": {
+   "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+   "date": "2026-12-17",
+   "tokens": [
+    "35",
+    "base",
+    "fewer",
+    "inkling",
+    "labs",
+    "nibbling",
+    "output",
+    "releases",
+    "small",
+    "tokens"
+   ],
+   "source": "blog",
+   "summary_zh": "Base Labs 发布 Nibbling 模型，基于 Inkling 2 Small 进行后训练，在保持 99% 性能的同时减少了 35% 的输出 Token 消耗。",
+   "why_zh": "属于模型压缩与推理优化范畴，学习通过后训练（Post-training）手段优化模型输出效率，降低长思维链或复杂任务的推理成本。"
+  },
+  "https://eugeneyan.com/speaking/neurips-2026": {
+   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "date": "2026-12-17",
+   "tokens": [
+    "2026",
+    "evals",
+    "explore",
+    "horizons",
+    "iceberg",
+    "keynote",
+    "neurips",
+    "rest"
+   ],
+   "source": "blog",
+   "summary_zh": "NeurIPS 2026 演讲探讨了评估指标（Evals）的局限性，分析了聚合分数背后的偏差及未来评估体系的演进方向。",
+   "why_zh": "属于模型评估与鲁棒性测试范畴，学习如何构建多维评估指标，避免单一指标陷阱，提升 Agent 在复杂场景下的可靠性评估能力。"
   }
  },
- "updated": "2026-12-16T03:24:29.470342+00:00"
+ "updated": "2026-12-16T18:36:43.151609+00:00"
 }

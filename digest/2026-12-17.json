@@ -1,0 +1,641 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17 02:36",
+ "source_count": {
+  "github": 64,
+  "youtube": 37,
+  "blog": 86,
+  "paper": 18,
+  "hackernews": 10
+ },
+ "failures": {
+  "export.arxiv.org": 1
+ },
+ "failure_errors": {
+  "export.arxiv.org": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+   "link": "https://arxiv.org/abs/2612.22966",
+   "dt": "2026-12-16T00:00:00-05:00",
+   "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather ",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "prompt_context",
+    "rag",
+    "agent_architecture",
+    "multi_agent",
+    "eval_observability"
+   ],
+   "learn_score": 4.774,
+   "score": 9.548,
+   "tokens": [
+    "agent",
+    "analysis",
+    "auditable",
+    "closed",
+    "constrained",
+    "design",
+    "driven",
+    "evidence",
+    "framework",
+    "llm",
+    "loop",
+    "mechanical",
+    "multi",
+    "verification"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种证据约束的多智能体框架，通过闭环设计分析验证机制，解决机械设计中 RAG 检索知识未被强制执行及工程状态表示不可靠的问题。",
+   "why_zh": "涉及多智能体协同与知识约束。可学习如何通过显式依赖管理和验证循环，提升复杂工程任务中 LLM Agent 的决策准确性与可审计性。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act",
+   "link": "https://arxiv.org/abs/2612.22981",
+   "dt": "2026-12-16T00:00:00-05:00",
+   "summary": "arXiv:2612.22981v1 Announce Type: new Abstract: Task completion and visually grounded interface control are related but distinct objectives for computer-use agents. When an agent fails a computer task, the outcome alone does not reveal whether the difficulty lies in solving the task or interacting with its interface. We introduce ScreenPlay, a benchmark of 90 tasks from six native open-source game projects, with screenshot observations, keyboard-and-mouse control, and native outcome verification",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.983,
+   "score": 5.966,
+   "tokens": [
+    "achieve",
+    "act",
+    "agents",
+    "beyond",
+    "decoupling",
+    "done",
+    "getting",
+    "see",
+    "they"
+   ],
+   "flag": "new",
+   "summary_zh": "发布 ScreenPlay 基准测试，将计算机操作智能体的任务完成能力与视觉界面交互能力解耦，用于评估 Agent 在复杂环境下的操作瓶颈。",
+   "why_zh": "涉及 Agent 评估体系设计。可学习如何通过解耦评估指标，精准定位 Agent 在任务规划与 UI 交互层面的失败原因，优化系统鲁棒性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "watchingyourback1/ai-video-pricing-index",
+   "link": "https://github.com/watchingyourback1/ai-video-pricing-index",
+   "dt": "2026-12-01T10:38:04+00:00",
+   "summary": "AI video pricing data and MCP tools for HappyWan, Seedance 2.5, Kling 4.0 and Wan 3.0. Compare US subscriptions and API costs per clip by model, resolution and duration, with source links and check dates.",
+   "extra": {
+    "stars": 231,
+    "language": "JavaScript",
+    "topics": [
+     "ai-pricing",
+     "ai-video",
+     "benchmark",
+     "gemini-cli-extension",
+     "generative-ai",
+     "happywan"
+    ],
+    "created": "2026-12-01",
+    "pushed": "2026-12-16"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 5.907,
+   "tokens": [
+    "ai",
+    "index",
+    "pricing",
+    "video",
+    "watchingyourback1"
+   ],
+   "flag": "new",
+   "summary_zh": "开源 AI 视频生成模型定价索引及 MCP 工具，提供 HappyWan、Seedance 2.5、Kling 4.0 等模型的 API 与订阅成本对比数据。",
+   "why_zh": "涉及 AI 工程化成本管理。可学习如何构建多模型成本评估工具，通过 MCP 协议将定价数据集成至 Agent 工作流中以实现自动化的成本优化。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding",
+   "link": "https://huggingface.co/papers/2612.24502",
+   "dt": "2026-12-14T19:00:00+00:00",
+   "summary": "Offline video understanding and streaming interaction require broad temporal coverage, but dense frame tokenization makes long videos costly to process. Codec-based methods exploit video predictability to reduce tokens, yet patch selection omits spatial regions and motion/residual interfaces introduce dedicated encoders and alignment stages. We present TileStream, a codec-based omni VLM for both offline video QA and streaming audio-visual interaction. TileStream interleaves visual tiles, aligned",
+   "extra": {
+    "upvotes": 10,
+    "arxiv": "https://arxiv.org/abs/2612.24502"
+   },
+   "skills": [
+    "rag",
+    "llm_fundamentals"
+   ],
+   "learn_score": 2.422,
+   "score": 4.844,
+   "tokens": [
+    "codec",
+    "guided",
+    "model",
+    "offline",
+    "omni",
+    "streaming",
+    "tilestream",
+    "understanding",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "提出 TileStream 编解码器引导的通用视觉语言模型，通过利用视频预测性减少 Token 消耗，同时支持离线与流式视频理解任务。",
+   "why_zh": "涉及长视频理解与模型压缩。可学习如何利用编解码器技术优化视觉 Token 序列，在保持时空信息完整性的前提下降低长视频推理的计算成本。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+   "link": "https://huggingface.co/papers/2612.24280",
+   "dt": "2026-12-14T19:00:00+00:00",
+   "summary": "When the facts that favor the right answer are spread across agents while the facts they all share point elsewhere, LLM multi-agent systems follow the shared facts, and adding agents makes them worse. Social psychology knows this failure of human groups as the hidden-profile trap. Viewing the decision as truth discovery over the agents' messages, we trace the failure to echo, a dependence among sources that the system creates itself: agents spend their messages on what recipients already hold, a",
+   "extra": {
+    "upvotes": 6,
+    "arxiv": "https://arxiv.org/abs/2612.24280"
+   },
+   "skills": [
+    "multi_agent"
+   ],
+   "learn_score": 2.18,
+   "score": 4.36,
+   "tokens": [
+    "agent",
+    "agents",
+    "echo",
+    "knows",
+    "llm",
+    "multi",
+    "one",
+    "only",
+    "overlook",
+    "systems"
+   ],
+   "flag": "new",
+   "summary_zh": "分析多智能体系统中的隐藏档案陷阱，指出当关键信息分散时，智能体间的共鸣效应会导致系统倾向于共享错误信息而非挖掘真相。",
+   "why_zh": "涉及多智能体系统架构设计。可学习如何识别并缓解 Agent 间的群体决策偏差，通过优化信息聚合机制避免系统性错误放大。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Go Contributions in the LLM Era",
+   "link": "https://go.dev/blog/llm-era",
+   "dt": "2026-12-15T14:53:47+00:00",
+   "summary": "",
+   "extra": {
+    "points": 504,
+    "comments": 185,
+    "hn_link": "https://news.ycombinator.com/item?id=50905666"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.702,
+   "tokens": [
+    "contributions",
+    "era",
+    "go",
+    "llm"
+   ],
+   "flag": "new",
+   "summary_zh": "探讨 LLM 时代 Go 语言在 AI 基础设施开发中的贡献与角色，分析其在高性能推理服务与分布式系统构建中的技术优势。",
+   "why_zh": "涉及 AI 工程基础设施选型。可学习如何利用 Go 语言的并发模型与高性能特性，构建稳定、可扩展的 LLM 推理后端与 Agent 调度系统。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Root0ne/gguf-radar",
+   "link": "https://github.com/Root0ne/gguf-radar",
+   "dt": "2026-11-27T16:43:35+00:00",
+   "summary": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+   "extra": {
+    "stars": 878,
+    "language": "Python",
+    "topics": [
+     "ai-security",
+     "gguf",
+     "llm-security",
+     "malware-analysis",
+     "safetensors",
+     "supply-chain-security"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-13"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.017,
+   "tokens": [
+    "gguf",
+    "radar",
+    "root0ne"
+   ],
+   "flag": "new",
+   "summary_zh": "gguf-radar 通过静态扫描 GGUF 模型文件，检测其中隐藏的恶意软件及中毒的聊天模板，并生成干净的模型副本。",
+   "why_zh": "模型安全与供应链防御技能点，学习在不执行模型的前提下进行二进制文件审计与安全加固的方法。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "Open Source AI Just Got Scary Good",
+   "link": "https://www.youtube.com/watch?v=RsK_2eLVZH8",
+   "dt": "2026-12-16T15:46:13+00:00",
+   "summary": "Automate your workflows with DeepSeek and today’s sponsor, Zapier 👉 https://zapier.com DeepSeek just released V4.1 Flash 1214. I’ll walk you through the Blender and Photoshop demos, see how close Flash gets to Claude Opus 5.5 on the benchmarks, and show you what it costs to run. I’ll also show you where to download the model and how to pick a version that fits your hardware. DeepSeek V4.1 Flash 1214 and benchmarks https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 Uncensored community v…",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": "RsK_2eLVZH8"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.582,
+   "score": 2.582,
+   "tokens": [
+    "ai",
+    "good",
+    "got",
+    "just",
+    "open",
+    "scary",
+    "source"
+   ],
+   "flag": "new",
+   "summary_zh": "DeepSeek 发布 V4.1 Flash 1214 模型，在 Blender 和 Photoshop 等自动化工作流场景中表现出接近 Claude Opus 5.5 的性能。",
+   "why_zh": "模型选型与推理成本优化技能点，学习如何根据硬件约束评估轻量化模型在复杂自动化任务中的性价比。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "TGrpg/awesome-telegram",
+   "link": "https://github.com/TGrpg/awesome-telegram",
+   "dt": "2026-09-19T09:53:39+00:00",
+   "summary": "Awesome Telegram channels, groups & bots — a curated, daily-updated list (中文 & English) from tgbox.cc | 电报频道、群组、机器人导航合集",
+   "extra": {
+    "stars": 2375,
+    "language": "JavaScript",
+    "topics": [
+     "awesome",
+     "awesome-list",
+     "awesome-telegram",
+     "chinese",
+     "directory",
+     "list"
+    ],
+    "created": "2026-09-19",
+    "pushed": "2026-12-16"
+   },
+   "skills": [],
+   "learn_score": 0.54,
+   "score": 2.16,
+   "tokens": [
+    "awesome",
+    "telegram",
+    "tgrpg"
+   ],
+   "flag": "new",
+   "summary_zh": "awesome-telegram 汇总了各类 Telegram 频道、群组及机器人资源，提供每日更新的导航合集。",
+   "why_zh": "Agent 生态与工具链获取技能点，学习如何利用开源导航库快速定位特定领域的 AI 辅助工具与自动化 Bot。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · LangChain",
+   "title": "raven-1: A Model for Evaluating Agent Trajectories",
+   "link": "https://www.youtube.com/watch?v=65RiSOu0ZX0",
+   "dt": "2026-12-16T17:35:06+00:00",
+   "summary": "raven-1 is a Trajectory Model from LangChain, a new type of model designed specifically to evaluate agent trajectories. It pushes the Pareto frontier on accuracy and cost, so it's cheap enough to use on every agent run, and it can analyze trajectories spanning millions of tokens. In this video, Ankush Gola, co-founder and CTO of LangChain, explains why we built raven-1 and how it works. Long-running agents produce trajectories that often exceed hundreds of thousands of tokens. At that size, eval…",
+   "extra": {
+    "channel": "LangChain",
+    "video_id": "65RiSOu0ZX0"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "agent",
+    "evaluating",
+    "model",
+    "raven",
+    "trajectories"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain 推出的 raven-1 轨迹评估模型，专为评估 Agent 执行路径设计，支持百万级 Token 的长轨迹分析且成本极低。",
+   "why_zh": "Agent 评估与可观测性技能点，学习如何通过专用轨迹模型实现对 Agent 决策过程的低成本自动化监控与质量评估。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "You NEED to Stop Using One LLM for All Your AI Coding",
+   "link": "https://www.youtube.com/shorts/iUk8zzzqHkU",
+   "dt": "2026-12-16T14:56:28+00:00",
+   "summary": "You should never be using the same model for all of your AI coding anymore. In my testing, a big frontier model planning and reviewing with an open model like GLM writing the code came out about four times cheaper with basically the same results. Tirion, a new free coding agent from Sonar, makes mixing models really easy. You can bring your own models from 31 providers (API keys, local models, or a Codex or GitHub Copilot subscription) and mix them in one session, so for example, you can use GPT…",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": ""
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "ai",
+    "coding",
+    "llm",
+    "need",
+    "one",
+    "stop"
+   ],
+   "flag": "new",
+   "summary_zh": "Tirion 编码 Agent 支持混合模型架构，通过将规划与代码编写任务分配给不同模型，在保持代码质量的同时大幅降低推理成本。",
+   "why_zh": "Agent 架构设计技能点，学习如何通过多模型协作（Model Routing）优化复杂任务的执行效率与成本结构。"
+  },
+  {
+   "source": "blog",
+   "source_label": "LangChain 博客",
+   "title": "How we built raven-1 to evaluate million-token agent trajectories",
+   "link": "https://www.langchain.com/blog/how-we-built-raven-1-million-token-trajectories",
+   "dt": "2026-12-16T16:50:41+00:00",
+   "summary": "How raven-1 pairs a 70M-parameter projection model with a pruned mixture-of-experts decision model to evaluate trajectories of up to 5M tokens at low cost.",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "agent",
+    "built",
+    "evaluate",
+    "million",
+    "raven",
+    "token",
+    "trajectories",
+    "we"
+   ],
+   "flag": "new",
+   "summary_zh": "raven-1 架构结合 70M 参数投影模型与剪枝后的 MoE 决策模型，实现对长达 500 万 Token 的 Agent 轨迹进行高效评估。",
+   "why_zh": "长上下文处理与模型压缩技能点，学习如何通过投影映射与专家模型剪枝技术解决超长序列评估的计算瓶颈。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens",
+   "link": "https://www.marktechpost.com/2026/12/15/base-labs-nibbling-inkling-2-small-post-trained-model/",
+   "dt": "2026-12-16T02:12:42+00:00",
+   "summary": "Base Labs has released Nibbling, a post-trained version of Thinking Machines' Inkling 2 Small. It scores 44.5 against 45.0 on 15 unseen benchmarks while using 35% fewer output tokens. Weights are non-commercial. The post Base Labs Releases Nibbling: Inkling 2 Small With 35% Fewer Output Tokens appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "35",
+    "base",
+    "fewer",
+    "inkling",
+    "labs",
+    "nibbling",
+    "output",
+    "releases",
+    "small",
+    "tokens"
+   ],
+   "flag": "new",
+   "summary_zh": "Base Labs 发布 Nibbling 模型，基于 Inkling 2 Small 进行后训练，在保持 99% 性能的同时减少了 35% 的输出 Token 消耗。",
+   "why_zh": "属于模型压缩与推理优化范畴，学习通过后训练（Post-training）手段优化模型输出效率，降低长思维链或复杂任务的推理成本。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Eugene Yan",
+   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "link": "https://eugeneyan.com/speaking/neurips-2026",
+   "dt": "2026-12-12T00:00:00+00:00",
+   "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.756,
+   "score": 1.756,
+   "tokens": [
+    "2026",
+    "evals",
+    "explore",
+    "horizons",
+    "iceberg",
+    "keynote",
+    "neurips",
+    "rest"
+   ],
+   "flag": "new",
+   "summary_zh": "NeurIPS 2026 演讲探讨了评估指标（Evals）的局限性，分析了聚合分数背后的偏差及未来评估体系的演进方向。",
+   "why_zh": "属于模型评估与鲁棒性测试范畴，学习如何构建多维评估指标，避免单一指标陷阱，提升 Agent 在复杂场景下的可靠性评估能力。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 12542,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-16"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 2.634,
+   "score": 10.536,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-16 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 641,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-14"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.357,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-16 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yzsind/wodenbase",
+   "link": "https://github.com/yzsind/wodenbase",
+   "dt": "2026-11-16T22:52:44+00:00",
+   "summary": "A high-performance MySQL-compatible database for HTAP and AI agents Mixed transactional and analytical workloads, with native AI retrieval.",
+   "extra": {
+    "stars": 429,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "data",
+     "database",
+     "mysql",
+     "postgresql",
+     "rag"
+    ],
+    "created": "2026-11-16",
+    "pushed": "2026-12-16"
+   },
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 2.107,
+   "score": 7.654,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-16 推荐过",
+   "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
+   "why_zh": "数据库架构设计与 Agent 数据存储。学习如何将向量检索与传统关系型数据库集成，优化 Agent 在复杂业务场景下的数据读写性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 29732,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-14"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-16 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "EL4CTEO/fast-anything",
+   "link": "https://github.com/EL4CTEO/fast-anything",
+   "dt": "2026-11-21T14:40:27+00:00",
+   "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+   "extra": {
+    "stars": 7672,
+    "language": "Rust",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "claude-code-plugin",
+     "codex",
+     "developer-tools"
+    ],
+    "created": "2026-11-21",
+    "pushed": "2026-12-13"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-16 推荐过",
+   "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
+   "why_zh": "属于性能工程与 AI 辅助开发，可学习如何构建「分析-重写-验证」的自动化性能优化流水线，提升生产环境代码执行效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+   "link": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+   "dt": "2026-11-25T00:19:47+00:00",
+   "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+   "extra": {
+    "stars": 924,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "aistudio",
+     "argon",
+     "assistant",
+     "carbon",
+     "chrome-extension"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-16"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.964,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-16 推荐过",
+   "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
+   "why_zh": "Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。"
+  }
+ ]
+}
