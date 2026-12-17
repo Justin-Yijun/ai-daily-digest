@@ -10996,7 +10996,7 @@
   },
   "https://github.com/EL4CTEO/fast-anything": {
    "title": "EL4CTEO/fast-anything",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tokens": [],
    "source": "github",
    "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -13760,7 +13760,7 @@
   },
   "https://github.com/yzsind/wodenbase": {
    "title": "yzsind/wodenbase",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tokens": [],
    "source": "github",
    "summary_zh": "Wodenbase 是一个兼容 MySQL 的高性能 HTAP 数据库，原生支持 AI 检索功能，旨在处理混合事务与分析负载并为 AI Agent 提供数据底座。",
@@ -15069,7 +15069,7 @@
   },
   "https://github.com/StanislavV01/pdfctx": {
    "title": "StanislavV01/pdfctx",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tokens": [],
    "source": "github",
    "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
@@ -15292,7 +15292,7 @@
   },
   "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G": {
    "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "tokens": [],
    "source": "github",
    "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
@@ -15684,7 +15684,221 @@
    "source": "blog",
    "summary_zh": "NeurIPS 2026 演讲探讨了评估指标（Evals）的局限性，分析了聚合分数背后的偏差及未来评估体系的演进方向。",
    "why_zh": "属于模型评估与鲁棒性测试范畴，学习如何构建多维评估指标，避免单一指标陷阱，提升 Agent 在复杂场景下的可靠性评估能力。"
+  },
+  "https://arxiv.org/abs/2612.25198": {
+   "title": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+   "date": "2026-12-18",
+   "tokens": [
+    "agent",
+    "generation",
+    "improving",
+    "learning",
+    "machine",
+    "paper",
+    "reproduction",
+    "rubric",
+    "self"
+   ],
+   "source": "paper",
+   "summary_zh": "提出一种自改进的 Rubric-Generation Agent，通过分层准则自动评估机器学习论文复现任务，解决人工编写评估标准扩展性差的问题。",
+   "why_zh": "属于 Agent 评估体系设计。可学习如何通过递归式 Prompt 或反馈闭环，自动化构建长周期任务的细粒度评价指标。"
+  },
+  "https://news.ycombinator.com/item?id=50933107": {
+   "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+   "date": "2026-12-18",
+   "tokens": [
+    "about",
+    "asking",
+    "gpu",
+    "huawei",
+    "local",
+    "models",
+    "opus5",
+    "safeguards",
+    "trigger"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Claude 3.5 Opus 在处理涉及华为 Atlas 300i 等特定硬件及本地模型部署的查询时，触发了 Frontier AI 安全防护机制。",
+   "why_zh": "属于 LLM 安全对齐与合规边界。可学习如何识别模型在特定敏感技术领域（如受限硬件）的拒绝响应模式及触发阈值。"
+  },
+  "https://arxiv.org/abs/2612.25217": {
+   "title": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+   "date": "2026-12-18",
+   "tokens": [
+    "agentic",
+    "ai",
+    "aide",
+    "design",
+    "electronics",
+    "end",
+    "inverse",
+    "stretchable",
+    "structural"
+   ],
+   "source": "paper",
+   "summary_zh": "发布 AIDE 多智能体框架，利用 LLM 和视觉模型实现可拉伸电子器件的逆向结构设计，平衡拉伸性与电气性能。",
+   "why_zh": "属于科学发现 Agent 设计。可学习如何将多智能体协作应用于复杂工程约束优化问题，实现从设计到验证的闭环。"
+  },
+  "https://news.ycombinator.com/item?id=50927814": {
+   "title": "I don't want your goddamn Claude output",
+   "date": "2026-12-18",
+   "tokens": [
+    "claude",
+    "don",
+    "goddamn",
+    "output",
+    "want"
+   ],
+   "source": "hackernews",
+   "summary_zh": "针对 AI 生成内容泛滥导致沟通效率下降的现象，探讨了过度依赖 LLM 输出所带来的信息质量与社交信任危机。",
+   "why_zh": "属于 AI 工程伦理与人机交互。可学习如何在 Agent 应用中通过控制输出质量与个性化，避免产生低价值的噪声内容。"
+  },
+  "https://github.com/PopostAI/popost": {
+   "title": "PopostAI/popost",
+   "date": "2026-12-18",
+   "tokens": [
+    "popost",
+    "popostai"
+   ],
+   "source": "github",
+   "summary_zh": "PopostAI 提供一套基于 AI Agent 的社交媒体内容重制工具，支持从多平台链接提取内容并利用 200+ 模板进行编辑。",
+   "why_zh": "属于多模态 Agent 应用开发。可学习如何构建跨平台数据抓取与 Agent 自动化工作流，实现内容生产的流水线化。"
+  },
+  "https://github.com/adventists-ai/sophon-realtime": {
+   "title": "adventists-ai/sophon-realtime",
+   "date": "2026-12-18",
+   "tokens": [
+    "adventists",
+    "ai",
+    "realtime",
+    "sophon"
+   ],
+   "source": "github",
+   "summary_zh": "Sophon-realtime 提供全双工实时语音交互方案，支持 vLLM-Omni 或 Mac 本地 MLX 部署，具备零样本语音克隆能力。",
+   "why_zh": "属于实时语音交互系统架构。可学习如何优化端到端语音模型的推理延迟，以及如何在资源受限环境下部署实时音频流处理。"
+  },
+  "https://github.com/Manina-AI/manina": {
+   "title": "Manina-AI/manina",
+   "date": "2026-12-18",
+   "tokens": [
+    "ai",
+    "manina"
+   ],
+   "source": "github",
+   "summary_zh": "Manina 提供了一套通过 Manina-4B-Lite 模型控制真实 iOS 和 Android 设备的方案，支持多设备协同与 AI Agent 集成。",
+   "why_zh": "属于 Mobile Agent 自动化控制领域，可学习如何通过端侧小模型实现跨平台设备交互与指令映射。"
+  },
+  "https://github.com/BinCVER/nostos": {
+   "title": "BinCVER/nostos",
+   "date": "2026-12-18",
+   "tokens": [
+    "bincver",
+    "nostos"
+   ],
+   "source": "github",
+   "summary_zh": "Nostos 是一个具备持久化 3D 场景记忆的交互式 AI 世界模型，支持在单 GPU 环境下运行并保持动态世界一致性。",
+   "why_zh": "属于 3D 空间计算与世界模型领域，可学习如何构建具备长期记忆的虚拟环境交互系统。"
+  },
+  "https://www.youtube.com/watch?v=vhDvDi0n1JM": {
+   "title": "Hydra Flash - Perplexity’s New Model & Agent Pattern",
+   "date": "2026-12-18",
+   "tokens": [
+    "agent",
+    "flash",
+    "hydra",
+    "model",
+    "pattern",
+    "perplexity"
+   ],
+   "source": "youtube",
+   "summary_zh": "Perplexity Hydra 1 Flash 采用多智能体强化学习模式，通过多个轻量级模型协作提升复杂任务处理能力。",
+   "why_zh": "属于 Multi-Agent Systems 领域，可学习如何通过多 Agent 协作替代单一重型模型以优化推理成本与性能。"
+  },
+  "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/": {
+   "title": "Perplexity AI Releases Guardian 1 Decider, a Decision Model for Security Detection",
+   "date": "2026-12-18",
+   "tokens": [
+    "ai",
+    "decider",
+    "decision",
+    "detection",
+    "guardian",
+    "model",
+    "perplexity",
+    "releases",
+    "security"
+   ],
+   "source": "blog",
+   "summary_zh": "Perplexity 发布 Guardian 1 Decider 安全检测模型，能在单次前向传播中对日志和 Agent 会话进行安全评分。",
+   "why_zh": "属于 AI 安全与防御领域，可学习如何利用轻量级专用模型实现低延迟、低成本的实时安全审计。"
+  },
+  "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+   "date": "2026-12-18",
+   "tokens": [
+    "ai",
+    "companies",
+    "embedding",
+    "evaluators",
+    "frontier",
+    "independent",
+    "policy",
+    "principles"
+   ],
+   "source": "blog",
+   "summary_zh": "Anthropic 发布关于在尖端 AI 公司引入独立评估机构的政策原则，旨在提升模型安全性与透明度。",
+   "why_zh": "属于 AI 治理与模型评估领域，可学习如何构建第三方评估框架以应对大模型部署中的合规与风险挑战。"
+  },
+  "https://www.youtube.com/shorts/7XmtxeF4mck": {
+   "title": "Messi asks ChatGPT to plan a family vacation",
+   "date": "2026-12-18",
+   "tokens": [
+    "asks",
+    "chatgpt",
+    "family",
+    "messi",
+    "plan",
+    "vacation"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 展示了 ChatGPT 在处理复杂旅行规划任务时的多轮对话与个性化行程定制能力。",
+   "why_zh": "属于 LLM 应用层交互设计，可学习如何通过 Prompt Engineering 实现复杂约束条件下的任务规划与动态调整。"
+  },
+  "https://www.youtube.com/watch?v=gDcIGyv1BKI": {
+   "title": "Proving passive 3D quantum memory with Gemini 4 and Lean",
+   "date": "2026-12-18",
+   "tokens": [
+    "3d",
+    "gemini",
+    "lean",
+    "memory",
+    "passive",
+    "proving",
+    "quantum"
+   ],
+   "source": "youtube",
+   "summary_zh": "Google DeepMind 利用 Gemini 4 结合 Lean 形式化验证工具，在六周内成功证明了被动式 3D 量子存储器的可行性，显著提升了量子纠错效率。",
+   "why_zh": "涉及 AI 辅助科学发现与形式化验证，可复用做法是将 LLM 作为推理引擎辅助复杂数学证明与系统架构验证，提升科研与工程开发效率。"
+  },
+  "https://www.marktechpost.com/2026/12/17/typesafe-ai-jev-1-16-decision-model-long-term-support/": {
+   "title": "TypeSafe AI Releases Jev 1.16 Decision Model With 24-Month Support",
+   "date": "2026-12-18",
+   "tokens": [
+    "16",
+    "24",
+    "ai",
+    "decision",
+    "jev",
+    "model",
+    "month",
+    "releases",
+    "support",
+    "typesafe"
+   ],
+   "source": "blog",
+   "summary_zh": "TypeSafe AI 发布 Jev 1.16 决策模型，提供 24 个月长期支持，新增工作空间管理、HIPAA 合规性及美国本地化端点。",
+   "why_zh": "涉及企业级 AI 部署与合规性架构，可复用做法是针对特定行业（如医疗）构建具备数据隐私隔离与长期版本稳定性的决策模型服务。"
   }
  },
- "updated": "2026-12-16T18:36:43.151609+00:00"
+ "updated": "2026-12-17T17:42:54.265898+00:00"
 }
