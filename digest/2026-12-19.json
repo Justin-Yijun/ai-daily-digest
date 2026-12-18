@@ -1,0 +1,611 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19 01:27",
+ "source_count": {
+  "github": 68,
+  "youtube": 42,
+  "blog": 85,
+  "paper": 24,
+  "hackernews": 10
+ },
+ "failures": {},
+ "failure_errors": {},
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "link": "https://huggingface.co/papers/2612.28817",
+   "dt": "2026-12-17T09:40:56+00:00",
+   "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High",
+   "extra": {
+    "upvotes": 42,
+    "arxiv": "https://arxiv.org/abs/2612.28817"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 3.052,
+   "score": 8.006,
+   "tokens": [
+    "3d",
+    "abstract",
+    "agi",
+    "arc",
+    "benchmarking",
+    "environments",
+    "execution",
+    "goals",
+    "simulated",
+    "task"
+   ],
+   "flag": "new",
+   "summary_zh": "ARC-AGI-3D 基准测试在物理模拟 3D 环境中评估 Agent 执行抽象目标的能力，涵盖 12 个场景、5 个领域及 48 项任务。",
+   "why_zh": "属于 Embodied AI 与 Agent 评估领域，可学习如何通过多维度指令抽象与机器人控制层级设计来构建复杂任务的评测基准。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+   "link": "https://arxiv.org/abs/2612.27273",
+   "dt": "2026-12-18T00:00:00-05:00",
+   "summary": "arXiv:2612.27273v1 Announce Type: new Abstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically represent graph facts under the Open World Assumption (OWA), where an absent edge (relation) means unknown rather than false. This principle is problematic for many closed corpora including technical ma",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "eval_observability"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "based",
+    "cwagraph",
+    "explicitly",
+    "graph",
+    "identified",
+    "never",
+    "rag",
+    "retrieving",
+    "was"
+   ],
+   "flag": "new",
+   "summary_zh": "CWAGraph 提出一种改进图 RAG 的方法，通过闭世界假设（CWA）推断图中未显式标注的隐含关系，提升检索召回率。",
+   "why_zh": "属于 Graph RAG 优化领域，可复用其利用逻辑推理补全知识图谱缺失边的思路，解决传统图检索中信息遗漏的问题。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Claude Conjectures",
+   "link": "https://www.anthropic.com/conjectures",
+   "dt": "2026-12-17T17:05:34+00:00",
+   "summary": "",
+   "extra": {
+    "points": 653,
+    "comments": 387,
+    "hn_link": "https://news.ycombinator.com/item?id=50938868"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.815,
+   "tokens": [
+    "claude",
+    "conjectures"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude Conjectures 探讨了 Claude 模型在处理复杂逻辑推演与假设性问题时的表现与局限性。",
+   "why_zh": "属于 LLM 推理能力评估领域，可学习如何通过构造特定假设场景来测试大模型的逻辑一致性与长链条推理稳定性。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "link": "https://wisdomtable.ai/",
+   "dt": "2026-12-16T23:02:25+00:00",
+   "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aureli",
+   "extra": {
+    "points": 498,
+    "comments": 150,
+    "hn_link": "https://news.ycombinator.com/item?id=50927560"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.697,
+   "tokens": [
+    "80",
+    "ai",
+    "built",
+    "hn",
+    "playground",
+    "show",
+    "wisdom"
+   ],
+   "flag": "new",
+   "summary_zh": "一个基于 Claude 构建的智慧问答平台，允许用户选择多位历史或哲学人物的视角对现实问题进行对话式分析。",
+   "why_zh": "属于 Agent 应用层开发，可学习如何通过 System Prompt 设计与多角色扮演（Persona）机制构建具有特定领域知识库的交互系统。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "caglarsu/ai-coders-library",
+   "link": "https://github.com/caglarsu/ai-coders-library",
+   "dt": "2026-11-25T12:25:53+00:00",
+   "summary": "Curated AI skills, tools, and workflows built for AI-assisted developers. Drop this repo link into your AI agent and let it automatically discover, select, and configure exactly what your project needs.",
+   "extra": {
+    "stars": 99,
+    "language": "HTML",
+    "topics": [
+     "ai-agents",
+     "ai-coding",
+     "ai-tools",
+     "awesome-list",
+     "claude-code",
+     "codex"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-18"
+   },
+   "skills": [],
+   "learn_score": 0.956,
+   "score": 2.864,
+   "tokens": [
+    "ai",
+    "caglarsu",
+    "coders",
+    "library"
+   ],
+   "flag": "new",
+   "summary_zh": "ai-coders-library 是一个为 AI 辅助开发设计的技能与工具库，旨在供 AI Agent 自动发现、选择并配置项目所需资源。",
+   "why_zh": "属于 Agentic Workflow 设计，可学习如何通过结构化文档与元数据组织代码库，以提升 Agent 在自动化开发任务中的工具调用效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "commithillproxy/arturia-augmented-voices",
+   "link": "https://github.com/commithillproxy/arturia-augmented-voices",
+   "dt": "2026-12-15T22:44:17+00:00",
+   "summary": "Blends sampled vocal recordings with synthesized layers and morphs between them in the Windows plugin Arturia Augmented Voices.",
+   "extra": {
+    "stars": 222,
+    "language": "Rust",
+    "topics": [
+     "arturia",
+     "arturia-5",
+     "arturia-augmented",
+     "arturia-augmented-voices",
+     "arturia-dx7-v-tutorial",
+     "arturia-dx7-v-windows-11"
+    ],
+    "created": "2026-12-15",
+    "pushed": "2026-12-17"
+   },
+   "skills": [],
+   "learn_score": 0.855,
+   "score": 2.861,
+   "tokens": [
+    "arturia",
+    "augmented",
+    "commithillproxy",
+    "voices"
+   ],
+   "flag": "new",
+   "summary_zh": "Arturia Augmented Voices 是一个使用 Rust 编写的音频处理工具，实现采样人声与合成音层的混合与形态转换。",
+   "why_zh": "属于 AI 音频处理与工程实现，可学习如何利用 Rust 高性能特性处理实时音频流数据及复杂的信号合成算法。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "NHTanvir/awesome-ai-dev-tools",
+   "link": "https://github.com/NHTanvir/awesome-ai-dev-tools",
+   "dt": "2026-12-14T13:19:28+00:00",
+   "summary": "awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data",
+   "extra": {
+    "stars": 82,
+    "language": "Python",
+    "topics": [
+     "ai-coding",
+     "ai-engineering",
+     "ai-tools",
+     "awesome",
+     "awesome-list",
+     "coding-agents"
+    ],
+    "created": "2026-12-14",
+    "pushed": "2026-12-17"
+   },
+   "skills": [],
+   "learn_score": 0.81,
+   "score": 2.36,
+   "tokens": [
+    "ai",
+    "awesome",
+    "dev",
+    "nhtanvir",
+    "tools"
+   ],
+   "flag": "new",
+   "summary_zh": "NHTanvir/awesome-ai-dev-tools 整理并维护了一份经过 CI 验证的 AI 开发工具清单，包含开源协议、直接链接及更新状态。",
+   "why_zh": "属于 AI 工程工具链选型技能；可复用其构建自动化工具集监控流程，通过 CI 确保工具列表的实时性与可用性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "HuggingFace 博客",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "dt": "2026-12-18T00:00:00+00:00",
+   "summary": "",
+   "extra": {},
+   "skills": [
+    "agent_architecture",
+    "training_serving"
+   ],
+   "learn_score": 2.341,
+   "score": 2.341,
+   "tokens": [
+    "adapter",
+    "adapters",
+    "agentic",
+    "coding",
+    "efficient",
+    "every",
+    "finest",
+    "harness",
+    "level",
+    "lora",
+    "qwen4",
+    "reasoning",
+    "single"
+   ],
+   "flag": "new",
+   "summary_zh": "Qwen4 harness adapters 通过单一 LoRA 适配器实现多推理层级的代理编码能力，提升了 Agent 在复杂任务中的执行效率。",
+   "why_zh": "属于模型微调与参数高效微调（PEFT）技能；可复用其通过单一适配器适配多推理阶段的思路，优化 Agent 资源消耗。"
+  },
+  {
+   "source": "blog",
+   "source_label": "LangChain 博客",
+   "title": "Why managed agents are the next big thing in agent building",
+   "link": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
+   "dt": "2026-12-18T16:18:24+00:00",
+   "summary": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "agent",
+    "agents",
+    "big",
+    "building",
+    "managed",
+    "next",
+    "thing"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain 提出 Managed Agents 概念，通过内置运行时、流式传输、沙箱、评估、记忆与鉴权，简化深度 Agent 的构建与部署。",
+   "why_zh": "属于 Agent 架构设计技能；可复用其将基础设施（如沙箱、评估、鉴权）封装进运行时环境的架构模式，提升生产环境 Agent 的稳定性。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · 1littlecoder",
+   "title": "Meta is back with Muse Video 2!!!",
+   "link": "https://www.youtube.com/watch?v=f7b-dgFK7D8",
+   "dt": "2026-12-17T22:05:57+00:00",
+   "summary": "Muse Video 2 makes video with sound from text and reference images, video and audio: clips of 4 to 30 seconds at 720p, in six aspect ratios from 21:9 to 9:16. It keeps characters, products and style consistent with your references, continues a clip you provide, brings a character back with a reference, and edits existing video: the look, the camera, the motion or the sound. 00:00 Meta Muse Video 2 00:13 Can you spot the AI? 01:20 The realism prompt guide 01:39 Three ways to edit video 02:02 Vide…",
+   "extra": {
+    "channel": "1littlecoder",
+    "video_id": "f7b-dgFK7D8"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.913,
+   "score": 1.913,
+   "tokens": [
+    "back",
+    "meta",
+    "muse",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "Meta Muse Video 2 支持从文本、参考图像及音频生成 4 至 30 秒的 720p 视频，具备角色一致性保持、视频续写及编辑功能。",
+   "why_zh": "属于多模态生成式 AI 应用技能；可复用其基于参考图与音频进行视频一致性控制的逻辑，解决视频生成任务中的角色漂移问题。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "DNRaina/Learning-Resources",
+   "link": "https://github.com/DNRaina/Learning-Resources",
+   "dt": "2026-10-07T13:58:04+00:00",
+   "summary": "",
+   "extra": {
+    "stars": 199,
+    "language": "",
+    "topics": [],
+    "created": "2026-10-07",
+    "pushed": "2026-12-15"
+   },
+   "skills": [],
+   "learn_score": 0.54,
+   "score": 1.781,
+   "tokens": [
+    "dnraina",
+    "learning",
+    "resources"
+   ],
+   "flag": "new",
+   "summary_zh": "DNRaina/Learning-Resources 汇总了 AI 领域相关的学习路径与技术资料。",
+   "why_zh": "属于 AI 知识体系构建技能；可复用其结构化的知识分类方法，快速建立特定技术栈（如 Agent 开发）的学习路径。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Sam Witteveen",
+   "title": "SmolSwarm: A 9B Agent Swarm on One GPU",
+   "link": "https://www.youtube.com/watch?v=Q9-Jvsr2iJk",
+   "dt": "2026-12-18T14:00:06+00:00",
+   "summary": "Can you train AI agents to actually work as a team? In this video, I look at SmolSwarm-9B from Hugging Face, a small open model trained on its own best team runs, where 4 trained agents beat 16 untrained ones while using about a fifth of the tokens. #nvidiaai #DellProPrecision #DellProMax #DellTech Thanks to Dell for sponsoring the video Blog: https://huggingface.co/blog/smolswarm Model: https://huggingface.co/HuggingFaceSwarms/SmolSwarm-9B GGUF: https://huggingface.co/HuggingFaceSwarms/SmolSwar…",
+   "extra": {
+    "channel": "Sam Witteveen",
+    "video_id": "Q9-Jvsr2iJk"
+   },
+   "skills": [
+    "multi_agent"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "9b",
+    "agent",
+    "gpu",
+    "one",
+    "smolswarm",
+    "swarm"
+   ],
+   "flag": "new",
+   "summary_zh": "SmolSwarm-9B 是一个在单 GPU 上运行的 Agent 集群模型，通过在自身最佳团队运行数据上训练，实现小规模模型的高效协作。",
+   "why_zh": "属于多智能体系统（Multi-Agent Systems）技能；可复用其通过自我博弈或最佳路径数据训练 Agent 协作策略的方法，优化多智能体协同效率。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Wes Roth",
+   "title": "Google's Gemini Titanium is WILD...",
+   "link": "https://www.youtube.com/watch?v=gZdKl3qxFuo",
+   "dt": "2026-12-17T07:52:46+00:00",
+   "summary": "Try leading open models with $5 in free credits on Crusoe Intelligence Foundry: https://console.crusoecloud.com/request-foundry?utm_source=wesroth&utm_medium=influencer&utm_campaign=mi-su-credits (applied automatically, no promo code needed) Run Serverless Inference via API in minutes or customize models with your own data using Serverless Fine-Tuning, with no GPU infrastructure to manage. Crusoe sponsored this portion of the video. Google just released Gemini Titanium, a frontier cybersecurity …",
+   "extra": {
+    "channel": "Wes Roth",
+    "video_id": "gZdKl3qxFuo"
+   },
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "gemini",
+    "google",
+    "titanium",
+    "wild"
+   ],
+   "flag": "new",
+   "summary_zh": "Google 内部测试代号为 Gemini Titanium 的新模型，在多模态推理与复杂任务处理上表现出极强的性能提升。",
+   "why_zh": "考察大模型评估与选型能力。需关注模型在特定基准测试中的推理路径优化，以及如何通过 API 快速集成高性能模型以替代本地推理。"
+  },
+  {
+   "source": "blog",
+   "source_label": "HuggingFace 博客",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "dt": "2026-12-18T05:00:13+00:00",
+   "summary": "",
+   "extra": {},
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "arabic",
+    "asr",
+    "language",
+    "matters",
+    "nemotron",
+    "nvidia",
+    "prompt",
+    "transcribe"
+   ],
+   "flag": "new",
+   "summary_zh": "NVIDIA Nemotron 3.5 Transcribe 在阿拉伯语语音识别任务中，通过引入提示词语言（Prompt Language）显著提升了转录准确率。",
+   "why_zh": "涉及 ASR 系统优化与提示词工程。掌握如何利用提示词引导多语言模型，解决特定语种在语音识别中的长尾语料适配问题。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 730,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-14"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.496,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-18 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+   "link": "https://news.ycombinator.com/item?id=50933107",
+   "dt": "2026-12-17T09:18:12+00:00",
+   "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5",
+   "extra": {
+    "points": 745,
+    "comments": 348,
+    "hn_link": "https://news.ycombinator.com/item?id=50933107"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 2.125,
+   "score": 8.228,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-18 推荐过",
+   "summary_zh": "Claude 3.5 Opus 在处理涉及华为 Atlas 300i 等特定硬件及本地模型部署的查询时，触发了 Frontier AI 安全防护机制。",
+   "why_zh": "属于 LLM 安全对齐与合规边界。可学习如何识别模型在特定敏感技术领域（如受限硬件）的拒绝响应模式及触发阈值。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 13310,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-18"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-18 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 32133,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-14"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-18 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "EL4CTEO/fast-anything",
+   "link": "https://github.com/EL4CTEO/fast-anything",
+   "dt": "2026-11-21T14:40:27+00:00",
+   "summary": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+   "extra": {
+    "stars": 7877,
+    "language": "Rust",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "claude-code",
+     "claude-code-plugin",
+     "codex",
+     "developer-tools"
+    ],
+    "created": "2026-11-21",
+    "pushed": "2026-12-18"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-18 推荐过",
+   "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
+   "why_zh": "属于性能工程与 AI 辅助开发，可学习如何构建「分析-重写-验证」的自动化性能优化流水线，提升生产环境代码执行效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "INK-Q/agy-fast",
+   "link": "https://github.com/INK-Q/agy-fast",
+   "dt": "2026-11-19T04:58:46+00:00",
+   "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+   "extra": {
+    "stars": 5945,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "ai-coding",
+     "antigravity",
+     "antigravity-cli",
+     "antigravity-ide",
+     "antigravity-plugins"
+    ],
+    "created": "2026-11-19",
+    "pushed": "2026-12-18"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-15 推荐过",
+   "summary_zh": "发布非侵入式 MCP 加速插件，通过优化交互逻辑减少 LLM 轮次、Token 消耗及上传流量。",
+   "why_zh": "属于 LLM 应用性能优化，学习通过协议层拦截与缓存策略降低 Agent 运行成本与延迟。"
+  }
+ ]
+}
