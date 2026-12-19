@@ -10996,7 +10996,7 @@
   },
   "https://github.com/EL4CTEO/fast-anything": {
    "title": "EL4CTEO/fast-anything",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tokens": [],
    "source": "github",
    "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -14444,7 +14444,7 @@
   },
   "https://github.com/INK-Q/agy-fast": {
    "title": "INK-Q/agy-fast",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tokens": [],
    "source": "github",
    "summary_zh": "发布非侵入式 MCP 加速插件，通过优化交互逻辑减少 LLM 轮次、Token 消耗及上传流量。",
@@ -15069,7 +15069,7 @@
   },
   "https://github.com/StanislavV01/pdfctx": {
    "title": "StanislavV01/pdfctx",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "tokens": [],
    "source": "github",
    "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
@@ -15891,19 +15891,8 @@
   },
   "https://huggingface.co/papers/2612.28817": {
    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-   "date": "2026-12-19",
-   "tokens": [
-    "3d",
-    "abstract",
-    "agi",
-    "arc",
-    "benchmarking",
-    "environments",
-    "execution",
-    "goals",
-    "simulated",
-    "task"
-   ],
+   "date": "2026-12-20",
+   "tokens": [],
    "source": "paper",
    "summary_zh": "ARC-AGI-3D 基准测试在物理模拟 3D 环境中评估 Agent 执行抽象目标的能力，涵盖 12 个场景、5 个领域及 48 项任务。",
    "why_zh": "属于 Embodied AI 与 Agent 评估领域，可学习如何通过多维度指令抽象与机器人控制层级设计来构建复杂任务的评测基准。"
@@ -16100,7 +16089,209 @@
    "source": "blog",
    "summary_zh": "NVIDIA Nemotron 3.5 Transcribe 在阿拉伯语语音识别任务中，通过引入提示词语言（Prompt Language）显著提升了转录准确率。",
    "why_zh": "涉及 ASR 系统优化与提示词工程。掌握如何利用提示词引导多语言模型，解决特定语种在语音识别中的长尾语料适配问题。"
+  },
+  "https://github.com/h9-tec/llm-application-system-design": {
+   "title": "h9-tec/llm-application-system-design",
+   "date": "2026-12-20",
+   "tokens": [
+    "application",
+    "design",
+    "h9",
+    "llm",
+    "system",
+    "tec"
+   ],
+   "source": "github",
+   "summary_zh": "h9-tec/llm-application-system-design 是一份构建可靠 LLM 应用的工程指南，涵盖推理、上下文管理、检索、工具调用、工作流、Agent 设计、评估及运维体系。",
+   "why_zh": "属于 LLM 系统架构设计技能点。可复用其构建生产级 Agent 系统的全链路工程化思路，特别是针对可靠性保障的评估与运维实践。"
+  },
+  "https://huggingface.co/papers/2612.25628": {
+   "title": "FEAL: The First Exam for Agentic Laboratories",
+   "date": "2026-12-20",
+   "tokens": [
+    "agentic",
+    "exam",
+    "feal",
+    "first",
+    "laboratories"
+   ],
+   "source": "paper",
+   "summary_zh": "FEAL 是首个针对科学实验室 AI Agent 的评估基准，旨在测试 Agent 在科学实验中处理设备操作、数据解释及识别实验失败等自主任务的能力。",
+   "why_zh": "属于 Agent 评估与鲁棒性测试技能点。可学习如何构建特定领域的任务基准，以及如何设计针对 Agent 异常检测与自主纠错的评价指标。"
+  },
+  "https://github.com/momozi1996/awesome-gpt-6.3-astra-games": {
+   "title": "momozi1996/awesome-gpt-6.3-astra-games",
+   "date": "2026-12-20",
+   "tokens": [
+    "astra",
+    "awesome",
+    "games",
+    "gpt",
+    "momozi1996"
+   ],
+   "source": "github",
+   "summary_zh": "awesome-gpt-6.3-astra-games 汇总了 154 款基于 AI 的浏览器游戏及 50 余个原始 Prompt，展示了 LLM 在交互式游戏逻辑与动态内容生成中的应用。",
+   "why_zh": "属于 Prompt Engineering 与 Agent 交互设计技能点。可复用其针对复杂游戏逻辑的 Prompt 编排技巧，以及将 LLM 作为游戏引擎核心的实现模式。"
+  },
+  "https://huggingface.co/papers/2612.28528": {
+   "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+   "date": "2026-12-20",
+   "tokens": [
+    "action",
+    "consequences",
+    "continuation",
+    "dynamics",
+    "jepa",
+    "learning",
+    "models",
+    "world"
+   ],
+   "source": "paper",
+   "summary_zh": "A^2-JEPA 提出一种改进 JEPA 世界模型的方法，通过学习动作动力学而非仅依赖专家演示，提升了模型在非专家轨迹目标下的泛化规划能力。",
+   "why_zh": "属于世界模型与强化学习技能点。可复用其在潜在空间中进行目标条件规划的思路，以及通过动作动力学建模解决数据分布限制的训练策略。"
+  },
+  "https://github.com/anthropics/rattle": {
+   "title": "Anthropic's Rattle Language",
+   "date": "2026-12-20",
+   "tokens": [
+    "anthropic",
+    "language",
+    "rattle"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Rattle 是 Anthropic 开发的一种编程语言，旨在通过结构化方式定义和执行 Agent 的逻辑与工具调用，提升复杂任务流的开发效率与可控性。",
+   "why_zh": "属于 Agent 编排与 DSL 设计技能点。可学习如何通过领域特定语言规范化 Agent 的决策路径，从而降低复杂 Agent 系统逻辑的维护成本。"
+  },
+  "https://openai.com/index/introducing-gpt-live-1-2/": {
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "date": "2026-12-20",
+   "tokens": [
+    "duplex",
+    "full",
+    "gpt",
+    "live",
+    "video"
+   ],
+   "source": "hackernews",
+   "summary_zh": "GPT-Live-1.2 实现了全双工视频交互功能，支持实时处理视频流输入并进行低延迟的语音与视觉反馈，提升了多模态 Agent 的交互自然度。",
+   "why_zh": "属于多模态实时交互系统技能点。可复用其全双工通信架构设计，以及在低延迟场景下处理多模态输入输出的同步与流式处理技术。"
+  },
+  "https://www.youtube.com/watch?v=uAgMfRIM4Wg": {
+   "title": "What Is An Agent Benchmark?",
+   "date": "2026-12-20",
+   "tokens": [
+    "agent",
+    "benchmark"
+   ],
+   "source": "youtube",
+   "summary_zh": "LangChain 介绍了 Agent Benchmark 的构建逻辑，通过 Harbor 框架定义固定任务集，并利用最终状态检查机制评估 Agent 在特定场景下的执行表现。",
+   "why_zh": "属于 Agent 评测与质量保障技能点。可复用做法是构建基于状态验证的自动化测试用例，解决 Agent 评估中结果不可控的难题。"
+  },
+  "https://github.com/kaminskilawrence42/world-machine-2024-pro": {
+   "title": "kaminskilawrence42/world-machine-2024-pro",
+   "date": "2026-12-20",
+   "tokens": [
+    "2024",
+    "kaminskilawrence42",
+    "machine",
+    "pro",
+    "world"
+   ],
+   "source": "github",
+   "summary_zh": "World Machine 2024 Pro 提供基于节点的地形生成与侵蚀模拟工具，支持多尺度模拟及程序化纹理导出，适用于 AI 环境生成与 3D 资产构建。",
+   "why_zh": "属于生成式 AI 在 3D 建模与环境资产生成领域的应用。可复用做法是利用节点式工作流实现复杂地形的程序化生成，提升 AI 场景构建效率。"
+  },
+  "https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "date": "2026-12-20",
+   "tokens": [
+    "chatgpt",
+    "codex",
+    "dots",
+    "firm",
+    "puts",
+    "small",
+    "wealth",
+    "work"
+   ],
+   "source": "blog",
+   "summary_zh": "Abundance Wealth Counselors 通过集成 ChatGPT 与 Codex 自动化处理金融文书，并利用自定义工具实现业务流程的实时风险监控。",
+   "why_zh": "属于企业级 Agent 落地与业务流程自动化技能点。可复用做法是将 LLM 嵌入现有业务工作流，通过自定义工具调用解决特定领域的数据处理与合规性问题。"
+  },
+  "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article": {
+   "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+   "date": "2026-12-20",
+   "tokens": [
+    "13",
+    "agentic",
+    "ai",
+    "供应商评估的",
+    "医疗健康与生命科学领域",
+    "技术趋势",
+    "项战略考量"
+   ],
+   "source": "blog",
+   "summary_zh": "针对医疗健康与生命科学领域，提出了 13 项 Agentic AI 供应商评估战略考量，涵盖合规性、数据安全及领域模型适配能力。",
+   "why_zh": "属于 AI 系统架构与选型技能点。可复用做法是建立多维度的技术评估框架，在医疗等高敏感行业中平衡 Agent 的自动化能力与合规性要求。"
+  },
+  "https://github.com/yinoni/verilays": {
+   "title": "yinoni/verilays",
+   "date": "2026-12-20",
+   "tokens": [
+    "verilays",
+    "yinoni"
+   ],
+   "source": "github",
+   "summary_zh": "Verilays 提供了一种机制来捕捉 Agent 报告成功但实际未执行的动作，通过校验机制确保 Agent 执行结果的真实性。",
+   "why_zh": "属于 Agent 可靠性与执行监控技能点。可复用做法是引入执行验证层，通过对比 Agent 的反馈与实际系统状态，有效识别并处理幻觉导致的虚假成功报告。"
+  },
+  "https://www.youtube.com/watch?v=Q6La0SRb0uA": {
+   "title": "Muse Glimmer1.5 - Over 5x Times Better?",
+   "date": "2026-12-20",
+   "tokens": [
+    "5x",
+    "better",
+    "glimmer1",
+    "muse",
+    "over",
+    "times"
+   ],
+   "source": "youtube",
+   "summary_zh": "Meta 发布 Muse Glimmer 1.5 开源模型，在多项基准测试中对比 Qwen4-35B 等模型表现，并提供了配套的推理框架与文档。",
+   "why_zh": "属于开源大模型选型与基准测试技能点。可复用做法是利用官方提供的推理框架进行模型性能对比，评估不同参数规模模型在特定任务上的性价比。"
+  },
+  "https://www.youtube.com/watch?v=WROpppUJ_Hc": {
+   "title": "Mining Agent Traces (Claude Code, Codex) with Raven-1",
+   "date": "2026-12-20",
+   "tokens": [
+    "agent",
+    "claude",
+    "code",
+    "codex",
+    "mining",
+    "raven",
+    "traces"
+   ],
+   "source": "youtube",
+   "summary_zh": "LangChain 发布 Raven-1 轨迹模型，通过分析 Agent 执行任务的完整步骤序列，实现对错误定位、反馈学习及技能迭代的自动化优化。",
+   "why_zh": "属于 Agent 观测与评估领域，核心价值在于利用轨迹数据进行强化学习或微调，可复用于构建 Agent 的自我纠错与技能沉淀机制。"
+  },
+  "https://huggingface.co/blog/allenai/molmo3-vllm": {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "date": "2026-12-20",
+   "tokens": [
+    "adding",
+    "free",
+    "molmo",
+    "pointing",
+    "segmentation",
+    "text",
+    "vllm"
+   ],
+   "source": "blog",
+   "summary_zh": "vLLM 支持 Molmo 3 模型，新增图像分割与无文本指向（text-free pointing）推理能力，优化了多模态模型在推理引擎中的部署效率。",
+   "why_zh": "属于多模态推理部署领域，学习如何通过扩展 vLLM 的模型架构支持特定视觉任务，掌握高性能推理引擎对多模态模型特有输出的处理方式。"
   }
  },
- "updated": "2026-12-18T17:27:03.772544+00:00"
+ "updated": "2026-12-19T16:37:06.741253+00:00"
 }
