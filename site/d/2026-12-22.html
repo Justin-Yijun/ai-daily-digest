@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-22 · AI 前沿日报</title>
+<meta name="description" content="2026-12-22 AI / LLM / Agent 前沿日报">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/rss+xml" title="AI 前沿日报" href="https://aivulcan.de5.net/feed.xml">
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+<div class="brand">
+<span class="logo" aria-hidden="true"></span>
+<div class="titles">
+<p class="en">AI Frontier Digest</p>
+<h1><a href="../">AI 前沿日报</a></h1>
+</div>
+</div>
+<p class="desc">每天自动采集 GitHub / YouTube / 博客 / 论文 / Hacker News 上关于 AI、LLM、Agent、Harness 的前沿动态，生成中文摘要。</p>
+<div class="stats"><span>今日 <b>20</b> 条</span><span>源 <b>5</b> 个</span><span>累计 <b>78</b> 期</span></div><nav><a href="../">最新</a><a href="../archive">归档</a><a href="../feed.xml">RSS</a><a href="../about">关于</a></nav>
+</header>
+<h1>2026-12-22 日报</h1>
+<p class="meta">生成时间 2026-12-22 01:29 (CST) ｜ 共 20 条（新增 14 · 重复/相似 6）</p>
+<p class="meta">源命中数：GitHub 69 · YouTube 44 · 博客 84 · 论文 24 · Hacker News 10</p>
+<h2>📌 今日精选 Top 6</h2>
+<article class="pick" data-src="paper">
+<h3><span class="num">01</span> <a href="https://arxiv.org/abs/2612.29693" target="_blank" rel="noopener">Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval</a></h3>
+<p class="meta"><span class="tag src">arXiv cs.AI</span><span class="tag">论文</span><span class="date">12-21</span></p>
+<p class="sum">提出一种生成式推荐新框架，将物品序列与离散 Token 解耦，避免了传统生成式检索中因 SID 量化导致的计算开销与精度损失。</p>
+<p class="why">为什么值得看：推荐系统架构优化。学习如何通过解耦量化表示与序列建模，降低生成式检索的计算复杂度，提升长序列推荐的推理效率。</p>
+</article>
+<article class="pick" data-src="paper">
+<h3><span class="num">02</span> <a href="https://arxiv.org/abs/2612.29724" target="_blank" rel="noopener">Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy</a></h3>
+<p class="meta"><span class="tag src">arXiv cs.CL</span><span class="tag">论文</span><span class="date">12-21</span></p>
+<p class="sum">针对多语言环境下的 MCP 工具调度，提出非双射法定链式推理与分层一致性拒绝机制，解决跨语言 Schema 漂移与检索失效问题。</p>
+<p class="why">为什么值得看：Agent 工具调用与鲁棒性。掌握在复杂约束条件下，通过分层一致性预测与图约束优化 Agent 跨语言任务的调度准确率。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">03</span> <a href="https://github.com/henryk149/langchain-ai-sdk-kit" target="_blank" rel="noopener">henryk149/langchain-ai-sdk-kit</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 390</span><span class="tag">JavaScript</span><span class="tag">新建 2026-12-21</span><span class="date">12-21</span></p>
+<p class="sum">集成 Vercel AI SDK v4、LangChain 与 LangGraph 的 Agent 开发工具包，支持混合向量搜索与本地 LLM 编排。</p>
+<p class="why">为什么值得看：Agent 工程化实践。学习如何整合主流 Agent 框架与本地推理引擎，构建可复用的 RAG 流水线与多模态 Agent 技能库。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">04</span> <a href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">Bndrwe/bob</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 2736</span><span class="tag">Python</span><span class="tag">新建 2026-12-18</span><span class="date">12-19</span></p>
+<p class="sum">一个轻量级 3D 建模与路径追踪库，仅 1.11 MB 且无外部依赖，专为 AI Agent 的空间感知与视觉渲染任务设计。</p>
+<p class="why">为什么值得看：具身智能与视觉感知。了解如何通过极简代码实现 3D 渲染，为 Agent 提供轻量化的空间模拟环境与视觉反馈能力。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">05</span> <a href="https://github.com/journald85/agent-browser-kit" target="_blank" rel="noopener">journald85/agent-browser-kit</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 390</span><span class="tag">JavaScript</span><span class="tag">新建 2026-12-21</span><span class="date">12-21</span></p>
+<p class="sum">面向 Claude Code、Cursor 等主流开发工具的 Agent 浏览器操作技能集，提供生产环境下的自动化交互能力。</p>
+<p class="why">为什么值得看：浏览器自动化与 Agent 交互。掌握基于浏览器环境的 Agent 动作空间设计，学习如何封装生产级工具以提升 Agent 的操作稳定性。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">06</span> <a href="https://github.com/HarnessMD/awesome-agent-capabilities" target="_blank" rel="noopener">HarnessMD/awesome-agent-capabilities</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 80</span><span class="tag">JavaScript</span><span class="tag">新建 2026-10-16</span><span class="date">10-16</span></p>
+<p class="sum">汇总了 AI Agent 开发所需的 MCP 服务器、技能插件及工具集，提供了一套标准化的 Agent 能力扩展资源库。</p>
+<p class="why">为什么值得看：Agent 生态与工具链集成。学习如何利用 MCP 协议实现 Agent 能力的模块化解耦，提升不同 Agent 系统间工具的复用性。</p>
+</article>
+<h2>📺 YouTube（3）</h2>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/watch?v=FNYRLqo2o64" target="_blank" rel="noopener">Games As Benchmarks: Astra, Fable, and Deepseek PLAY RUNESCAPE</a></h3>
+<p class="meta"><span class="tag src">YouTube · IndyDevDan</span><span class="tag">视频</span><span class="date">12-21</span></p>
+<p class="sum">在 RuneScape 游戏环境中测试 GPT-6.3 Astra、DeepSeek V4.1 和 Claude Fable 5.2 的多智能体协作与竞争行为。</p>
+<p class="why">为什么值得看：涉及多智能体系统（MAS）的博弈论与环境交互，可学习如何设计复杂动态环境下的智能体任务规划与冲突处理机制。</p>
+</article>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/shorts/VvZ-uSAjBcA" target="_blank" rel="noopener">He Invented Rageprompting</a></h3>
+<p class="meta"><span class="tag src">YouTube · Matthew Berman</span><span class="tag">视频</span><span class="date">12-21</span></p>
+<p class="sum">介绍 Rageprompting 技术，通过在提示词中加入强烈的负面情绪或压力指令，提升模型在特定任务中的执行力度。</p>
+<p class="why">为什么值得看：涉及 Prompt Engineering 的高级技巧，需理解模型对不同情感语气的响应机制，以及如何通过心理暗示优化模型输出质量。</p>
+</article>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/watch?v=Fe1KhJWR-UI" target="_blank" rel="noopener">The future of game development</a></h3>
+<p class="meta"><span class="tag src">YouTube · OpenAI</span><span class="tag">视频</span><span class="date">12-21</span></p>
+<p class="sum">OpenAI 利用 GPT-Ada 模型在两周内完成了 CRITTERZ 3D 游戏世界构建及 Bite Size Town 游戏开发，展示了 LLM 在游戏资产生成与引擎集成中的应用。</p>
+<p class="why">为什么值得看：属于 AI 驱动的游戏开发（AIGC for Game Dev）领域，可学习如何通过 LLM 自动化生成游戏资产并与 Unreal Engine 等引擎工作流集成。</p>
+</article>
+<h2>📝 博客（3）</h2>
+<article class="item" data-src="blog">
+<h3><a href="https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck" target="_blank" rel="noopener">From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</a></h3>
+<p class="meta"><span class="tag src">HuggingFace 博客</span><span class="tag">文章</span><span class="date">12-22</span></p>
+<p class="sum">利用 Isaac Sim 和 Jetson Orin Nano 实现对 Microduck 机器人的智能体控制，完成从 Prompt 到物理动作的闭环。</p>
+<p class="why">为什么值得看：涉及具身智能（Embodied AI）与边缘计算，需掌握 LLM 驱动机器人控制的架构设计及仿真到现实（Sim-to-Real）的部署流程。</p>
+</article>
+<article class="item" data-src="blog">
+<h3><a href="https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&amp;utm_medium=article" target="_blank" rel="noopener">继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库</a></h3>
+<p class="meta"><span class="tag src">InfoQ 中文 AI</span><span class="tag">文章</span><span class="date">12-22</span></p>
+<p class="sum">探讨 Goal Engineering 概念，分析 Agent 在执行自动化修复任务时因目标设定不当导致误删代码库的风险。</p>
+<p class="why">为什么值得看：涉及 Agent 安全性与护栏（Guardrails）设计，需学习如何定义约束条件以防止 Agent 在执行任务时产生灾难性后果。</p>
+</article>
+<article class="item" data-src="blog">
+<h3><a href="https://openai.com/index/next-generation-game-development" target="_blank" rel="noopener">The next generation of game development</a></h3>
+<p class="meta"><span class="tag src">OpenAI 官方博客</span><span class="tag">文章</span><span class="date">12-21</span></p>
+<p class="sum">OpenAI 演示了 GPT-Ada 模型在游戏开发中的应用，通过两周时间完成了从概念艺术到 3D 游戏场景的快速原型构建。</p>
+<p class="why">为什么值得看：属于多模态生成与自动化工作流领域，可学习如何利用专用模型缩短从创意到可交互 3D 资产的开发周期。</p>
+</article>
+<h2>💬 Hacker News（2）</h2>
+<article class="item" data-src="hackernews">
+<h3><a href="https://github.com/LEXUGE/robotic" target="_blank" rel="noopener">Block Anthropic traffic from your websites</a></h3>
+<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 1607 分</span><span class="tag">💬 648</span><span class="date">12-20</span></p>
+<p class="sum">通过配置 robots.txt 或服务器防火墙规则，禁止 Anthropic 的爬虫程序抓取网站内容以防止数据被用于模型训练。</p>
+<p class="why">为什么值得看：涉及 AI 数据隐私与版权合规，工程师需掌握如何通过技术手段管理爬虫流量，保护私有数据资产。</p>
+</article>
+<article class="item" data-src="hackernews">
+<h3><a href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html" target="_blank" rel="noopener">Don&#x27;t pay Claude API rates</a></h3>
+<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 981 分</span><span class="tag">💬 448</span><span class="date">12-20</span></p>
+<p class="sum">探讨通过本地部署开源模型或使用更具性价比的推理方案，替代高昂的 Claude API 调用成本。</p>
+<p class="why">为什么值得看：考察成本优化能力，需掌握模型选型策略、推理成本分析以及在生产环境中平衡模型性能与 API 费用的方法。</p>
+</article>
+<h2>🔁 重复 / 相似提醒（6）</h2>
+<blockquote><p>以下条目此前推荐过，或与历史条目高度相似，仅列出供参考。</p></blockquote>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/StanislavV01/pdfctx" target="_blank" rel="noopener">StanislavV01/pdfctx</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 1035</span><span class="tag">Python</span><span class="tag">新建 2026-11-27</span><span class="date">11-27</span></p>
+<p class="sum">pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。</p>
+<p class="why">为什么值得看：属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。</p>
+<p class="dup">🔁 已于 2026-12-21 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">microsoft/FreeHand</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 14016</span><span class="tag">Python</span><span class="tag">新建 2026-11-17</span><span class="date">11-17</span></p>
+<p class="sum">Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。</p>
+<p class="why">为什么值得看：Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。</p>
+<p class="dup">🔁 已于 2026-12-21 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 35049</span><span class="tag">Rust</span><span class="tag">新建 2026-12-02</span><span class="date">12-03</span></p>
+<p class="sum">Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。</p>
+<p class="why">为什么值得看：Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。</p>
+<p class="dup">🔁 已于 2026-12-21 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/EL4CTEO/fast-anything" target="_blank" rel="noopener">EL4CTEO/fast-anything</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 8130</span><span class="tag">Rust</span><span class="tag">新建 2026-11-21</span><span class="date">11-21</span></p>
+<p class="sum">fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。</p>
+<p class="why">为什么值得看：属于性能工程与 AI 辅助开发，可学习如何构建「分析-重写-验证」的自动化性能优化流水线，提升生产环境代码执行效率。</p>
+<p class="dup">🔁 已于 2026-12-21 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G" target="_blank" rel="noopener">andrewngcanton-gif/MCP-SuperAssistant-G</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 1017</span><span class="tag">TypeScript</span><span class="tag">新建 2026-11-25</span><span class="date">11-25</span></p>
+<p class="sum">基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。</p>
+<p class="why">为什么值得看：Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。</p>
+<p class="dup">🔁 已于 2026-12-21 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/synvia-corp/Open-Higgsfield" target="_blank" rel="noopener">synvia-corp/Open-Higgsfield</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 382</span><span class="tag">JavaScript</span><span class="tag">新建 2026-12-04</span><span class="date">12-04</span></p>
+<p class="sum">Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。</p>
+<p class="why">为什么值得看：多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。</p>
+<p class="dup">🔁 已于 2026-12-16 推荐过</p>
+</article>
+<p class="meta" style="margin-top:26px">永久链接：<a href="https://aivulcan.de5.net/d/2026-12-22">https://aivulcan.de5.net/d/2026-12-22</a></p>
+<footer>
+<p>AI 前沿日报 · 由 GitHub Actions 每天 16:00 (CST) 自动生成 · 内容版权归原作者所有，链接均为原始出处</p>
+</footer>
+</div>
+</body>
+</html>

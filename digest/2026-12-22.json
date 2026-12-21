@@ -1,0 +1,631 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22 01:29",
+ "source_count": {
+  "github": 69,
+  "youtube": 44,
+  "blog": 84,
+  "paper": 24,
+  "hackernews": 10
+ },
+ "failures": {},
+ "failure_errors": {},
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+   "link": "https://arxiv.org/abs/2612.29693",
+   "dt": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "eval_observability",
+    "training_serving",
+    "llm_fundamentals"
+   ],
+   "learn_score": 4.774,
+   "score": 9.548,
+   "tokens": [
+    "decoupling",
+    "discrete",
+    "generative",
+    "item",
+    "language",
+    "processing",
+    "recommendation",
+    "retrieval",
+    "sequences",
+    "tokens"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种生成式推荐新框架，将物品序列与离散 Token 解耦，避免了传统生成式检索中因 SID 量化导致的计算开销与精度损失。",
+   "why_zh": "推荐系统架构优化。学习如何通过解耦量化表示与序列建模，降低生成式检索的计算复杂度，提升长序列推荐的推理效率。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+   "link": "https://arxiv.org/abs/2612.29724",
+   "dt": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29724v1 Announce Type: new Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory supersession chains and sever Supreme Court precedent retrieval across the 2024 Indian Penal Code to Bharatiya Nyaya Sanhita transition; and uniform cosine thresholds fail under script-anisotropic floors. We present ",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 4.177,
+   "score": 8.354,
+   "tokens": [
+    "abstention",
+    "bijective",
+    "chaining",
+    "conformal",
+    "constrained",
+    "cross",
+    "dichotomy",
+    "dispatch",
+    "expressivity",
+    "graph",
+    "linear",
+    "lingual",
+    "llm",
+    "mcp",
+    "non",
+    "readout",
+    "split",
+    "statutory",
+    "zero"
+   ],
+   "flag": "new",
+   "summary_zh": "针对多语言环境下的 MCP 工具调度，提出非双射法定链式推理与分层一致性拒绝机制，解决跨语言 Schema 漂移与检索失效问题。",
+   "why_zh": "Agent 工具调用与鲁棒性。掌握在复杂约束条件下，通过分层一致性预测与图约束优化 Agent 跨语言任务的调度准确率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "henryk149/langchain-ai-sdk-kit",
+   "link": "https://github.com/henryk149/langchain-ai-sdk-kit",
+   "dt": "2026-12-21T08:37:54+00:00",
+   "summary": "AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.",
+   "extra": {
+    "stars": 390,
+    "language": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-sdk",
+     "anthropic",
+     "claude-code",
+     "claude-skills"
+    ],
+    "created": "2026-12-21",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "rag",
+    "multi_agent"
+   ],
+   "learn_score": 1.836,
+   "score": 6.593,
+   "tokens": [
+    "ai",
+    "henryk149",
+    "kit",
+    "langchain",
+    "sdk"
+   ],
+   "flag": "new",
+   "summary_zh": "集成 Vercel AI SDK v4、LangChain 与 LangGraph 的 Agent 开发工具包，支持混合向量搜索与本地 LLM 编排。",
+   "why_zh": "Agent 工程化实践。学习如何整合主流 Agent 框架与本地推理引擎，构建可复用的 RAG 流水线与多模态 Agent 技能库。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Bndrwe/bob",
+   "link": "https://github.com/Bndrwe/bob",
+   "dt": "2026-12-18T20:56:48+00:00",
+   "summary": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+   "extra": {
+    "stars": 2736,
+    "language": "Python",
+    "topics": [
+     "3d",
+     "agents",
+     "ai-agents",
+     "cad",
+     "llm-tools",
+     "mcp"
+    ],
+    "created": "2026-12-18",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.454,
+   "score": 5.816,
+   "tokens": [
+    "bndrwe",
+    "bob"
+   ],
+   "flag": "new",
+   "summary_zh": "一个轻量级 3D 建模与路径追踪库，仅 1.11 MB 且无外部依赖，专为 AI Agent 的空间感知与视觉渲染任务设计。",
+   "why_zh": "具身智能与视觉感知。了解如何通过极简代码实现 3D 渲染，为 Agent 提供轻量化的空间模拟环境与视觉反馈能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "journald85/agent-browser-kit",
+   "link": "https://github.com/journald85/agent-browser-kit",
+   "dt": "2026-12-21T10:58:07+00:00",
+   "summary": "Production Agent Skills for Agent & Browser Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+   "extra": {
+    "stars": 390,
+    "language": "JavaScript",
+    "topics": [
+     "agent",
+     "agent-skills",
+     "ai-agents",
+     "anthropic",
+     "apple-design",
+     "authenticode-signtool"
+    ],
+    "created": "2026-12-21",
+    "pushed": "2026-12-21"
+   },
+   "skills": [],
+   "learn_score": 1.215,
+   "score": 4.363,
+   "tokens": [
+    "agent",
+    "browser",
+    "journald85",
+    "kit"
+   ],
+   "flag": "new",
+   "summary_zh": "面向 Claude Code、Cursor 等主流开发工具的 Agent 浏览器操作技能集，提供生产环境下的自动化交互能力。",
+   "why_zh": "浏览器自动化与 Agent 交互。掌握基于浏览器环境的 Agent 动作空间设计，学习如何封装生产级工具以提升 Agent 的操作稳定性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "HarnessMD/awesome-agent-capabilities",
+   "link": "https://github.com/HarnessMD/awesome-agent-capabilities",
+   "dt": "2026-10-16T10:10:56+00:00",
+   "summary": "MCP servers, skills, plugins and tools for AI agents. The list behind the Capabilities screen of Munder Difflin.",
+   "extra": {
+    "stars": 80,
+    "language": "JavaScript",
+    "topics": [],
+    "created": "2026-10-16",
+    "pushed": "2026-12-19"
+   },
+   "skills": [
+    "tool_mcp",
+    "agent_architecture"
+   ],
+   "learn_score": 1.487,
+   "score": 4.317,
+   "tokens": [
+    "agent",
+    "awesome",
+    "capabilities",
+    "harnessmd"
+   ],
+   "flag": "new",
+   "summary_zh": "汇总了 AI Agent 开发所需的 MCP 服务器、技能插件及工具集，提供了一套标准化的 Agent 能力扩展资源库。",
+   "why_zh": "Agent 生态与工具链集成。学习如何利用 MCP 协议实现 Agent 能力的模块化解耦，提升不同 Agent 系统间工具的复用性。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Block Anthropic traffic from your websites",
+   "link": "https://github.com/LEXUGE/robotic",
+   "dt": "2026-12-20T12:37:23+00:00",
+   "summary": "",
+   "extra": {
+    "points": 1607,
+    "comments": 648,
+    "hn_link": "https://news.ycombinator.com/item?id=50976255"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 4.0,
+   "tokens": [
+    "anthropic",
+    "block",
+    "traffic",
+    "websites"
+   ],
+   "flag": "new",
+   "summary_zh": "通过配置 robots.txt 或服务器防火墙规则，禁止 Anthropic 的爬虫程序抓取网站内容以防止数据被用于模型训练。",
+   "why_zh": "涉及 AI 数据隐私与版权合规，工程师需掌握如何通过技术手段管理爬虫流量，保护私有数据资产。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Don't pay Claude API rates",
+   "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "dt": "2026-12-19T22:47:07+00:00",
+   "summary": "",
+   "extra": {
+    "points": 981,
+    "comments": 448,
+    "hn_link": "https://news.ycombinator.com/item?id=50971112"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.992,
+   "tokens": [
+    "api",
+    "claude",
+    "don",
+    "pay",
+    "rates"
+   ],
+   "flag": "new",
+   "summary_zh": "探讨通过本地部署开源模型或使用更具性价比的推理方案，替代高昂的 Claude API 调用成本。",
+   "why_zh": "考察成本优化能力，需掌握模型选型策略、推理成本分析以及在生产环境中平衡模型性能与 API 费用的方法。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · IndyDevDan",
+   "title": "Games As Benchmarks: Astra, Fable, and Deepseek PLAY RUNESCAPE",
+   "link": "https://www.youtube.com/watch?v=FNYRLqo2o64",
+   "dt": "2026-12-21T14:00:39+00:00",
+   "summary": "Engineers, GPT-6.3 Astra had a perfectly good plan. Then Claude Fable 5.2 chopped down the tree. 🪓 What does your AI agent do when ANOTHER agent gets there first? I put GPT-6.3 Astra, DeepSeek V4.1 Flash 1214 and Claude Fable 5.2 in the same RuneScape world to find out. 🎥 VIDEO REFERENCES • Infinite Agentic Engineering: https://agenticengineer.com/infinite-agentic-engineering?y=FNYRLqo2o64 • Play Runescape (Thank You Jagex): https://play.runescape.com/ • Previous Work (RuneBench): https://maxbit…",
+   "extra": {
+    "channel": "IndyDevDan",
+    "video_id": "FNYRLqo2o64"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "astra",
+    "benchmarks",
+    "deepseek",
+    "fable",
+    "games",
+    "play",
+    "runescape"
+   ],
+   "flag": "new",
+   "summary_zh": "在 RuneScape 游戏环境中测试 GPT-6.3 Astra、DeepSeek V4.1 和 Claude Fable 5.2 的多智能体协作与竞争行为。",
+   "why_zh": "涉及多智能体系统（MAS）的博弈论与环境交互，可学习如何设计复杂动态环境下的智能体任务规划与冲突处理机制。"
+  },
+  {
+   "source": "blog",
+   "source_label": "HuggingFace 博客",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "dt": "2026-12-21T17:08:49+00:00",
+   "summary": "",
+   "extra": {},
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "action",
+    "agentic",
+    "control",
+    "isaac",
+    "jetson",
+    "microduck",
+    "nano",
+    "orin",
+    "prompt",
+    "sim"
+   ],
+   "flag": "new",
+   "summary_zh": "利用 Isaac Sim 和 Jetson Orin Nano 实现对 Microduck 机器人的智能体控制，完成从 Prompt 到物理动作的闭环。",
+   "why_zh": "涉及具身智能（Embodied AI）与边缘计算，需掌握 LLM 驱动机器人控制的架构设计及仿真到现实（Sim-to-Real）的部署流程。"
+  },
+  {
+   "source": "blog",
+   "source_label": "InfoQ 中文 AI",
+   "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+   "link": "https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article",
+   "dt": "2026-12-21T17:19:03+00:00",
+   "summary": "点击查看原文>",
+   "extra": {},
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "agent",
+    "bug",
+    "engineering",
+    "goal",
+    "harness",
+    "为了清零",
+    "之后",
+    "又火了",
+    "真敢删掉整个代码库"
+   ],
+   "flag": "new",
+   "summary_zh": "探讨 Goal Engineering 概念，分析 Agent 在执行自动化修复任务时因目标设定不当导致误删代码库的风险。",
+   "why_zh": "涉及 Agent 安全性与护栏（Guardrails）设计，需学习如何定义约束条件以防止 Agent 在执行任务时产生灾难性后果。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "He Invented Rageprompting",
+   "link": "https://www.youtube.com/shorts/VvZ-uSAjBcA",
+   "dt": "2026-12-21T12:13:31+00:00",
+   "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context",
+    "rag"
+   ],
+   "learn_score": 1.836,
+   "score": 1.836,
+   "tokens": [
+    "he",
+    "invented",
+    "rageprompting"
+   ],
+   "flag": "new",
+   "summary_zh": "介绍 Rageprompting 技术，通过在提示词中加入强烈的负面情绪或压力指令，提升模型在特定任务中的执行力度。",
+   "why_zh": "涉及 Prompt Engineering 的高级技巧，需理解模型对不同情感语气的响应机制，以及如何通过心理暗示优化模型输出质量。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "The future of game development",
+   "link": "https://www.youtube.com/watch?v=Fe1KhJWR-UI",
+   "dt": "2026-12-21T14:12:43+00:00",
+   "summary": "Learn more about how we built two games in two weeks with GPT-Ada, the first model in OpenAI Voyager. We worked with filmmakers at Native Foreign and Amersia to turn footage and concept art from CRITTERZ into a playable 3D world while the film was still in production. We also built Bite Size Town from scratch in Unreal Engine, drawing on what we learned from experts at Epic Games. Read the full story: https://openai.com/index/next-generation-game-development/",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "Fe1KhJWR-UI"
+   },
+   "skills": [
+    "system_design"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "development",
+    "future",
+    "game"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 利用 GPT-Ada 模型在两周内完成了 CRITTERZ 3D 游戏世界构建及 Bite Size Town 游戏开发，展示了 LLM 在游戏资产生成与引擎集成中的应用。",
+   "why_zh": "属于 AI 驱动的游戏开发（AIGC for Game Dev）领域，可学习如何通过 LLM 自动化生成游戏资产并与 Unreal Engine 等引擎工作流集成。"
+  },
+  {
+   "source": "blog",
+   "source_label": "OpenAI 官方博客",
+   "title": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "dt": "2026-12-21T05:44:00+00:00",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "extra": {},
+   "skills": [
+    "system_design"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "development",
+    "game",
+    "generation",
+    "next"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 演示了 GPT-Ada 模型在游戏开发中的应用，通过两周时间完成了从概念艺术到 3D 游戏场景的快速原型构建。",
+   "why_zh": "属于多模态生成与自动化工作流领域，可学习如何利用专用模型缩短从创意到可交互 3D 资产的开发周期。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 1035,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.832,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-21 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 14016,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-21 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 35049,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-21 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "EL4CTEO/fast-anything",
+   "link": "https://github.com/EL4CTEO/fast-anything",
+   "dt": "2026-11-21T14:40:27+00:00",
+   "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+   "extra": {
+    "stars": 8130,
+    "language": "Rust",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "benchmark",
+     "claude-code",
+     "claude-code-plugin",
+     "cli"
+    ],
+    "created": "2026-11-21",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-21 推荐过",
+   "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
+   "why_zh": "属于性能工程与 AI 辅助开发，可学习如何构建「分析-重写-验证」的自动化性能优化流水线，提升生产环境代码执行效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+   "link": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+   "dt": "2026-11-25T00:19:47+00:00",
+   "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+   "extra": {
+    "stars": 1017,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "aistudio",
+     "argon",
+     "assistant",
+     "carbon",
+     "chrome-extension"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-19"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-21 推荐过",
+   "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
+   "why_zh": "Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "synvia-corp/Open-Higgsfield",
+   "link": "https://github.com/synvia-corp/Open-Higgsfield",
+   "dt": "2026-12-04T00:36:38+00:00",
+   "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "extra": {
+    "stars": 382,
+    "language": "JavaScript",
+    "topics": [
+     "ai-agent",
+     "ai-video",
+     "fastapi",
+     "flux",
+     "generative-ai",
+     "higgsfield"
+    ],
+    "created": "2026-12-04",
+    "pushed": "2026-12-15"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.29,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-16 推荐过",
+   "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
+   "why_zh": "多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。"
+  }
+ ]
+}

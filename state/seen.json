@@ -10996,7 +10996,7 @@
   },
   "https://github.com/EL4CTEO/fast-anything": {
    "title": "EL4CTEO/fast-anything",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "tokens": [],
    "source": "github",
    "summary_zh": "fast-anything 提供了一套性能优化工作流，通过分析 Python、Node 或 Ruby 应用瓶颈，利用编码智能体将热点函数重写为 Rust 实现。",
@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -13768,7 +13768,7 @@
   },
   "https://github.com/synvia-corp/Open-Higgsfield": {
    "title": "synvia-corp/Open-Higgsfield",
-   "date": "2026-12-16",
+   "date": "2026-12-22",
    "tokens": [],
    "source": "github",
    "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
@@ -15069,7 +15069,7 @@
   },
   "https://github.com/StanislavV01/pdfctx": {
    "title": "StanislavV01/pdfctx",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "tokens": [],
    "source": "github",
    "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
@@ -15292,7 +15292,7 @@
   },
   "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G": {
    "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "tokens": [],
    "source": "github",
    "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
@@ -16495,7 +16495,222 @@
    "source": "youtube",
    "summary_zh": "OpenAI 展示了 Built for ChatGPT Hackathon 的 82 个项目，涵盖从物理空间计算到医疗影像 3D 重建等多种垂直领域应用。",
    "why_zh": "属于 Agent 场景化开发范畴，可学习如何利用 ChatGPT 的插件生态与特定领域 API 结合，解决复杂业务逻辑的自动化处理问题。"
+  },
+  "https://arxiv.org/abs/2612.29693": {
+   "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+   "date": "2026-12-22",
+   "tokens": [
+    "decoupling",
+    "discrete",
+    "generative",
+    "item",
+    "language",
+    "processing",
+    "recommendation",
+    "retrieval",
+    "sequences",
+    "tokens"
+   ],
+   "source": "paper",
+   "summary_zh": "提出一种生成式推荐新框架，将物品序列与离散 Token 解耦，避免了传统生成式检索中因 SID 量化导致的计算开销与精度损失。",
+   "why_zh": "推荐系统架构优化。学习如何通过解耦量化表示与序列建模，降低生成式检索的计算复杂度，提升长序列推荐的推理效率。"
+  },
+  "https://arxiv.org/abs/2612.29724": {
+   "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+   "date": "2026-12-22",
+   "tokens": [
+    "abstention",
+    "bijective",
+    "chaining",
+    "conformal",
+    "constrained",
+    "cross",
+    "dichotomy",
+    "dispatch",
+    "expressivity",
+    "graph",
+    "linear",
+    "lingual",
+    "llm",
+    "mcp",
+    "non",
+    "readout",
+    "split",
+    "statutory",
+    "zero"
+   ],
+   "source": "paper",
+   "summary_zh": "针对多语言环境下的 MCP 工具调度，提出非双射法定链式推理与分层一致性拒绝机制，解决跨语言 Schema 漂移与检索失效问题。",
+   "why_zh": "Agent 工具调用与鲁棒性。掌握在复杂约束条件下，通过分层一致性预测与图约束优化 Agent 跨语言任务的调度准确率。"
+  },
+  "https://github.com/henryk149/langchain-ai-sdk-kit": {
+   "title": "henryk149/langchain-ai-sdk-kit",
+   "date": "2026-12-22",
+   "tokens": [
+    "ai",
+    "henryk149",
+    "kit",
+    "langchain",
+    "sdk"
+   ],
+   "source": "github",
+   "summary_zh": "集成 Vercel AI SDK v4、LangChain 与 LangGraph 的 Agent 开发工具包，支持混合向量搜索与本地 LLM 编排。",
+   "why_zh": "Agent 工程化实践。学习如何整合主流 Agent 框架与本地推理引擎，构建可复用的 RAG 流水线与多模态 Agent 技能库。"
+  },
+  "https://github.com/Bndrwe/bob": {
+   "title": "Bndrwe/bob",
+   "date": "2026-12-22",
+   "tokens": [
+    "bndrwe",
+    "bob"
+   ],
+   "source": "github",
+   "summary_zh": "一个轻量级 3D 建模与路径追踪库，仅 1.11 MB 且无外部依赖，专为 AI Agent 的空间感知与视觉渲染任务设计。",
+   "why_zh": "具身智能与视觉感知。了解如何通过极简代码实现 3D 渲染，为 Agent 提供轻量化的空间模拟环境与视觉反馈能力。"
+  },
+  "https://github.com/journald85/agent-browser-kit": {
+   "title": "journald85/agent-browser-kit",
+   "date": "2026-12-22",
+   "tokens": [
+    "agent",
+    "browser",
+    "journald85",
+    "kit"
+   ],
+   "source": "github",
+   "summary_zh": "面向 Claude Code、Cursor 等主流开发工具的 Agent 浏览器操作技能集，提供生产环境下的自动化交互能力。",
+   "why_zh": "浏览器自动化与 Agent 交互。掌握基于浏览器环境的 Agent 动作空间设计，学习如何封装生产级工具以提升 Agent 的操作稳定性。"
+  },
+  "https://github.com/HarnessMD/awesome-agent-capabilities": {
+   "title": "HarnessMD/awesome-agent-capabilities",
+   "date": "2026-12-22",
+   "tokens": [
+    "agent",
+    "awesome",
+    "capabilities",
+    "harnessmd"
+   ],
+   "source": "github",
+   "summary_zh": "汇总了 AI Agent 开发所需的 MCP 服务器、技能插件及工具集，提供了一套标准化的 Agent 能力扩展资源库。",
+   "why_zh": "Agent 生态与工具链集成。学习如何利用 MCP 协议实现 Agent 能力的模块化解耦，提升不同 Agent 系统间工具的复用性。"
+  },
+  "https://github.com/LEXUGE/robotic": {
+   "title": "Block Anthropic traffic from your websites",
+   "date": "2026-12-22",
+   "tokens": [
+    "anthropic",
+    "block",
+    "traffic",
+    "websites"
+   ],
+   "source": "hackernews",
+   "summary_zh": "通过配置 robots.txt 或服务器防火墙规则，禁止 Anthropic 的爬虫程序抓取网站内容以防止数据被用于模型训练。",
+   "why_zh": "涉及 AI 数据隐私与版权合规，工程师需掌握如何通过技术手段管理爬虫流量，保护私有数据资产。"
+  },
+  "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": {
+   "title": "Don't pay Claude API rates",
+   "date": "2026-12-22",
+   "tokens": [
+    "api",
+    "claude",
+    "don",
+    "pay",
+    "rates"
+   ],
+   "source": "hackernews",
+   "summary_zh": "探讨通过本地部署开源模型或使用更具性价比的推理方案，替代高昂的 Claude API 调用成本。",
+   "why_zh": "考察成本优化能力，需掌握模型选型策略、推理成本分析以及在生产环境中平衡模型性能与 API 费用的方法。"
+  },
+  "https://www.youtube.com/watch?v=FNYRLqo2o64": {
+   "title": "Games As Benchmarks: Astra, Fable, and Deepseek PLAY RUNESCAPE",
+   "date": "2026-12-22",
+   "tokens": [
+    "astra",
+    "benchmarks",
+    "deepseek",
+    "fable",
+    "games",
+    "play",
+    "runescape"
+   ],
+   "source": "youtube",
+   "summary_zh": "在 RuneScape 游戏环境中测试 GPT-6.3 Astra、DeepSeek V4.1 和 Claude Fable 5.2 的多智能体协作与竞争行为。",
+   "why_zh": "涉及多智能体系统（MAS）的博弈论与环境交互，可学习如何设计复杂动态环境下的智能体任务规划与冲突处理机制。"
+  },
+  "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck": {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "date": "2026-12-22",
+   "tokens": [
+    "action",
+    "agentic",
+    "control",
+    "isaac",
+    "jetson",
+    "microduck",
+    "nano",
+    "orin",
+    "prompt",
+    "sim"
+   ],
+   "source": "blog",
+   "summary_zh": "利用 Isaac Sim 和 Jetson Orin Nano 实现对 Microduck 机器人的智能体控制，完成从 Prompt 到物理动作的闭环。",
+   "why_zh": "涉及具身智能（Embodied AI）与边缘计算，需掌握 LLM 驱动机器人控制的架构设计及仿真到现实（Sim-to-Real）的部署流程。"
+  },
+  "https://www.infoq.cn/article/rgtQHz6pDNcaW2rNQPFh?utm_source=rss&utm_medium=article": {
+   "title": "继 Harness 之后，Goal Engineering 又火了？为了清零 Bug，Agent 真敢删掉整个代码库",
+   "date": "2026-12-22",
+   "tokens": [
+    "agent",
+    "bug",
+    "engineering",
+    "goal",
+    "harness",
+    "为了清零",
+    "之后",
+    "又火了",
+    "真敢删掉整个代码库"
+   ],
+   "source": "blog",
+   "summary_zh": "探讨 Goal Engineering 概念，分析 Agent 在执行自动化修复任务时因目标设定不当导致误删代码库的风险。",
+   "why_zh": "涉及 Agent 安全性与护栏（Guardrails）设计，需学习如何定义约束条件以防止 Agent 在执行任务时产生灾难性后果。"
+  },
+  "https://www.youtube.com/shorts/VvZ-uSAjBcA": {
+   "title": "He Invented Rageprompting",
+   "date": "2026-12-22",
+   "tokens": [
+    "he",
+    "invented",
+    "rageprompting"
+   ],
+   "source": "youtube",
+   "summary_zh": "介绍 Rageprompting 技术，通过在提示词中加入强烈的负面情绪或压力指令，提升模型在特定任务中的执行力度。",
+   "why_zh": "涉及 Prompt Engineering 的高级技巧，需理解模型对不同情感语气的响应机制，以及如何通过心理暗示优化模型输出质量。"
+  },
+  "https://www.youtube.com/watch?v=Fe1KhJWR-UI": {
+   "title": "The future of game development",
+   "date": "2026-12-22",
+   "tokens": [
+    "development",
+    "future",
+    "game"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 利用 GPT-Ada 模型在两周内完成了 CRITTERZ 3D 游戏世界构建及 Bite Size Town 游戏开发，展示了 LLM 在游戏资产生成与引擎集成中的应用。",
+   "why_zh": "属于 AI 驱动的游戏开发（AIGC for Game Dev）领域，可学习如何通过 LLM 自动化生成游戏资产并与 Unreal Engine 等引擎工作流集成。"
+  },
+  "https://openai.com/index/next-generation-game-development": {
+   "title": "The next generation of game development",
+   "date": "2026-12-22",
+   "tokens": [
+    "development",
+    "game",
+    "generation",
+    "next"
+   ],
+   "source": "blog",
+   "summary_zh": "OpenAI 演示了 GPT-Ada 模型在游戏开发中的应用，通过两周时间完成了从概念艺术到 3D 游戏场景的快速原型构建。",
+   "why_zh": "属于多模态生成与自动化工作流领域，可学习如何利用专用模型缩短从创意到可交互 3D 资产的开发周期。"
   }
  },
- "updated": "2026-12-20T16:55:43.601881+00:00"
+ "updated": "2026-12-21T17:29:25.011024+00:00"
 }
