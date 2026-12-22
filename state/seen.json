@@ -9887,7 +9887,7 @@
   },
   "https://github.com/mdiri-ai/SoduWork": {
    "title": "mdiri-ai/SoduWork",
-   "date": "2026-12-09",
+   "date": "2026-12-23",
    "tokens": [],
    "source": "github",
    "summary_zh": "SoduWork 是一个支持多 Agent 协作、多任务编排且可自托管的 AI 原生引擎，旨在为团队提供统一的 Agent 运行与管理基础设施。",
@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -14856,10 +14856,8 @@
   },
   "https://github.com/mirabase/mirabase": {
    "title": "mirabase/mirabase",
-   "date": "2026-12-14",
-   "tokens": [
-    "mirabase"
-   ],
+   "date": "2026-12-23",
+   "tokens": [],
    "source": "github",
    "summary_zh": "构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。",
    "why_zh": "Agent 记忆系统技能点。学习如何设计多 Agent 协作下的上下文共享架构，掌握 RAG 与长短期记忆存储的工程化实现。"
@@ -15069,7 +15067,7 @@
   },
   "https://github.com/StanislavV01/pdfctx": {
    "title": "StanislavV01/pdfctx",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "tokens": [],
    "source": "github",
    "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
@@ -15292,7 +15290,7 @@
   },
   "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G": {
    "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "tokens": [],
    "source": "github",
    "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
@@ -16710,7 +16708,226 @@
    "source": "blog",
    "summary_zh": "OpenAI 演示了 GPT-Ada 模型在游戏开发中的应用，通过两周时间完成了从概念艺术到 3D 游戏场景的快速原型构建。",
    "why_zh": "属于多模态生成与自动化工作流领域，可学习如何利用专用模型缩短从创意到可交互 3D 资产的开发周期。"
+  },
+  "https://news.ycombinator.com/item?id=51002896": {
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "date": "2026-12-23",
+   "tokens": [
+    "ask",
+    "claude",
+    "code",
+    "did",
+    "hn",
+    "move",
+    "where"
+   ],
+   "source": "hackernews",
+   "summary_zh": "开发者讨论 Claude Code 因安全限制调整后的替代方案，探讨 Agent 编码工具的付费模式与自动化测试框架选择。",
+   "why_zh": "考察 Agent 工程化落地能力，重点在于评估不同编码 Agent 的鲁棒性、安全性约束及生产环境下的工作流集成方案。"
+  },
+  "https://arxiv.org/abs/2612.31537": {
+   "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+   "date": "2026-12-23",
+   "tokens": [
+    "agent",
+    "ai",
+    "architectures",
+    "avatar",
+    "counselor",
+    "first",
+    "integrating",
+    "large",
+    "models",
+    "multi",
+    "powered",
+    "privacy",
+    "retention",
+    "sbirt",
+    "virtual",
+    "zero"
+   ],
+   "source": "paper",
+   "summary_zh": "提出一种基于零留存架构的隐私优先多智能体虚拟咨询系统，通过大模型与虚拟人结合实现 SBIRT 临床筛查。",
+   "why_zh": "涉及隐私计算与多智能体架构设计，可学习如何在医疗等敏感领域通过架构隔离实现合规性与交互体验的平衡。"
+  },
+  "https://github.com/Ramakm/agentic-ai-from-scratch": {
+   "title": "Ramakm/agentic-ai-from-scratch",
+   "date": "2026-12-23",
+   "tokens": [
+    "agentic",
+    "ai",
+    "ramakm",
+    "scratch"
+   ],
+   "source": "github",
+   "summary_zh": "提供从零构建 Agentic AI 的学习路径与实践项目，涵盖智能体开发的核心组件与部署流程。",
+   "why_zh": "适合梳理 Agent 开发全栈技能树，重点掌握 ReAct 循环、工具调用与记忆管理等基础模块的实现逻辑。"
+  },
+  "https://huggingface.co/papers/2612.31817": {
+   "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+   "date": "2026-12-23",
+   "tokens": [
+    "contrastive",
+    "drift",
+    "filtering",
+    "fine",
+    "hoc",
+    "lora",
+    "post",
+    "repair",
+    "space",
+    "surgery",
+    "tuning",
+    "weight"
+   ],
+   "source": "paper",
+   "summary_zh": "提出一种对比过滤算法，用于修复 LoRA 微调导致的模型能力漂移，解决微调后通用推理与对齐能力下降问题。",
+   "why_zh": "属于模型微调与对齐优化领域，学习如何通过权重空间手术修复模型退化，提升微调后的模型鲁棒性。"
+  },
+  "https://github.com/ThreatDefence/agentic-attack-detections": {
+   "title": "ThreatDefence/agentic-attack-detections",
+   "date": "2026-12-23",
+   "tokens": [
+    "agentic",
+    "attack",
+    "detections",
+    "threatdefence"
+   ],
+   "source": "github",
+   "summary_zh": "开源针对 AI Agent 攻击框架的检测规则库，包含多种云环境下的诱饵配置与多平台威胁检测策略。",
+   "why_zh": "涉及 AI 安全与防御工程，学习如何构建针对 Agent 恶意行为的监控体系及多维度威胁情报分析方法。"
+  },
+  "https://github.com/clipy-recorder/clipy": {
+   "title": "clipy-recorder/clipy",
+   "date": "2026-12-23",
+   "tokens": [
+    "clipy",
+    "recorder"
+   ],
+   "source": "github",
+   "summary_zh": "开源 AI 原生屏幕录制工具，自动提取录屏文本、关键时刻与截图，为 Claude Code 等 Agent 提供上下文输入。",
+   "why_zh": "涉及多模态数据采集与 Agent 上下文工程，学习如何通过结构化数据增强 Agent 对复杂操作场景的理解能力。"
+  },
+  "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27": {
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "date": "2026-12-23",
+   "tokens": [
+    "access",
+    "audit",
+    "claude",
+    "defense",
+    "finish",
+    "my",
+    "own",
+    "website",
+    "without",
+    "won",
+    "xss"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Claude 在进行 XSS 安全审计时因触发安全策略 Defense Access 拒绝执行任务，反映了模型在处理敏感安全测试时的合规性限制。",
+   "why_zh": "属于 AI 安全对齐与红队测试领域，可探讨如何通过提示词工程绕过合规性限制或在受控环境下进行安全审计。"
+  },
+  "https://github.com/Betelgeuse-AI/Betelgeuse": {
+   "title": "Betelgeuse-AI/Betelgeuse",
+   "date": "2026-12-23",
+   "tokens": [
+    "ai",
+    "betelgeuse"
+   ],
+   "source": "github",
+   "summary_zh": "Betelgeuse 是一个针对消费级显卡优化的 MoE 推理框架，通过将密集计算保留在 GPU，按需动态调度专家模型进出 VRAM。",
+   "why_zh": "属于大模型推理优化技能点，学习如何通过显存分层管理和动态专家调度在有限硬件资源上运行超大规模模型。"
+  },
+  "https://www.youtube.com/watch?v=LUknbl8bMIQ": {
+   "title": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
+   "date": "2026-12-23",
+   "tokens": [
+    "agent",
+    "agents",
+    "ai",
+    "bad",
+    "experience",
+    "great",
+    "ones",
+    "separates"
+   ],
+   "source": "youtube",
+   "summary_zh": "AI Agent 评估应从单轮响应转向全链路对话体验，通过评估用户纠错频率和任务完成效率来衡量 Agent 的实际可用性。",
+   "why_zh": "属于 Agent 系统设计与评估技能点，学习如何构建多轮对话评估指标，避免单一指标导致的指标虚高问题。"
+  },
+  "https://www.youtube.com/shorts/BbKQhCT911c": {
+   "title": "🚨 Claude just got a MASSIVE upgrade!",
+   "date": "2026-12-23",
+   "tokens": [
+    "claude",
+    "got",
+    "just",
+    "massive",
+    "upgrade"
+   ],
+   "source": "youtube",
+   "summary_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，在基准测试、推理能力及 3D 可视化方面提升显著，但安全审查机制更为严格。",
+   "why_zh": "属于模型选型与工程实践技能点，了解最新模型在复杂推理任务中的表现及安全策略对开发工作流的影响。"
+  },
+  "https://www.youtube.com/watch?v=8uLH3ik23T0": {
+   "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+   "date": "2026-12-23",
+   "tokens": [
+    "ai",
+    "claude",
+    "confusing",
+    "ever",
+    "opus",
+    "used",
+    "ve"
+   ],
+   "source": "youtube",
+   "summary_zh": "Claude Opus 5.6 在复杂代码生成任务中表现出极高效率，但在长逻辑链条和多步骤协作中仍存在幻觉，需人工介入校验。",
+   "why_zh": "属于 AI 辅助编程与工程落地技能点，学习如何通过分步任务拆解和人工校验机制来规避大模型在复杂工程中的不确定性。"
+  },
+  "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/": {
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "date": "2026-12-23",
+   "tokens": [
+    "discovery",
+    "embedding",
+    "free",
+    "google",
+    "shopping",
+    "topic"
+   ],
+   "source": "blog",
+   "summary_zh": "Google Shopping 提出一种无需 Embedding 的主题发现方法，通过直接处理大规模商品数据实现高效的分类与聚类。",
+   "why_zh": "属于推荐系统与搜索算法技能点，学习在海量数据场景下如何通过非向量化手段降低计算复杂度并提升主题发现的准确性。"
+  },
+  "https://simonwillison.net/2026/Dec/21/datasette-files/": {
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "date": "2026-12-23",
+   "tokens": [
+    "21",
+    "advent",
+    "datasette",
+    "day",
+    "files"
+   ],
+   "source": "blog",
+   "summary_zh": "Datasette Files 插件为 Datasette 数据库引入文件存储与管理功能，支持将文件存储在 BLOB 表、本地文件系统或 S3 对象存储中，并支持批量上传与关联。",
+   "why_zh": "属于数据工程与后端架构技能。学习如何通过插件化架构扩展数据库功能，以及在 SQLite 生态中处理非结构化二进制数据的存储与映射模式。"
+  },
+  "https://bair.berkeley.edu/blog/2026/12/21/population-serving/": {
+   "title": "Learning Continually from Inference Compute",
+   "date": "2026-12-23",
+   "tokens": [
+    "compute",
+    "continually",
+    "inference",
+    "learning"
+   ],
+   "source": "blog",
+   "summary_zh": "BAIR 提出 Population Serving 框架，通过在基础模型上添加高斯噪声生成模型群体，利用推理计算过程实现模型的持续学习与优化。",
+   "why_zh": "属于模型部署与持续学习技能。学习如何利用推理阶段的计算资源进行在线模型演化，掌握通过扰动模型群体提升系统鲁棒性与适应性的工程思路。"
   }
  },
- "updated": "2026-12-21T17:29:25.011024+00:00"
+ "updated": "2026-12-22T17:06:43.572984+00:00"
 }

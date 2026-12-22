@@ -1,0 +1,639 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23 01:06",
+ "source_count": {
+  "github": 67,
+  "youtube": 44,
+  "blog": 86,
+  "paper": 18,
+  "hackernews": 10
+ },
+ "failures": {
+  "export.arxiv.org": 1
+ },
+ "failure_errors": {
+  "export.arxiv.org": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Ask HN: Where did you move to from Claude Code",
+   "link": "https://news.ycombinator.com/item?id=51002896",
+   "dt": "2026-12-22T07:21:28+00:00",
+   "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!",
+   "extra": {
+    "points": 886,
+    "comments": 393,
+    "hn_link": "https://news.ycombinator.com/item?id=51002896"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.295,
+   "score": 9.059,
+   "tokens": [
+    "ask",
+    "claude",
+    "code",
+    "did",
+    "hn",
+    "move",
+    "where"
+   ],
+   "flag": "new",
+   "summary_zh": "开发者讨论 Claude Code 因安全限制调整后的替代方案，探讨 Agent 编码工具的付费模式与自动化测试框架选择。",
+   "why_zh": "考察 Agent 工程化落地能力，重点在于评估不同编码 Agent 的鲁棒性、安全性约束及生产环境下的工作流集成方案。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+   "link": "https://arxiv.org/abs/2612.31537",
+   "dt": "2026-12-22T00:00:00-05:00",
+   "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Mult",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "multi_agent",
+    "system_design"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "agent",
+    "ai",
+    "architectures",
+    "avatar",
+    "counselor",
+    "first",
+    "integrating",
+    "large",
+    "models",
+    "multi",
+    "powered",
+    "privacy",
+    "retention",
+    "sbirt",
+    "virtual",
+    "zero"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种基于零留存架构的隐私优先多智能体虚拟咨询系统，通过大模型与虚拟人结合实现 SBIRT 临床筛查。",
+   "why_zh": "涉及隐私计算与多智能体架构设计，可学习如何在医疗等敏感领域通过架构隔离实现合规性与交互体验的平衡。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Ramakm/agentic-ai-from-scratch",
+   "link": "https://github.com/Ramakm/agentic-ai-from-scratch",
+   "dt": "2026-11-22T14:10:01+00:00",
+   "summary": "Learn Agentic AI from scratch. Learn, build and Ship it for others.",
+   "extra": {
+    "stars": 133,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "agents-llm",
+     "agents-md-template",
+     "agents-sdk",
+     "agents-skills",
+     "agentscope"
+    ],
+    "created": "2026-11-22",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "system_design"
+   ],
+   "learn_score": 1.756,
+   "score": 5.485,
+   "tokens": [
+    "agentic",
+    "ai",
+    "ramakm",
+    "scratch"
+   ],
+   "flag": "new",
+   "summary_zh": "提供从零构建 Agentic AI 的学习路径与实践项目，涵盖智能体开发的核心组件与部署流程。",
+   "why_zh": "适合梳理 Agent 开发全栈技能树，重点掌握 ReAct 循环、工具调用与记忆管理等基础模块的实现逻辑。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+   "link": "https://huggingface.co/papers/2612.31817",
+   "dt": "2026-12-18T19:00:00+00:00",
+   "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a",
+   "extra": {
+    "upvotes": 2,
+    "arxiv": "https://arxiv.org/abs/2612.31817"
+   },
+   "skills": [
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 2.485,
+   "score": 4.97,
+   "tokens": [
+    "contrastive",
+    "drift",
+    "filtering",
+    "fine",
+    "hoc",
+    "lora",
+    "post",
+    "repair",
+    "space",
+    "surgery",
+    "tuning",
+    "weight"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种对比过滤算法，用于修复 LoRA 微调导致的模型能力漂移，解决微调后通用推理与对齐能力下降问题。",
+   "why_zh": "属于模型微调与对齐优化领域，学习如何通过权重空间手术修复模型退化，提升微调后的模型鲁棒性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "ThreatDefence/agentic-attack-detections",
+   "link": "https://github.com/ThreatDefence/agentic-attack-detections",
+   "dt": "2026-11-20T00:06:24+00:00",
+   "summary": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.",
+   "extra": {
+    "stars": 2428,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "ai-security",
+     "blue-team",
+     "deception",
+     "defender-xdr",
+     "detection-engineering"
+    ],
+    "created": "2026-11-20",
+    "pushed": "2026-12-22"
+   },
+   "skills": [
+    "multi_agent"
+   ],
+   "learn_score": 1.239,
+   "score": 4.956,
+   "tokens": [
+    "agentic",
+    "attack",
+    "detections",
+    "threatdefence"
+   ],
+   "flag": "new",
+   "summary_zh": "开源针对 AI Agent 攻击框架的检测规则库，包含多种云环境下的诱饵配置与多平台威胁检测策略。",
+   "why_zh": "涉及 AI 安全与防御工程，学习如何构建针对 Agent 恶意行为的监控体系及多维度威胁情报分析方法。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "clipy-recorder/clipy",
+   "link": "https://github.com/clipy-recorder/clipy",
+   "dt": "2026-11-22T16:08:49+00:00",
+   "summary": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+   "extra": {
+    "stars": 5111,
+    "language": "Rust",
+    "topics": [
+     "agent-readable",
+     "ai-agents",
+     "ai-screen-recorder",
+     "arec",
+     "claude-code",
+     "claude-code-plugin"
+    ],
+    "created": "2026-11-22",
+    "pushed": "2026-12-22"
+   },
+   "skills": [],
+   "learn_score": 1.033,
+   "score": 4.132,
+   "tokens": [
+    "clipy",
+    "recorder"
+   ],
+   "flag": "new",
+   "summary_zh": "开源 AI 原生屏幕录制工具，自动提取录屏文本、关键时刻与截图，为 Claude Code 等 Agent 提供上下文输入。",
+   "why_zh": "涉及多模态数据采集与 Agent 上下文工程，学习如何通过结构化数据增强 Agent 对复杂操作场景的理解能力。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "dt": "2026-12-22T06:05:14+00:00",
+   "summary": "",
+   "extra": {
+    "points": 1395,
+    "comments": 425,
+    "hn_link": "https://news.ycombinator.com/item?id=51002442"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 4.0,
+   "tokens": [
+    "access",
+    "audit",
+    "claude",
+    "defense",
+    "finish",
+    "my",
+    "own",
+    "website",
+    "without",
+    "won",
+    "xss"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude 在进行 XSS 安全审计时因触发安全策略 Defense Access 拒绝执行任务，反映了模型在处理敏感安全测试时的合规性限制。",
+   "why_zh": "属于 AI 安全对齐与红队测试领域，可探讨如何通过提示词工程绕过合规性限制或在受控环境下进行安全审计。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Betelgeuse-AI/Betelgeuse",
+   "link": "https://github.com/Betelgeuse-AI/Betelgeuse",
+   "dt": "2026-10-31T11:15:51+00:00",
+   "summary": "A custom fork for frontier-scale mixture-of-experts inference on an RTX 3060 with 12 GB VRAM, 16 GB system RAM and local NVMe. Betelgeuse keeps dense computation on the GPU and brings routed experts into a bounded VRAM pool only when needed.",
+   "extra": {
+    "stars": 1025,
+    "language": "C++",
+    "topics": [],
+    "created": "2026-10-31",
+    "pushed": "2026-12-22"
+   },
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 0.918,
+   "score": 3.672,
+   "tokens": [
+    "ai",
+    "betelgeuse"
+   ],
+   "flag": "new",
+   "summary_zh": "Betelgeuse 是一个针对消费级显卡优化的 MoE 推理框架，通过将密集计算保留在 GPU，按需动态调度专家模型进出 VRAM。",
+   "why_zh": "属于大模型推理优化技能点，学习如何通过显存分层管理和动态专家调度在有限硬件资源上运行超大规模模型。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
+   "link": "https://www.youtube.com/watch?v=LUknbl8bMIQ",
+   "dt": "2026-12-21T20:42:06+00:00",
+   "summary": "A lot of AI agents pass every eval and still leave customers frustrated, because most evals grade one response at a time. The customer has to repeat themselves, correct the agent, or give up and find what they wanted on the site themselves, and every single turn still scores great. So I show you how to evaluate the agent experience, the whole conversation, with a skill you can give Claude Code or any agent to find these failures in your own production conversations. And once you're at tens of th…",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "LUknbl8bMIQ"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.582,
+   "score": 2.582,
+   "tokens": [
+    "agent",
+    "agents",
+    "ai",
+    "bad",
+    "experience",
+    "great",
+    "ones",
+    "separates"
+   ],
+   "flag": "new",
+   "summary_zh": "AI Agent 评估应从单轮响应转向全链路对话体验，通过评估用户纠错频率和任务完成效率来衡量 Agent 的实际可用性。",
+   "why_zh": "属于 Agent 系统设计与评估技能点，学习如何构建多轮对话评估指标，避免单一指标导致的指标虚高问题。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · 1littlecoder",
+   "title": "🚨 Claude just got a MASSIVE upgrade!",
+   "link": "https://www.youtube.com/shorts/BbKQhCT911c",
+   "dt": "2026-12-22T16:24:48+00:00",
+   "summary": "Anthropic has announced Claude Opus 5.6 & Sonnet 5.6, and things are getting seriously interesting. 👀 📊 Impressive benchmark performance 💻 Smarter coding and reasoning 🎨 Incredible 3D simulations and visualizations ⚠️ But there’s a catch — stricter AI safeguards. Are we getting more powerful AI with less freedom to use it? Would you switch to Claude Opus 5.6? Let me know in the comments! 👇 Follow for more AI updates, tools and tutorials. Happy prompting! 🚀 #ClaudeAI #Anthropic #ArtificialIntelli…",
+   "extra": {
+    "channel": "1littlecoder",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 1.859,
+   "score": 1.859,
+   "tokens": [
+    "claude",
+    "got",
+    "just",
+    "massive",
+    "upgrade"
+   ],
+   "flag": "new",
+   "summary_zh": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，在基准测试、推理能力及 3D 可视化方面提升显著，但安全审查机制更为严格。",
+   "why_zh": "属于模型选型与工程实践技能点，了解最新模型在复杂推理任务中的表现及安全策略对开发工作流的影响。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+   "link": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+   "dt": "2026-12-21T19:56:42+00:00",
+   "summary": "Try JetBrains Junie Eco Mode and use fewer tokens on coding tasks 👉 https://jb.gg/f8l6l6 Thanks to JetBrains for sponsoring this video. Claude Opus 5.6 built a 3-on-3 arena game in three prompts. Then I put it to work on Scarlet, my AI video editor, and had to keep double-checking its answers. I’ll show you what went wrong, why I gave Claude a 5 p.m. deadline, and which model I’d use today. 🏀 Play Rimlight, my 3v3 basketball game 👉 https://claude.ai/artifact/2thuyLYPwWowLF42xUBX9o 🌙 Play Moonsla…",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": "8uLH3ik23T0"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "ai",
+    "claude",
+    "confusing",
+    "ever",
+    "opus",
+    "used",
+    "ve"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude Opus 5.6 在复杂代码生成任务中表现出极高效率，但在长逻辑链条和多步骤协作中仍存在幻觉，需人工介入校验。",
+   "why_zh": "属于 AI 辅助编程与工程落地技能点，学习如何通过分步任务拆解和人工校验机制来规避大模型在复杂工程中的不确定性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Google Research 博客",
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+   "dt": "2026-12-22T15:57:40+00:00",
+   "summary": "Machine Intelligence",
+   "extra": {},
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "discovery",
+    "embedding",
+    "free",
+    "google",
+    "shopping",
+    "topic"
+   ],
+   "flag": "new",
+   "summary_zh": "Google Shopping 提出一种无需 Embedding 的主题发现方法，通过直接处理大规模商品数据实现高效的分类与聚类。",
+   "why_zh": "属于推荐系统与搜索算法技能点，学习在海量数据场景下如何通过非向量化手段降低计算复杂度并提升主题发现的准确性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "Datasette Files (Datasette Advent Day 21)",
+   "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+   "dt": "2026-12-21T20:27:51+00:00",
+   "summary": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+   "extra": {},
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "21",
+    "advent",
+    "datasette",
+    "day",
+    "files"
+   ],
+   "flag": "new",
+   "summary_zh": "Datasette Files 插件为 Datasette 数据库引入文件存储与管理功能，支持将文件存储在 BLOB 表、本地文件系统或 S3 对象存储中，并支持批量上传与关联。",
+   "why_zh": "属于数据工程与后端架构技能。学习如何通过插件化架构扩展数据库功能，以及在 SQLite 生态中处理非结构化二进制数据的存储与映射模式。"
+  },
+  {
+   "source": "blog",
+   "source_label": "BAIR 伯克利 AI 博客",
+   "title": "Learning Continually from Inference Compute",
+   "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+   "dt": "2026-12-21T12:54:00-08:00",
+   "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically …",
+   "extra": {},
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "compute",
+    "continually",
+    "inference",
+    "learning"
+   ],
+   "flag": "new",
+   "summary_zh": "BAIR 提出 Population Serving 框架，通过在基础模型上添加高斯噪声生成模型群体，利用推理计算过程实现模型的持续学习与优化。",
+   "why_zh": "属于模型部署与持续学习技能。学习如何利用推理阶段的计算资源进行在线模型演化，掌握通过扰动模型群体提升系统鲁棒性与适应性的工程思路。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 1102,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.832,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-22 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 14179,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-22"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-22 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 35912,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-22"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-22 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mirabase/mirabase",
+   "link": "https://github.com/mirabase/mirabase",
+   "dt": "2026-12-07T09:34:39+00:00",
+   "summary": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge and long-term memory into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+   "extra": {
+    "stars": 1209,
+    "language": "TypeScript",
+    "topics": [
+     "agent-context",
+     "agent-memory",
+     "agentic-rag",
+     "ai-agents",
+     "ai-memory",
+     "claude-code"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2026-12-22"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-14 推荐过",
+   "summary_zh": "构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。",
+   "why_zh": "Agent 记忆系统技能点。学习如何设计多 Agent 协作下的上下文共享架构，掌握 RAG 与长短期记忆存储的工程化实现。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+   "link": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+   "dt": "2026-11-25T00:19:47+00:00",
+   "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+   "extra": {
+    "stars": 1035,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "aistudio",
+     "argon",
+     "assistant",
+     "carbon",
+     "chrome-extension"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-19"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-22 推荐过",
+   "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
+   "why_zh": "Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mdiri-ai/SoduWork",
+   "link": "https://github.com/mdiri-ai/SoduWork",
+   "dt": "2026-10-29T02:43:14+00:00",
+   "summary": "The AI-native engine for teams and their agents. Multi-harness, multi-agent, self-hosted.",
+   "extra": {
+    "stars": 10435,
+    "language": "JavaScript",
+    "topics": [
+     "agent-harness",
+     "agent-orchestration",
+     "agent-workflows",
+     "ai-agents",
+     "ai-workflows",
+     "anti-slop"
+    ],
+    "created": "2026-10-29",
+    "pushed": "2026-12-22"
+   },
+   "skills": [
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 1.487,
+   "score": 5.948,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-09 推荐过",
+   "summary_zh": "SoduWork 是一个支持多 Agent 协作、多任务编排且可自托管的 AI 原生引擎，旨在为团队提供统一的 Agent 运行与管理基础设施。",
+   "why_zh": "属于 Agent 编排与系统架构领域。可复用做法：学习如何设计多 Agent 协作的通信协议与任务调度机制，实现复杂业务流程的自动化闭环。"
+  }
+ ]
+}
