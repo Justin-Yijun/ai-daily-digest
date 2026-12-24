@@ -1,0 +1,641 @@
+{
+ "date": "2026-12-25",
+ "generated": "2026-12-25 00:45",
+ "source_count": {
+  "github": 72,
+  "youtube": 44,
+  "blog": 77,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {
+  "www.leiphone.com": 1
+ },
+ "failure_errors": {
+  "www.leiphone.com": "HTTP 502 (Bad Gateway)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Nairgalih2000/langfuse",
+   "link": "https://github.com/Nairgalih2000/langfuse",
+   "dt": "2026-12-22T23:44:21+00:00",
+   "summary": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
+   "extra": {
+    "stars": 166,
+    "language": "Rust",
+    "topics": [
+     "evaluation",
+     "fastapi",
+     "langchain",
+     "langfuse",
+     "langfuse-alternative",
+     "langfuse-comparison"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 2.479,
+   "score": 7.983,
+   "tokens": [
+    "langfuse",
+    "nairgalih2000"
+   ],
+   "flag": "new",
+   "summary_zh": "Langfuse 提供开源 LLM 可观测性平台，支持 Prompt 追踪、模型输出评估及自托管部署，并新增 Windows SDK。",
+   "why_zh": "属于 LLMOps 监控领域；学习如何通过 Tracing 和 Evaluation 闭环优化生产环境中的 Prompt 工程与模型性能。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "link": "https://huggingface.co/papers/2612.39766",
+   "dt": "2026-12-22T19:00:00+00:00",
+   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+   "extra": {
+    "upvotes": 132,
+    "arxiv": "https://arxiv.org/abs/2612.39766"
+   },
+   "skills": [
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 2.616,
+   "score": 7.848,
+   "tokens": [
+    "agents",
+    "ai",
+    "browser",
+    "exploration",
+    "rebuild",
+    "through",
+    "websitebench",
+    "websites"
+   ],
+   "flag": "new",
+   "summary_zh": "WebsiteBench 基准测试集包含 70 个全栈网站，用于评估 AI Agent 通过浏览器交互复刻网站外观与行为的能力。",
+   "why_zh": "属于 Agent 自动化与多模态交互领域；学习如何构建复杂任务的评估基准（Benchmark）及评估 Agent 的长程规划能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "vharness/veriDSH",
+   "link": "https://github.com/vharness/veriDSH",
+   "dt": "2026-12-17T07:39:41+00:00",
+   "summary": "Formally Verified DeepSeek Harness",
+   "extra": {
+    "stars": 323,
+    "language": "TypeScript",
+    "topics": [
+     "agent",
+     "agent-harness",
+     "deepseek-harness",
+     "deepseek-harness-plugin",
+     "formal-verification"
+    ],
+    "created": "2026-12-17",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 6.524,
+   "tokens": [
+    "veridsh",
+    "vharness"
+   ],
+   "flag": "new",
+   "summary_zh": "veriDSH 提供 DeepSeek 模型的形式化验证工具链，旨在增强模型推理过程的可靠性与安全性。",
+   "why_zh": "属于 AI 安全与可信 AI 领域；学习如何利用形式化验证（Formal Verification）方法确保 LLM 推理逻辑的正确性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "oldfast1998/superagi",
+   "link": "https://github.com/oldfast1998/superagi",
+   "dt": "2026-12-22T23:48:18+00:00",
+   "summary": "Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.",
+   "extra": {
+    "stars": 172,
+    "language": "Rust",
+    "topics": [
+     "agents",
+     "agi",
+     "artificial-general-intelligence",
+     "automation",
+     "autonomous-agents",
+     "awesome"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 1.913,
+   "score": 6.19,
+   "tokens": [
+    "oldfast1998",
+    "superagi"
+   ],
+   "flag": "new",
+   "summary_zh": "Superagi 是一个 AI Agent 平台，支持团队构建并运行自主智能体以实现跨工具的工作流自动化。",
+   "why_zh": "属于 Agent 编排与自动化领域；学习如何设计多工具集成（Tool-use）架构及 Agent 任务执行流的调度机制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "julia-cox/openllmetry",
+   "link": "https://github.com/julia-cox/openllmetry",
+   "dt": "2026-12-22T23:24:08+00:00",
+   "summary": "Captures OpenTelemetry traces, metrics and logs from LLM applications and exports them to observability backends with Openllmetry.",
+   "extra": {
+    "stars": 175,
+    "language": "Rust",
+    "topics": [
+     "artifical-intelligence",
+     "datascience",
+     "genai",
+     "good-first-issues",
+     "help-wanted",
+     "llmops"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.53,
+   "score": 4.962,
+   "tokens": [
+    "cox",
+    "julia",
+    "openllmetry"
+   ],
+   "flag": "new",
+   "summary_zh": "Openllmetry 能够捕获 LLM 应用的 OpenTelemetry 追踪、指标和日志，并将其导出至各类可观测性后端。",
+   "why_zh": "属于 LLM 应用监控与标准化领域；学习如何利用 OpenTelemetry 标准实现异构 LLM 服务的统一监控与链路追踪。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "link": "https://news.ycombinator.com/item?id=51010756",
+   "dt": "2026-12-22T18:13:58+00:00",
+   "summary": "It seems like lots of people are cancelling personal subscriptions due to Claude's anti-developer behavior. If more of Anthropic's revenue comes from Enterprise consumption by API, though, it seems like switching to use Neon or Astra at work could give nice leverage. If you've cancelled Claude for yourself, are you planning to try this out, too?",
+   "extra": {
+    "points": 532,
+    "comments": 534,
+    "hn_link": "https://news.ycombinator.com/item?id=51010756"
+   },
+   "skills": [
+    "rag",
+    "agent_architecture"
+   ],
+   "learn_score": 1.224,
+   "score": 4.561,
+   "tokens": [
+    "ask",
+    "claude",
+    "going",
+    "hn",
+    "stop",
+    "work"
+   ],
+   "flag": "new",
+   "summary_zh": "讨论 Anthropic 开发者策略变动对企业级用户的影响，探讨在生产环境中切换至 Neon 或 Astra 等替代方案的可行性。",
+   "why_zh": "属于 AI 工程架构选型领域；学习如何评估模型供应商的稳定性与合规性，并掌握多模型切换的架构解耦策略。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+   "link": "https://huggingface.co/papers/2612.39004",
+   "dt": "2026-12-22T19:00:00+00:00",
+   "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer ",
+   "extra": {
+    "upvotes": 0,
+    "arxiv": "https://arxiv.org/abs/2612.39004"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.18,
+   "score": 4.36,
+   "tokens": [
+    "claims",
+    "conclusions",
+    "economic",
+    "financial",
+    "foundational",
+    "ontology",
+    "warranted"
+   ],
+   "flag": "new",
+   "summary_zh": "EFFO (Economic and Financial Foundational Ontology) 建立了一套标准化的本体框架，将经济命题与模型、测量及证据支持关联，涵盖 1,905 个类。",
+   "why_zh": "知识图谱与本体工程技能点。可复用做法：在处理复杂领域数据时，通过构建领域本体实现语义对齐，解决多源数据解释不一致的问题。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "link": "https://news.ycombinator.com/item?id=51016411",
+   "dt": "2026-12-23T00:28:03+00:00",
+   "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyon",
+   "extra": {
+    "points": 829,
+    "comments": 114,
+    "hn_link": "https://news.ycombinator.com/item?id=51016411"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.919,
+   "tokens": [
+    "ai",
+    "cloudflare",
+    "data",
+    "don",
+    "llms",
+    "page",
+    "responsible",
+    "saying",
+    "stops",
+    "they",
+    "train"
+   ],
+   "flag": "new",
+   "summary_zh": "Cloudflare 更新了 Responsible AI 页面，删除了关于不使用客户数据训练 LLM 的承诺，引发对企业级 AI 数据隐私合规边界的讨论。",
+   "why_zh": "AI 工程合规与隐私治理技能点。可复用做法：在企业级 Agent 开发中，需建立严格的数据隔离架构，并定期审计服务商的隐私协议变更。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "What did you ship in 2026 that you’re most proud of?",
+   "link": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+   "dt": "2026-12-23T19:01:17+00:00",
+   "summary": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169 jurisdictions. 🎬 Descript brought video editing to ChatGPT via MCP. Your turn. What did you ship?",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": ""
+   },
+   "skills": [
+    "rag",
+    "tool_mcp"
+   ],
+   "learn_score": 2.479,
+   "score": 2.479,
+   "tokens": [
+    "2026",
+    "did",
+    "proud",
+    "re",
+    "ship"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 分享了 2026 年开发者生态成果，包括 MCP 协议在视频编辑中的应用、语音 Agent 落地及代码内存安全验证等实践。",
+   "why_zh": "AI 应用架构与协议设计技能点。可复用做法：通过 MCP (Model Context Protocol) 实现跨工具交互，提升 Agent 在垂直业务场景的集成能力。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+   "link": "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/",
+   "dt": "2026-12-24T13:59:18+00:00",
+   "summary": "Microsoft Research released Agensh 1.5, an open-source multi-agent harness with no lead agent. At the same 96 agent-hours, 16 Claude agents reached 75.7% on 5 hard ProgramBench tasks, above a single agent, for less money. The post Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 2.341,
+   "score": 2.341,
+   "tokens": [
+    "16",
+    "agensh",
+    "agents",
+    "beat",
+    "coding",
+    "cost",
+    "lower",
+    "microsoft",
+    "releases"
+   ],
+   "flag": "new",
+   "summary_zh": "Microsoft 发布 Agensh 1.5，通过去中心化的多 Agent 协作架构，在相同算力成本下，16 个 Claude Agent 在编程任务中表现优于单体模型。",
+   "why_zh": "多智能体协作 (Multi-Agent) 技能点。可复用做法：利用去中心化任务分配策略，通过增加 Agent 数量而非模型规模来优化复杂任务的执行效率。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
+   "link": "https://www.youtube.com/shorts/ImwWIVOLttw",
+   "dt": "2026-12-24T16:06:20+00:00",
+   "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "3v3",
+    "built",
+    "claude",
+    "game",
+    "multiplayer",
+    "prompts"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude 通过三轮提示词工程构建了一款 3v3 多人对战游戏，展示了 LLM 在复杂逻辑生成与代码实现上的端到端开发能力。",
+   "why_zh": "提示词工程与代码生成技能点。可复用做法：采用迭代式 Prompt 引导 LLM 进行模块化开发，通过上下文约束控制复杂逻辑的生成质量。"
+  },
+  {
+   "source": "blog",
+   "source_label": "LangChain 博客",
+   "title": "Everything You Need to Take an Agent to Production",
+   "link": "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production",
+   "dt": "2026-12-23T18:32:38+00:00",
+   "summary": "A pre-build checklist for serving agents in production, with seven design questions and the infrastructure each one calls for.",
+   "extra": {},
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "agent",
+    "everything",
+    "need",
+    "production",
+    "take"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain 发布 Agent 生产环境部署清单，涵盖了从设计决策到基础设施选型的七个关键维度。",
+   "why_zh": "Agent 工程化落地技能点。可复用做法：建立生产环境评估指标体系，包括延迟、成本、容错机制及监控方案，确保 Agent 的鲁棒性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+   "dt": "2026-12-22T23:58:27+00:00",
+   "summary": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter …",
+   "extra": {},
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "22",
+    "advent",
+    "datasette",
+    "day",
+    "fix",
+    "opentelemetry",
+    "slow",
+    "sql",
+    "traces"
+   ],
+   "flag": "new",
+   "summary_zh": "在 Datasette 中集成 OpenTelemetry Traces，通过追踪查询链路定位并优化 700 万条数据规模下的慢 SQL 查询。",
+   "why_zh": "属于系统可观测性与性能调优技能点，掌握利用分布式追踪工具定位数据库瓶颈的方法，可复用于复杂 AI 应用的后端性能优化。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · bycloud",
+   "title": "The Fundamental Bottleneck of Recursive Self-Improvement",
+   "link": "https://www.youtube.com/watch?v=bw_0_RaDdVk",
+   "dt": "2026-12-17T15:31:32+00:00",
+   "summary": "Learn smarter, not just faster, with Gauth Personal Agent, your personalized AI study companion that adapts to how you learn: https://www.gauth.com/ So much hype about Recursive Self-Improvement, but so little technicality and proper explanation are done. So in this video, I'll be doing a technical breakdown of recursive self-improvement, how close modern AI systems are to achieving it, and why reliable evaluation remains one of the biggest barriers to autonomous AI development. Your private loc…",
+   "extra": {
+    "channel": "bycloud",
+    "video_id": "bw_0_RaDdVk"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.115,
+   "score": 1.115,
+   "tokens": [
+    "bottleneck",
+    "fundamental",
+    "improvement",
+    "recursive",
+    "self"
+   ],
+   "flag": "new",
+   "summary_zh": "分析递归自我改进（Recursive Self-Improvement）的理论瓶颈，探讨现代 AI 系统在实现该机制时的技术局限与可行性。",
+   "why_zh": "属于 AI 智能体架构与演进方向技能点，理解递归改进的数学与工程约束，有助于在设计长期自主运行的 Agent 时评估其能力边界。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 1227,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.832,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-24 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 14511,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-24 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 37389,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-24 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mirabase/mirabase",
+   "link": "https://github.com/mirabase/mirabase",
+   "dt": "2026-12-07T09:34:39+00:00",
+   "summary": "Give your agents precise context. Mirabase is an open-source context system for AI agents, the Agentic Dropbox: files in, context out. The Context Compiler turns versioned files, searchable knowledge and long-term memory into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+   "extra": {
+    "stars": 1399,
+    "language": "TypeScript",
+    "topics": [
+     "agent-context",
+     "agent-memory",
+     "agentic-rag",
+     "ai-agents",
+     "ai-memory",
+     "claude-code"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-24 推荐过",
+   "summary_zh": "构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。",
+   "why_zh": "Agent 记忆系统技能点。学习如何设计多 Agent 协作下的上下文共享架构，掌握 RAG 与长短期记忆存储的工程化实现。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+   "link": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+   "dt": "2026-11-25T00:19:47+00:00",
+   "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+   "extra": {
+    "stars": 1061,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "aistudio",
+     "argon",
+     "assistant",
+     "carbon",
+     "chrome-extension"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-24 推荐过",
+   "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
+   "why_zh": "Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anandapurva55/agentic-claims-adjudication-aws",
+   "link": "https://github.com/anandapurva55/agentic-claims-adjudication-aws",
+   "dt": "2026-11-15T09:32:06+00:00",
+   "summary": "Full-stack multi-agent AI for motor claims adjudication on AWS: Bedrock, Strands agents, QLoRA, RAG, MCP, AgentCore memory, guardrails, human in the loop. React, FastAPI, CDK.",
+   "extra": {
+    "stars": 282,
+    "language": "Python",
+    "topics": [
+     "agentic-ai",
+     "amazon-bedrock",
+     "aws",
+     "aws-bedrock",
+     "aws-cdk",
+     "aws-s3"
+    ],
+    "created": "2026-11-15",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "agent_architecture",
+    "multi_agent",
+    "training_serving"
+   ],
+   "learn_score": 1.983,
+   "score": 6.842,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-14 推荐过",
+   "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
+   "why_zh": "多智能体架构设计。可学习如何通过 MCP 协议解耦工具调用，以及在复杂业务流程中集成 Guardrails 和人工审核机制。"
+  }
+ ]
+}

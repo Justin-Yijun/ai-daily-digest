@@ -12939,7 +12939,7 @@
   },
   "https://github.com/anandapurva55/agentic-claims-adjudication-aws": {
    "title": "anandapurva55/agentic-claims-adjudication-aws",
-   "date": "2026-12-14",
+   "date": "2026-12-25",
    "tokens": [],
    "source": "github",
    "summary_zh": "基于 AWS Bedrock、QLoRA 和 MCP 构建的全栈多智能体系统，用于汽车保险理赔，集成 AgentCore 记忆管理与 Human-in-the-loop 机制。",
@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -14856,7 +14856,7 @@
   },
   "https://github.com/mirabase/mirabase": {
    "title": "mirabase/mirabase",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "tokens": [],
    "source": "github",
    "summary_zh": "构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。",
@@ -15067,7 +15067,7 @@
   },
   "https://github.com/StanislavV01/pdfctx": {
    "title": "StanislavV01/pdfctx",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "tokens": [],
    "source": "github",
    "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
@@ -15290,7 +15290,7 @@
   },
   "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G": {
    "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "tokens": [],
    "source": "github",
    "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
@@ -17113,7 +17113,213 @@
    "source": "youtube",
    "summary_zh": "探讨大模型拒绝机制的底层实现原理，分析通过特定 Prompt 或微调手段绕过安全护栏（Guardrails）的技术路径与风险。",
    "why_zh": "深入理解 LLM 安全对齐（Alignment）机制及其脆弱性，掌握红队测试（Red Teaming）中针对模型防御边界的探测方法。"
+  },
+  "https://github.com/Nairgalih2000/langfuse": {
+   "title": "Nairgalih2000/langfuse",
+   "date": "2026-12-25",
+   "tokens": [
+    "langfuse",
+    "nairgalih2000"
+   ],
+   "source": "github",
+   "summary_zh": "Langfuse 提供开源 LLM 可观测性平台，支持 Prompt 追踪、模型输出评估及自托管部署，并新增 Windows SDK。",
+   "why_zh": "属于 LLMOps 监控领域；学习如何通过 Tracing 和 Evaluation 闭环优化生产环境中的 Prompt 工程与模型性能。"
+  },
+  "https://huggingface.co/papers/2612.39766": {
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "date": "2026-12-25",
+   "tokens": [
+    "agents",
+    "ai",
+    "browser",
+    "exploration",
+    "rebuild",
+    "through",
+    "websitebench",
+    "websites"
+   ],
+   "source": "paper",
+   "summary_zh": "WebsiteBench 基准测试集包含 70 个全栈网站，用于评估 AI Agent 通过浏览器交互复刻网站外观与行为的能力。",
+   "why_zh": "属于 Agent 自动化与多模态交互领域；学习如何构建复杂任务的评估基准（Benchmark）及评估 Agent 的长程规划能力。"
+  },
+  "https://github.com/vharness/veriDSH": {
+   "title": "vharness/veriDSH",
+   "date": "2026-12-25",
+   "tokens": [
+    "veridsh",
+    "vharness"
+   ],
+   "source": "github",
+   "summary_zh": "veriDSH 提供 DeepSeek 模型的形式化验证工具链，旨在增强模型推理过程的可靠性与安全性。",
+   "why_zh": "属于 AI 安全与可信 AI 领域；学习如何利用形式化验证（Formal Verification）方法确保 LLM 推理逻辑的正确性。"
+  },
+  "https://github.com/oldfast1998/superagi": {
+   "title": "oldfast1998/superagi",
+   "date": "2026-12-25",
+   "tokens": [
+    "oldfast1998",
+    "superagi"
+   ],
+   "source": "github",
+   "summary_zh": "Superagi 是一个 AI Agent 平台，支持团队构建并运行自主智能体以实现跨工具的工作流自动化。",
+   "why_zh": "属于 Agent 编排与自动化领域；学习如何设计多工具集成（Tool-use）架构及 Agent 任务执行流的调度机制。"
+  },
+  "https://github.com/julia-cox/openllmetry": {
+   "title": "julia-cox/openllmetry",
+   "date": "2026-12-25",
+   "tokens": [
+    "cox",
+    "julia",
+    "openllmetry"
+   ],
+   "source": "github",
+   "summary_zh": "Openllmetry 能够捕获 LLM 应用的 OpenTelemetry 追踪、指标和日志，并将其导出至各类可观测性后端。",
+   "why_zh": "属于 LLM 应用监控与标准化领域；学习如何利用 OpenTelemetry 标准实现异构 LLM 服务的统一监控与链路追踪。"
+  },
+  "https://news.ycombinator.com/item?id=51010756": {
+   "title": "Ask HN: Are you going to stop using Claude at work?",
+   "date": "2026-12-25",
+   "tokens": [
+    "ask",
+    "claude",
+    "going",
+    "hn",
+    "stop",
+    "work"
+   ],
+   "source": "hackernews",
+   "summary_zh": "讨论 Anthropic 开发者策略变动对企业级用户的影响，探讨在生产环境中切换至 Neon 或 Astra 等替代方案的可行性。",
+   "why_zh": "属于 AI 工程架构选型领域；学习如何评估模型供应商的稳定性与合规性，并掌握多模型切换的架构解耦策略。"
+  },
+  "https://huggingface.co/papers/2612.39004": {
+   "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions",
+   "date": "2026-12-25",
+   "tokens": [
+    "claims",
+    "conclusions",
+    "economic",
+    "financial",
+    "foundational",
+    "ontology",
+    "warranted"
+   ],
+   "source": "paper",
+   "summary_zh": "EFFO (Economic and Financial Foundational Ontology) 建立了一套标准化的本体框架，将经济命题与模型、测量及证据支持关联，涵盖 1,905 个类。",
+   "why_zh": "知识图谱与本体工程技能点。可复用做法：在处理复杂领域数据时，通过构建领域本体实现语义对齐，解决多源数据解释不一致的问题。"
+  },
+  "https://news.ycombinator.com/item?id=51016411": {
+   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+   "date": "2026-12-25",
+   "tokens": [
+    "ai",
+    "cloudflare",
+    "data",
+    "don",
+    "llms",
+    "page",
+    "responsible",
+    "saying",
+    "stops",
+    "they",
+    "train"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Cloudflare 更新了 Responsible AI 页面，删除了关于不使用客户数据训练 LLM 的承诺，引发对企业级 AI 数据隐私合规边界的讨论。",
+   "why_zh": "AI 工程合规与隐私治理技能点。可复用做法：在企业级 Agent 开发中，需建立严格的数据隔离架构，并定期审计服务商的隐私协议变更。"
+  },
+  "https://www.youtube.com/shorts/HW7Z91FmVYU": {
+   "title": "What did you ship in 2026 that you’re most proud of?",
+   "date": "2026-12-25",
+   "tokens": [
+    "2026",
+    "did",
+    "proud",
+    "re",
+    "ship"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 分享了 2026 年开发者生态成果，包括 MCP 协议在视频编辑中的应用、语音 Agent 落地及代码内存安全验证等实践。",
+   "why_zh": "AI 应用架构与协议设计技能点。可复用做法：通过 MCP (Model Context Protocol) 实现跨工具交互，提升 Agent 在垂直业务场景的集成能力。"
+  },
+  "https://www.marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness/": {
+   "title": "Microsoft Releases Agensh 1.5: 16 Coding Agents Beat 1 at Lower Cost",
+   "date": "2026-12-25",
+   "tokens": [
+    "16",
+    "agensh",
+    "agents",
+    "beat",
+    "coding",
+    "cost",
+    "lower",
+    "microsoft",
+    "releases"
+   ],
+   "source": "blog",
+   "summary_zh": "Microsoft 发布 Agensh 1.5，通过去中心化的多 Agent 协作架构，在相同算力成本下，16 个 Claude Agent 在编程任务中表现优于单体模型。",
+   "why_zh": "多智能体协作 (Multi-Agent) 技能点。可复用做法：利用去中心化任务分配策略，通过增加 Agent 数量而非模型规模来优化复杂任务的执行效率。"
+  },
+  "https://www.youtube.com/shorts/ImwWIVOLttw": {
+   "title": "Claude Built This 3v3 Multiplayer Game in 3 Prompts",
+   "date": "2026-12-25",
+   "tokens": [
+    "3v3",
+    "built",
+    "claude",
+    "game",
+    "multiplayer",
+    "prompts"
+   ],
+   "source": "youtube",
+   "summary_zh": "Claude 通过三轮提示词工程构建了一款 3v3 多人对战游戏，展示了 LLM 在复杂逻辑生成与代码实现上的端到端开发能力。",
+   "why_zh": "提示词工程与代码生成技能点。可复用做法：采用迭代式 Prompt 引导 LLM 进行模块化开发，通过上下文约束控制复杂逻辑的生成质量。"
+  },
+  "https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production": {
+   "title": "Everything You Need to Take an Agent to Production",
+   "date": "2026-12-25",
+   "tokens": [
+    "agent",
+    "everything",
+    "need",
+    "production",
+    "take"
+   ],
+   "source": "blog",
+   "summary_zh": "LangChain 发布 Agent 生产环境部署清单，涵盖了从设计决策到基础设施选型的七个关键维度。",
+   "why_zh": "Agent 工程化落地技能点。可复用做法：建立生产环境评估指标体系，包括延迟、成本、容错机制及监控方案，确保 Agent 的鲁棒性。"
+  },
+  "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/": {
+   "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+   "date": "2026-12-25",
+   "tokens": [
+    "22",
+    "advent",
+    "datasette",
+    "day",
+    "fix",
+    "opentelemetry",
+    "slow",
+    "sql",
+    "traces"
+   ],
+   "source": "blog",
+   "summary_zh": "在 Datasette 中集成 OpenTelemetry Traces，通过追踪查询链路定位并优化 700 万条数据规模下的慢 SQL 查询。",
+   "why_zh": "属于系统可观测性与性能调优技能点，掌握利用分布式追踪工具定位数据库瓶颈的方法，可复用于复杂 AI 应用的后端性能优化。"
+  },
+  "https://www.youtube.com/watch?v=bw_0_RaDdVk": {
+   "title": "The Fundamental Bottleneck of Recursive Self-Improvement",
+   "date": "2026-12-25",
+   "tokens": [
+    "bottleneck",
+    "fundamental",
+    "improvement",
+    "recursive",
+    "self"
+   ],
+   "source": "youtube",
+   "summary_zh": "分析递归自我改进（Recursive Self-Improvement）的理论瓶颈，探讨现代 AI 系统在实现该机制时的技术局限与可行性。",
+   "why_zh": "属于 AI 智能体架构与演进方向技能点，理解递归改进的数学与工程约束，有助于在设计长期自主运行的 Agent 时评估其能力边界。"
   }
  },
- "updated": "2026-12-23T16:49:10.844646+00:00"
+ "updated": "2026-12-24T16:45:02.273153+00:00"
 }
