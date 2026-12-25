@@ -1,0 +1,622 @@
+{
+ "date": "2026-12-26",
+ "generated": "2026-12-26 00:46",
+ "source_count": {
+  "github": 72,
+  "youtube": 44,
+  "blog": 77,
+  "paper": 18,
+  "hackernews": 10
+ },
+ "failures": {
+  "www.leiphone.com": 1
+ },
+ "failure_errors": {
+  "www.leiphone.com": "HTTP 502 (Bad Gateway)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yetone/alma",
+   "link": "https://github.com/yetone/alma",
+   "dt": "2026-12-24T12:09:19+00:00",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "extra": {
+    "stars": 4419,
+    "language": "Go",
+    "topics": [],
+    "created": "2026-12-24",
+    "pushed": "2026-12-25"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 2.066,
+   "score": 8.264,
+   "tokens": [
+    "alma",
+    "yetone"
+   ],
+   "flag": "new",
+   "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
+   "why_zh": "属于 Agent 基础设施与交互设计领域，可学习如何构建跨平台 Agent 运行时环境及统一的 GUI 交互协议。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+   "link": "https://arxiv.org/abs/2612.37838",
+   "dt": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "agents",
+    "ai",
+    "benchmark",
+    "engineering",
+    "grading",
+    "live",
+    "peb",
+    "production",
+    "systems"
+   ],
+   "flag": "new",
+   "summary_zh": "PEB 基准测试通过在实时生产系统中评估 AI Agent 的表现，填补了当前静态环境测试无法衡量生产级工程能力的空白。",
+   "why_zh": "属于 Agent 评估体系领域，可学习如何设计针对生产环境的动态测试用例及实时系统反馈评估机制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "lymvista/DeskDive",
+   "link": "https://github.com/lymvista/DeskDive",
+   "dt": "2026-12-15T09:45:49+00:00",
+   "summary": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+   "extra": {
+    "stars": 6304,
+    "language": "Rust",
+    "topics": [
+     "claude-code",
+     "codex",
+     "computer-use",
+     "computer-use-agent",
+     "deepseek",
+     "desktop-agent"
+    ],
+    "created": "2026-12-15",
+    "pushed": "2026-12-25"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "tokens": [
+    "deskdive",
+    "lymvista"
+   ],
+   "flag": "new",
+   "summary_zh": "DeskDive 是一个基于 Rust 开发的轻量级桌面控制工具，支持 MCP 协议，具备小于 6ms 的屏幕捕获延迟与跨模型兼容性。",
+   "why_zh": "属于 Agent 具身智能与工具调用领域，可学习如何利用 Rust 实现高性能屏幕捕获及 MCP 协议的集成实践。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "link": "https://huggingface.co/papers/2612.41450",
+   "dt": "2026-12-23T19:00:00+00:00",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+   "extra": {
+    "upvotes": 23,
+    "arxiv": "https://arxiv.org/abs/2612.41450"
+   },
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.616,
+   "score": 6.178,
+   "tokens": [
+    "agents",
+    "ai",
+    "harnesses",
+    "improve",
+    "own",
+    "rsibench",
+    "their"
+   ],
+   "flag": "new",
+   "summary_zh": "RSIBench 探讨了 AI Agent 自我改进其执行框架（Harness）的可行性，评估了递归自我提升在处理未见任务时的泛化能力。",
+   "why_zh": "属于 Agent 自我进化与元学习领域，可学习如何构建递归反馈循环及评估 Agent 自主优化工具链的有效性。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Ask HN: Books where one page holds what took you years to learn?",
+   "link": "https://news.ycombinator.com/item?id=51028704",
+   "dt": "2026-12-23T20:49:18+00:00",
+   "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it.",
+   "extra": {
+    "points": 416,
+    "comments": 395,
+    "hn_link": "https://news.ycombinator.com/item?id=51028704"
+   },
+   "skills": [
+    "rag"
+   ],
+   "learn_score": 1.7,
+   "score": 6.152,
+   "tokens": [
+    "ask",
+    "books",
+    "hn",
+    "holds",
+    "learn",
+    "one",
+    "page",
+    "took",
+    "where",
+    "years"
+   ],
+   "flag": "new",
+   "summary_zh": "该讨论汇总了高密度知识型书籍，旨在寻找能以极简篇幅传达复杂领域核心洞察的经典著作。",
+   "why_zh": "属于工程思维与知识管理领域，可学习如何通过高密度阅读训练抽象思维，提升对复杂系统本质的理解能力。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "link": "https://github.com/openai/codex/issues/70477",
+   "dt": "2026-12-24T20:02:13+00:00",
+   "summary": "",
+   "extra": {
+    "points": 501,
+    "comments": 228,
+    "hn_link": "https://news.ycombinator.com/item?id=51042083"
+   },
+   "skills": [],
+   "learn_score": 1.35,
+   "score": 4.995,
+   "tokens": [
+    "code",
+    "codex",
+    "compose",
+    "midi",
+    "music",
+    "notation",
+    "now",
+    "openai",
+    "original",
+    "refuses"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI Codex 限制了通过 MIDI、乐谱或代码生成原创音乐的功能，反映了模型在版权合规与内容生成边界上的策略调整。",
+   "why_zh": "属于 AI 合规与模型治理领域，可学习如何处理生成式 AI 在创意产业中的版权风险及模型输出策略的边界控制。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "LukmanDelgado/promptfoo",
+   "link": "https://github.com/LukmanDelgado/promptfoo",
+   "dt": "2026-12-22T23:22:54+00:00",
+   "summary": "Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.",
+   "extra": {
+    "stars": 267,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "benchmark",
+     "ci-cd",
+     "evals",
+     "evaluation-framework",
+     "llmops"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 1.413,
+   "score": 4.842,
+   "tokens": [
+    "lukmandelgado",
+    "promptfoo"
+   ],
+   "flag": "new",
+   "summary_zh": "Promptfoo 提供 LLM 评估与红队测试 CLI 工具，支持测试套件构建、断言评分、模型对比及漏洞扫描。",
+   "why_zh": "属于 LLM 评估与安全工程技能点。可复用其自动化测试框架与断言机制，用于在 CI/CD 流水线中量化模型输出质量。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "hilloldstudio1995/honeyhive",
+   "link": "https://github.com/hilloldstudio1995/honeyhive",
+   "dt": "2026-12-22T22:59:01+00:00",
+   "summary": "Honeyhive is an LLM observability and evaluation platform that traces agent and model calls so teams can debug and score prompts in production.",
+   "extra": {
+    "stars": 263,
+    "language": "Rust",
+    "topics": [
+     "agent-memory",
+     "fabric",
+     "go-mc",
+     "honeycomb",
+     "honeyhive",
+     "honeyhive-comparison"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 1.413,
+   "score": 4.832,
+   "tokens": [
+    "hilloldstudio1995",
+    "honeyhive"
+   ],
+   "flag": "new",
+   "summary_zh": "Honeyhive 是一个 LLM 可观测性与评估平台，通过追踪 Agent 与模型调用，实现生产环境下的 Prompt 调试与评分。",
+   "why_zh": "属于 LLMOps 可观测性技能点。可复用其链路追踪与生产环境反馈循环设计，解决 Agent 系统在复杂场景下的黑盒调试难题。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "The New Way to Prompt AI in Under 3 Minutes",
+   "link": "https://www.youtube.com/shorts/2iuzNvgB5OY",
+   "dt": "2026-12-24T22:09:39+00:00",
+   "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "ai",
+    "minutes",
+    "prompt",
+    "under",
+    "way"
+   ],
+   "flag": "new",
+   "summary_zh": "介绍一种新的 AI 提示词工程方法，旨在通过结构化指令优化模型响应效率。",
+   "why_zh": "属于 Prompt Engineering 技能点。可复用其结构化提示词模板，提升复杂任务下模型推理的准确率与稳定性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Google Releases Gemini Helium: 1M Context at $1.50/$7.50",
+   "link": "https://www.marktechpost.com/2026/12/23/google-gemini-helium-release/",
+   "dt": "2026-12-24T06:45:15+00:00",
+   "summary": "Google DeepMind released Gemini Helium, a fast 1M-context model for coding and subagents. It scores 55 on the Artificial Analysis Index and keeps Hydrogen's $1.50/$7.50 pricing, but xhigh thinking is verbose. The post Google Releases Gemini Helium: 1M Context at $1.50/$7.50 appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "1m",
+    "50",
+    "context",
+    "gemini",
+    "google",
+    "helium",
+    "releases"
+   ],
+   "flag": "new",
+   "summary_zh": "Google 发布 Gemini Helium 模型，支持 1M 上下文窗口，定价为每百万 token 输入 1.50 美元、输出 7.50 美元。",
+   "why_zh": "属于长上下文模型应用技能点。可复用其高性价比长文本处理能力，优化大规模代码库分析或长文档 Agent 的推理成本。"
+  },
+  {
+   "source": "blog",
+   "source_label": "新智元",
+   "title": "Anthropic内部AI王国曝光！5万支小队规模超人类10倍，1亿条黑话记录解密",
+   "link": "https://aiera.com.cn/2026/12/25/other/admin/129385/anthropic%e5%86%85%e9%83%a8ai%e7%8e%8b%e5%9b%bd%e6%9b%9d%e5%85%89%ef%bc%815%e4%b8%87%e6%94%af%e5%b0%8f%e9%98%9f%e8%a7%84%e6%a8%a1%e8%b6%85%e4%ba%ba%e7%b1%bb10%e5%80%8d%ef%bc%8c1%e4%ba%bf%e6%9d%a1/",
+   "dt": "2026-12-25T00:07:57+00:00",
+   "summary": "Anthropic内部，还藏着另一家「Anthropic」？！ 就在今天，第三方评估机构METR的一场大调查，把Anthropic内部的「AI军团」曝光了。",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.445,
+   "score": 1.445,
+   "tokens": [
+    "1亿条黑话记录解密",
+    "5万支小队规模超人类10倍",
+    "anthropic内部ai王国曝光"
+   ],
+   "flag": "new",
+   "summary_zh": "METR 评估机构披露 Anthropic 内部存在大规模 AI Agent 协作系统，通过海量任务记录进行模型能力评估。",
+   "why_zh": "属于 AI Agent 评估与治理技能点。可复用其大规模 Agent 协作评估框架，学习如何通过任务记录构建 Agent 的能力基准测试。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+   "link": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+   "dt": "2026-12-21T04:24:45+00:00",
+   "summary": "Prime Intellect has released INTELLECT-4, a 284B open-weight MoE trained natively as a recursive language model. It leads 6 open models on APEX-Agents 1.1 but trails Inkling 2 Small on DeepSWE. The post Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "llm_fundamentals"
+   ],
+   "learn_score": 1.3,
+   "score": 1.3,
+   "tokens": [
+    "284b",
+    "agent",
+    "intellect",
+    "model",
+    "open",
+    "prime",
+    "releases",
+    "weight"
+   ],
+   "flag": "new",
+   "summary_zh": "Prime Intellect 发布 INTELLECT-4，这是一个 284B 参数的开源 MoE 模型，采用递归语言模型架构训练。",
+   "why_zh": "属于大模型架构与 Agent 训练技能点。可复用其 MoE 架构与递归训练思路，探索在资源受限下提升 Agent 复杂推理能力的方法。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "Get the most out of GPT-6.3 Astra",
+   "link": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+   "dt": "2026-12-24T17:00:02+00:00",
+   "summary": "GPT‑6.3 Astra can help you work through complex ideas, make sense of information across files, and turn what you describe into something interactive. It’s available in ChatGPT, Codex, and the API. Learn five ways to get more out of GPT‑6.3 Astra in ChatGPT, from talking through an idea to building an interactive website. On Plus, Pro, and eligible Business plans, you get about 3× the included usage you had with GPT‑6.2 Astra at Standard speed on the same plan. Learn more about GPT‑6.3 Astra: htt…",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": "0R96QvzoPfI"
+   },
+   "skills": [],
+   "learn_score": 1.215,
+   "score": 1.215,
+   "tokens": [
+    "astra",
+    "get",
+    "gpt"
+   ],
+   "flag": "new",
+   "summary_zh": "GPT-6.3 Astra 增强了跨文件信息处理与复杂交互能力，支持将自然语言描述直接转化为交互式网页，现已集成至 ChatGPT、Codex 及 API。",
+   "why_zh": "多模态 Agent 交互设计。学习如何通过 Prompt 工程与工具调用，将非结构化需求转化为可执行的交互式前端代码。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "What It Actually Takes to Succeed With AI in 2027 (Get Ready Now)",
+   "link": "https://www.youtube.com/watch?v=y8nmX6CG4CM",
+   "dt": "2026-12-18T16:14:34+00:00",
+   "summary": "Everyone is saying most skills aren't worth learning now with how fast AI is moving. So here are my four big bets for AI in 2027 and the skills I think are actually worth your time for each one: software factories, one orchestrator agent you work through all day, agents that drive your entire computer, and why frontier models are going to keep their lead (I really hope I'm wrong on that one!). ~~~~~~~~~~~~~~~~~~~~~~~~~~ - Verity, from the team behind Codacy, checks everything your coding agent d…",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "y8nmX6CG4CM"
+   },
+   "skills": [],
+   "learn_score": 1.094,
+   "score": 1.094,
+   "tokens": [
+    "2027",
+    "actually",
+    "ai",
+    "get",
+    "now",
+    "ready",
+    "succeed",
+    "takes"
+   ],
+   "flag": "new",
+   "summary_zh": "2027 年 AI 领域核心趋势包括软件工厂化、全天候 Orchestrator Agent、计算机控制 Agent 以及前沿模型的技术壁垒。",
+   "why_zh": "AI 工程架构规划。掌握 Agent 编排与系统级自动化控制的演进方向，明确从单一模型调用向复杂 Agent 系统迁移的工程重点。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 1224,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-21"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.832,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-25 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 14624,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-25"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-25 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 38139,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-25"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-25 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mirabase/mirabase",
+   "link": "https://github.com/mirabase/mirabase",
+   "dt": "2026-12-07T09:34:39+00:00",
+   "summary": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+   "extra": {
+    "stars": 1619,
+    "language": "TypeScript",
+    "topics": [
+     "agent-context",
+     "agent-memory",
+     "agentic-rag",
+     "ai-agents",
+     "ai-memory",
+     "claude-code"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2026-12-25"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-25 推荐过",
+   "summary_zh": "构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。",
+   "why_zh": "Agent 记忆系统技能点。学习如何设计多 Agent 协作下的上下文共享架构，掌握 RAG 与长短期记忆存储的工程化实现。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+   "link": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+   "dt": "2026-11-25T00:19:47+00:00",
+   "summary": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support.",
+   "extra": {
+    "stars": 1075,
+    "language": "TypeScript",
+    "topics": [
+     "ai-agent",
+     "aistudio",
+     "argon",
+     "assistant",
+     "carbon",
+     "chrome-extension"
+    ],
+    "created": "2026-11-25",
+    "pushed": "2026-12-25"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-25 推荐过",
+   "summary_zh": "基于 MCP 协议将 Gemini Web 与 Google AI Studio 转化为本地编码 Agent，支持读取编辑项目、执行命令及自动循环调用工具。",
+   "why_zh": "Agent 系统架构与工具集成。学习如何利用 MCP 协议实现跨平台工具调用，构建具备本地文件系统操作能力的自动化编码助手。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "synvia-corp/Open-Higgsfield",
+   "link": "https://github.com/synvia-corp/Open-Higgsfield",
+   "dt": "2026-12-04T00:36:38+00:00",
+   "summary": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT.",
+   "extra": {
+    "stars": 743,
+    "language": "JavaScript",
+    "topics": [
+     "ai-agent",
+     "ai-video",
+     "fastapi",
+     "flux",
+     "generative-ai",
+     "higgsfield"
+    ],
+    "created": "2026-12-04",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 6.797,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-22 推荐过",
+   "summary_zh": "Open-Higgsfield 是一个开源 AI 多媒体创作平台，集成 240 多种模型，支持 AI Agent、广告短片制作及 MCP 协议，可本地化部署。",
+   "why_zh": "多模型编排与 Agent 工具集成。掌握如何通过 MCP 协议将多种生成式 AI 模型封装为 Agent 可调用的工具集，提升系统扩展性。"
+  }
+ ]
+}
