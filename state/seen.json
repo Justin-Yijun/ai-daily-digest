@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -15067,7 +15067,7 @@
   },
   "https://github.com/StanislavV01/pdfctx": {
    "title": "StanislavV01/pdfctx",
-   "date": "2026-12-26",
+   "date": "2026-12-27",
    "tokens": [],
    "source": "github",
    "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
@@ -17322,11 +17322,8 @@
   },
   "https://github.com/yetone/alma": {
    "title": "yetone/alma",
-   "date": "2026-12-26",
-   "tokens": [
-    "alma",
-    "yetone"
-   ],
+   "date": "2026-12-27",
+   "tokens": [],
    "source": "github",
    "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
    "why_zh": "属于 Agent 基础设施与交互设计领域，可学习如何构建跨平台 Agent 运行时环境及统一的 GUI 交互协议。"
@@ -17351,27 +17348,16 @@
   },
   "https://github.com/lymvista/DeskDive": {
    "title": "lymvista/DeskDive",
-   "date": "2026-12-26",
-   "tokens": [
-    "deskdive",
-    "lymvista"
-   ],
+   "date": "2026-12-27",
+   "tokens": [],
    "source": "github",
    "summary_zh": "DeskDive 是一个基于 Rust 开发的轻量级桌面控制工具，支持 MCP 协议，具备小于 6ms 的屏幕捕获延迟与跨模型兼容性。",
    "why_zh": "属于 Agent 具身智能与工具调用领域，可学习如何利用 Rust 实现高性能屏幕捕获及 MCP 协议的集成实践。"
   },
   "https://huggingface.co/papers/2612.41450": {
    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-   "date": "2026-12-26",
-   "tokens": [
-    "agents",
-    "ai",
-    "harnesses",
-    "improve",
-    "own",
-    "rsibench",
-    "their"
-   ],
+   "date": "2026-12-27",
+   "tokens": [],
    "source": "paper",
    "summary_zh": "RSIBench 探讨了 AI Agent 自我改进其执行框架（Harness）的可行性，评估了递归自我提升在处理未见任务时的泛化能力。",
    "why_zh": "属于 Agent 自我进化与元学习领域，可学习如何构建递归反馈循环及评估 Agent 自主优化工具链的有效性。"
@@ -17523,7 +17509,210 @@
    "source": "youtube",
    "summary_zh": "2027 年 AI 领域核心趋势包括软件工厂化、全天候 Orchestrator Agent、计算机控制 Agent 以及前沿模型的技术壁垒。",
    "why_zh": "AI 工程架构规划。掌握 Agent 编排与系统级自动化控制的演进方向，明确从单一模型调用向复杂 Agent 系统迁移的工程重点。"
+  },
+  "https://arxiv.org/abs/2612.39880": {
+   "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+   "date": "2026-12-27",
+   "tokens": [
+    "alet",
+    "call",
+    "conversations",
+    "evaluating",
+    "tools",
+    "turkish"
+   ],
+   "source": "paper",
+   "summary_zh": "ALET 评估框架通过 100 个人工编写的土耳其语对话，量化分析了语言模型在 11 个领域中调用工具的时机与准确性。",
+   "why_zh": "属于 Function Calling 评估领域，可学习如何构建多轮对话数据集并设计针对工具调用决策的量化评分指标。"
+  },
+  "https://github.com/KrisWuli006/k-graph-saas": {
+   "title": "KrisWuli006/k-graph-saas",
+   "date": "2026-12-27",
+   "tokens": [
+    "graph",
+    "kriswuli006",
+    "saas"
+   ],
+   "source": "github",
+   "summary_zh": "k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。",
+   "why_zh": "属于 GraphRAG 架构设计，可学习如何将非结构化文档转化为知识图谱并实现跨文档溯源的工程化落地。"
+  },
+  "https://arxiv.org/abs/2612.39836": {
+   "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+   "date": "2026-12-27",
+   "tokens": [
+    "benchmark",
+    "cross",
+    "curves",
+    "domain",
+    "extrapolate",
+    "laws",
+    "performance",
+    "retrograde",
+    "scalability"
+   ],
+   "source": "paper",
+   "summary_zh": "研究探讨了跨学科缩放定律的普适性，重点分析数据驱动的函数形式是否能预测模型性能在达到最优后的下降趋势。",
+   "why_zh": "属于大模型训练稳定性与 Scaling Laws 研究，可学习如何通过数学建模预测模型性能瓶颈及训练极限。"
+  },
+  "https://github.com/ShinMegamiBoson/lookatmyquant": {
+   "title": "ShinMegamiBoson/lookatmyquant",
+   "date": "2026-12-27",
+   "tokens": [
+    "lookatmyquant",
+    "shinmegamiboson"
+   ],
+   "source": "github",
+   "summary_zh": "lookatmyquant 提供针对 Trellis 量化 LLM 的编译工具，支持 Apple Silicon MLX 与 NVIDIA CUDA 推理及 Turbo4 推理加速。",
+   "why_zh": "属于模型量化与推理优化，可学习如何针对不同硬件架构实现高效的量化算子部署与投机采样加速。"
+  },
+  "https://news.ycombinator.com/item?id=51050528": {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "date": "2026-12-27",
+   "tokens": [
+    "anthropic",
+    "ask",
+    "build",
+    "claude",
+    "does",
+    "environments",
+    "hn",
+    "opted",
+    "rl",
+    "traces",
+    "use"
+   ],
+   "source": "hackernews",
+   "summary_zh": "讨论 Anthropic 隐私协议中关于用户数据在“模型训练”与“强化学习环境构建”之间的界定模糊性及其合规影响。",
+   "why_zh": "属于 AI 工程伦理与数据隐私合规，可学习在构建 RLHF 数据流水线时如何处理用户数据授权与隐私边界。"
+  },
+  "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms": {
+   "title": "Evil Attractor States in LLMs",
+   "date": "2026-12-27",
+   "tokens": [
+    "attractor",
+    "evil",
+    "llms",
+    "states"
+   ],
+   "source": "hackernews",
+   "summary_zh": "分析大模型中存在的“邪恶吸引子状态”，探讨模型在特定输入下陷入非预期、有害或逻辑死循环的动力学机制。",
+   "why_zh": "属于模型鲁棒性与安全性分析，可学习如何通过动力学视角诊断模型输出的异常行为并设计防御性对齐策略。"
+  },
+  "https://github.com/NVlabs/nanolize": {
+   "title": "NVlabs/nanolize",
+   "date": "2026-12-27",
+   "tokens": [
+    "nanolize",
+    "nvlabs"
+   ],
+   "source": "github",
+   "summary_zh": "NVlabs 开源 nanolize 项目，支持将代码库转换为视频格式，用于可视化代码演进或展示项目结构。",
+   "why_zh": "属于多模态数据处理技能点，可学习如何将结构化代码映射为视觉流，适用于构建 AI 辅助的代码演示工具。"
+  },
+  "https://github.com/clipy-recorder/video-to-markdown": {
+   "title": "clipy-recorder/video-to-markdown",
+   "date": "2026-12-27",
+   "tokens": [
+    "clipy",
+    "markdown",
+    "recorder",
+    "video"
+   ],
+   "source": "github",
+   "summary_zh": "clipy-recorder 开源工具，可将 YouTube、Loom 或本地视频转换为包含时间戳、关键帧和转录文本的 Markdown 格式。",
+   "why_zh": "属于 Agent 数据预处理技能点，可复用其从多媒体中提取结构化上下文的流水线，用于增强 Agent 的多模态感知能力。"
+  },
+  "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article": {
+   "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+   "date": "2026-12-27",
+   "tokens": [
+    "agent",
+    "harness",
+    "loop",
+    "复杂业务",
+    "实践",
+    "快手电商导购的",
+    "的持续进化"
+   ],
+   "source": "blog",
+   "summary_zh": "快手电商通过 Harness Loop 机制实现复杂业务 Agent 的持续进化，通过闭环反馈优化导购场景下的决策能力。",
+   "why_zh": "属于 Agent 架构设计技能点，可学习如何构建业务反馈闭环（Feedback Loop）以实现 Agent 在复杂生产环境中的自我迭代。"
+  },
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "date": "2026-12-27",
+   "tokens": [
+    "25",
+    "advent",
+    "build",
+    "datasette",
+    "day",
+    "plugins",
+    "release"
+   ],
+   "source": "blog",
+   "summary_zh": "Simon Willison 分享了使用 cookiecutter 模板、GitHub Actions 和 Claude Code 构建并发布 Datasette 插件的标准化流程。",
+   "why_zh": "属于 AI 辅助开发工程化技能点，可学习如何利用 AI Agent 自动化维护开源项目生命周期，提升开发与交付效率。"
+  },
+  "https://www.youtube.com/watch?v=PZLC3WKuvK8": {
+   "title": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
+   "date": "2026-12-27",
+   "tokens": [
+    "100x",
+    "ai",
+    "code",
+    "don",
+    "faster",
+    "if",
+    "ship",
+    "we"
+   ],
+   "source": "youtube",
+   "summary_zh": "探讨 AI 编码提速与实际交付效率之间的鸿沟，分析在 Agent 时代如何通过优化工作流解决应用落地的最后一步。",
+   "why_zh": "属于 AI 工程化落地技能点，可学习如何识别并消除 AI 辅助开发中的瓶颈，提升从原型到生产环境的交付质量。"
+  },
+  "https://www.youtube.com/watch?v=ewlVaxIgn8s": {
+   "title": "Pack Of Pups - A Low Bit Qwen4-35B",
+   "date": "2026-12-27",
+   "tokens": [
+    "35b",
+    "bit",
+    "low",
+    "pack",
+    "pups",
+    "qwen4"
+   ],
+   "source": "youtube",
+   "summary_zh": "分析 Qwen4-35B 的低比特量化版本 Pack Of Pups，探讨其在保持性能前提下降低推理资源消耗的实现方案。",
+   "why_zh": "属于 LLM 模型优化技能点，可学习量化技术在高性能模型部署中的应用，以及如何平衡模型精度与推理成本。"
+  },
+  "https://www.langchain.com/blog/building-persistent-agents": {
+   "title": "Building Persistent Agents",
+   "date": "2026-12-27",
+   "tokens": [
+    "agents",
+    "building",
+    "persistent"
+   ],
+   "source": "blog",
+   "summary_zh": "LangChain 提出持久化 Agent 设计范式，强调通过状态管理、持续观测与治理机制，实现 Agent 在跨团队、多工具场景下的长期目标执行与自我演进。",
+   "why_zh": "属于 Agent 架构设计技能点，可复用其持久化状态存储与运行时监控的工程化模式，解决复杂任务中 Agent 记忆丢失与行为不可控问题。"
+  },
+  "https://www.youtube.com/watch?v=rOdwPZjrRAQ": {
+   "title": "My Post Quantum Cryptography Guide",
+   "date": "2026-12-27",
+   "tokens": [
+    "cryptography",
+    "guide",
+    "my",
+    "post",
+    "quantum"
+   ],
+   "source": "youtube",
+   "summary_zh": "前沿 AI 模型对现代加密算法构成潜在威胁，促使科技巨头加速向后量子密码学 (Post Quantum Cryptography) 迁移以应对未来解密风险。",
+   "why_zh": "属于 AI 安全与基础设施技能点，可复用其对模型能力边界的风险评估逻辑，在构建 AI 系统时前瞻性地考虑数据传输与加密协议的安全性。"
   }
  },
- "updated": "2026-12-25T16:46:31.607622+00:00"
+ "updated": "2026-12-26T17:24:49.428881+00:00"
 }

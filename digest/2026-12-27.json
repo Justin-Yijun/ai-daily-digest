@@ -1,0 +1,597 @@
+{
+ "date": "2026-12-27",
+ "generated": "2026-12-27 01:24",
+ "source_count": {
+  "github": 73,
+  "youtube": 44,
+  "blog": 76,
+  "paper": 24,
+  "hackernews": 10
+ },
+ "failures": {
+  "www.leiphone.com": 1
+ },
+ "failure_errors": {
+  "www.leiphone.com": "HTTP 502 (Bad Gateway)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+   "link": "https://arxiv.org/abs/2612.39880",
+   "dt": "2026-12-26T00:00:00-05:00",
+   "summary": "arXiv:2612.39880v1 Announce Type: new Abstract: ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score excludes post-result stops, retaining 298 action decisions. On the 17-entry Turkish Function Calling Leaderboard (TFCL), Gemma-4-26B-A4B-it leads at 90.94%, but its 1.01-point advantage over Nemotron has a",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 4.475,
+   "score": 8.95,
+   "tokens": [
+    "alet",
+    "call",
+    "conversations",
+    "evaluating",
+    "tools",
+    "turkish"
+   ],
+   "flag": "new",
+   "summary_zh": "ALET 评估框架通过 100 个人工编写的土耳其语对话，量化分析了语言模型在 11 个领域中调用工具的时机与准确性。",
+   "why_zh": "属于 Function Calling 评估领域，可学习如何构建多轮对话数据集并设计针对工具调用决策的量化评分指标。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "KrisWuli006/k-graph-saas",
+   "link": "https://github.com/KrisWuli006/k-graph-saas",
+   "dt": "2026-12-10T00:58:14+00:00",
+   "summary": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+   "extra": {
+    "stars": 946,
+    "language": "Python",
+    "topics": [
+     "document-qa",
+     "entity-extraction",
+     "graph-visualization",
+     "graphrag",
+     "hybrid-search",
+     "knowledge-base"
+    ],
+    "created": "2026-12-10",
+    "pushed": "2026-12-26"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp"
+   ],
+   "learn_score": 2.107,
+   "score": 8.377,
+   "tokens": [
+    "graph",
+    "kriswuli006",
+    "saas"
+   ],
+   "flag": "new",
+   "summary_zh": "k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。",
+   "why_zh": "属于 GraphRAG 架构设计，可学习如何将非结构化文档转化为知识图谱并实现跨文档溯源的工程化落地。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+   "link": "https://arxiv.org/abs/2612.39836",
+   "dt": "2026-12-26T00:00:00-05:00",
+   "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmar",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "multi_agent",
+    "eval_observability"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "benchmark",
+    "cross",
+    "curves",
+    "domain",
+    "extrapolate",
+    "laws",
+    "performance",
+    "retrograde",
+    "scalability"
+   ],
+   "flag": "new",
+   "summary_zh": "研究探讨了跨学科缩放定律的普适性，重点分析数据驱动的函数形式是否能预测模型性能在达到最优后的下降趋势。",
+   "why_zh": "属于大模型训练稳定性与 Scaling Laws 研究，可学习如何通过数学建模预测模型性能瓶颈及训练极限。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "ShinMegamiBoson/lookatmyquant",
+   "link": "https://github.com/ShinMegamiBoson/lookatmyquant",
+   "dt": "2026-10-31T17:40:04+00:00",
+   "summary": "Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors",
+   "extra": {
+    "stars": 1547,
+    "language": "Python",
+    "topics": [
+     "ai-safety",
+     "apple-silicon",
+     "cuda",
+     "inference",
+     "inkling",
+     "ios"
+    ],
+    "created": "2026-10-31",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 0.918,
+   "score": 3.672,
+   "tokens": [
+    "lookatmyquant",
+    "shinmegamiboson"
+   ],
+   "flag": "new",
+   "summary_zh": "lookatmyquant 提供针对 Trellis 量化 LLM 的编译工具，支持 Apple Silicon MLX 与 NVIDIA CUDA 推理及 Turbo4 推理加速。",
+   "why_zh": "属于模型量化与推理优化，可学习如何针对不同硬件架构实现高效的量化算子部署与投机采样加速。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "link": "https://news.ycombinator.com/item?id=51050528",
+   "dt": "2026-12-25T15:34:21+00:00",
+   "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problem",
+   "extra": {
+    "points": 337,
+    "comments": 228,
+    "hn_link": "https://news.ycombinator.com/item?id=51050528"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.528,
+   "tokens": [
+    "anthropic",
+    "ask",
+    "build",
+    "claude",
+    "does",
+    "environments",
+    "hn",
+    "opted",
+    "rl",
+    "traces",
+    "use"
+   ],
+   "flag": "new",
+   "summary_zh": "讨论 Anthropic 隐私协议中关于用户数据在“模型训练”与“强化学习环境构建”之间的界定模糊性及其合规影响。",
+   "why_zh": "属于 AI 工程伦理与数据隐私合规，可学习在构建 RLHF 数据流水线时如何处理用户数据授权与隐私边界。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Evil Attractor States in LLMs",
+   "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "dt": "2026-12-25T23:17:07+00:00",
+   "summary": "",
+   "extra": {
+    "points": 236,
+    "comments": 163,
+    "hn_link": "https://news.ycombinator.com/item?id=51054983"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.373,
+   "tokens": [
+    "attractor",
+    "evil",
+    "llms",
+    "states"
+   ],
+   "flag": "new",
+   "summary_zh": "分析大模型中存在的“邪恶吸引子状态”，探讨模型在特定输入下陷入非预期、有害或逻辑死循环的动力学机制。",
+   "why_zh": "属于模型鲁棒性与安全性分析，可学习如何通过动力学视角诊断模型输出的异常行为并设计防御性对齐策略。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "NVlabs/nanolize",
+   "link": "https://github.com/NVlabs/nanolize",
+   "dt": "2026-12-04T16:03:58+00:00",
+   "summary": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+   "extra": {
+    "stars": 3493,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "claude-code",
+     "code2video",
+     "codex",
+     "coding-agents",
+     "harness-engineering"
+    ],
+    "created": "2026-12-04",
+    "pushed": "2026-12-26"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.06,
+   "tokens": [
+    "nanolize",
+    "nvlabs"
+   ],
+   "flag": "new",
+   "summary_zh": "NVlabs 开源 nanolize 项目，支持将代码库转换为视频格式，用于可视化代码演进或展示项目结构。",
+   "why_zh": "属于多模态数据处理技能点，可学习如何将结构化代码映射为视觉流，适用于构建 AI 辅助的代码演示工具。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "clipy-recorder/video-to-markdown",
+   "link": "https://github.com/clipy-recorder/video-to-markdown",
+   "dt": "2026-12-06T09:09:07+00:00",
+   "summary": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no account.",
+   "extra": {
+    "stars": 1023,
+    "language": "Shell",
+    "topics": [
+     "ai-agents",
+     "arec",
+     "claude-code",
+     "cli",
+     "clipy",
+     "codex"
+    ],
+    "created": "2026-12-06",
+    "pushed": "2026-12-25"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.06,
+   "tokens": [
+    "clipy",
+    "markdown",
+    "recorder",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "clipy-recorder 开源工具，可将 YouTube、Loom 或本地视频转换为包含时间戳、关键帧和转录文本的 Markdown 格式。",
+   "why_zh": "属于 Agent 数据预处理技能点，可复用其从多媒体中提取结构化上下文的流水线，用于增强 Agent 的多模态感知能力。"
+  },
+  {
+   "source": "blog",
+   "source_label": "InfoQ 中文 AI",
+   "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+   "link": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+   "dt": "2026-12-26T10:01:14+00:00",
+   "summary": "点击查看原文>",
+   "extra": {},
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "agent",
+    "harness",
+    "loop",
+    "复杂业务",
+    "实践",
+    "快手电商导购的",
+    "的持续进化"
+   ],
+   "flag": "new",
+   "summary_zh": "快手电商通过 Harness Loop 机制实现复杂业务 Agent 的持续进化，通过闭环反馈优化导购场景下的决策能力。",
+   "why_zh": "属于 Agent 架构设计技能点，可学习如何构建业务反馈闭环（Feedback Loop）以实现 Agent 在复杂生产环境中的自我迭代。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "dt": "2026-12-25T11:31:54+00:00",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+   "extra": {},
+   "skills": [],
+   "learn_score": 1.147,
+   "score": 1.147,
+   "tokens": [
+    "25",
+    "advent",
+    "build",
+    "datasette",
+    "day",
+    "plugins",
+    "release"
+   ],
+   "flag": "new",
+   "summary_zh": "Simon Willison 分享了使用 cookiecutter 模板、GitHub Actions 和 Claude Code 构建并发布 Datasette 插件的标准化流程。",
+   "why_zh": "属于 AI 辅助开发工程化技能点，可学习如何利用 AI Agent 自动化维护开源项目生命周期，提升开发与交付效率。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "If We Can Code \"100x\" Faster With AI, Why Don’t We Ship 100x Faster?",
+   "link": "https://www.youtube.com/watch?v=PZLC3WKuvK8",
+   "dt": "2026-12-17T01:00:10+00:00",
+   "summary": "Get started with Eney: https://bit.ly/Eney_ColeMedin3 Eney is available now for Mac at the website eney.ai and is free to try for your first 14 days with 10,000 AI credits. Eney is also available for iPhone on the App Store. ~~~~~~~~~~~~~~~~~~~~~~~~~~ If coding agents are so powerful, why is it still so hard to actually finish an application? You can spend a weekend building something you’re excited to launch, spend another month adding features, and somehow be further away from getting it out t…",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "PZLC3WKuvK8"
+   },
+   "skills": [],
+   "learn_score": 1.033,
+   "score": 1.033,
+   "tokens": [
+    "100x",
+    "ai",
+    "code",
+    "don",
+    "faster",
+    "if",
+    "ship",
+    "we"
+   ],
+   "flag": "new",
+   "summary_zh": "探讨 AI 编码提速与实际交付效率之间的鸿沟，分析在 Agent 时代如何通过优化工作流解决应用落地的最后一步。",
+   "why_zh": "属于 AI 工程化落地技能点，可学习如何识别并消除 AI 辅助开发中的瓶颈，提升从原型到生产环境的交付质量。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Sam Witteveen",
+   "title": "Pack Of Pups - A Low Bit Qwen4-35B",
+   "link": "https://www.youtube.com/watch?v=ewlVaxIgn8s",
+   "dt": "2026-12-21T15:00:02+00:00",
+   "summary": "In this video I look at Pack of Pups a low bit version of Qwen4-35B Blog: https://loyal.ai/packofpups HF: https://huggingface.co/LoyalAI/Pack-of-Pups 2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw Twitter: https://x.com/Sam_Witteveen 🕵️ Interested in building LLM Agents? Fill out the form below Building LLM Agents Form: https://drp.li/dIMes 👨‍💻Github: https://github.com/samwit/llm-tutorials ⏱️Time Stamps: 00:00 Pack of Pups 01:31 Ternary Weights Explained 05:27 Mac Claims …",
+   "extra": {
+    "channel": "Sam Witteveen",
+    "video_id": "ewlVaxIgn8s"
+   },
+   "skills": [],
+   "learn_score": 1.013,
+   "score": 1.013,
+   "tokens": [
+    "35b",
+    "bit",
+    "low",
+    "pack",
+    "pups",
+    "qwen4"
+   ],
+   "flag": "new",
+   "summary_zh": "分析 Qwen4-35B 的低比特量化版本 Pack Of Pups，探讨其在保持性能前提下降低推理资源消耗的实现方案。",
+   "why_zh": "属于 LLM 模型优化技能点，可学习量化技术在高性能模型部署中的应用，以及如何平衡模型精度与推理成本。"
+  },
+  {
+   "source": "blog",
+   "source_label": "LangChain 博客",
+   "title": "Building Persistent Agents",
+   "link": "https://www.langchain.com/blog/building-persistent-agents",
+   "dt": "2026-12-23T02:13:07+00:00",
+   "summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+   "extra": {},
+   "skills": [],
+   "learn_score": 1.009,
+   "score": 1.009,
+   "tokens": [
+    "agents",
+    "building",
+    "persistent"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain 提出持久化 Agent 设计范式，强调通过状态管理、持续观测与治理机制，实现 Agent 在跨团队、多工具场景下的长期目标执行与自我演进。",
+   "why_zh": "属于 Agent 架构设计技能点，可复用其持久化状态存储与运行时监控的工程化模式，解决复杂任务中 Agent 记忆丢失与行为不可控问题。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · IndyDevDan",
+   "title": "My Post Quantum Cryptography Guide",
+   "link": "https://www.youtube.com/watch?v=rOdwPZjrRAQ",
+   "dt": "2026-12-14T14:00:19+00:00",
+   "summary": "Engineers... Anthropic and OpenAI just cracked the fabric of modern software security. They won't tell us what their models found, but every major tech company unanimously issued one urgent warning: migrate to post quantum cryptography immediately. 🔥 Attackers are already harvesting your encrypted traffic right now to decrypt it later. The timeline didn't stay at 2029. Frontier AI models are finding flaws in classical encryption today, and what frontier models can do today, cheap workhorse model…",
+   "extra": {
+    "channel": "IndyDevDan",
+    "video_id": "rOdwPZjrRAQ"
+   },
+   "skills": [],
+   "learn_score": 0.956,
+   "score": 0.956,
+   "tokens": [
+    "cryptography",
+    "guide",
+    "my",
+    "post",
+    "quantum"
+   ],
+   "flag": "new",
+   "summary_zh": "前沿 AI 模型对现代加密算法构成潜在威胁，促使科技巨头加速向后量子密码学 (Post Quantum Cryptography) 迁移以应对未来解密风险。",
+   "why_zh": "属于 AI 安全与基础设施技能点，可复用其对模型能力边界的风险评估逻辑，在构建 AI 系统时前瞻性地考虑数据传输与加密协议的安全性。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 1224,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-25"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.832,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-26 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yetone/alma",
+   "link": "https://github.com/yetone/alma",
+   "dt": "2026-12-24T12:09:19+00:00",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "extra": {
+    "stars": 6061,
+    "language": "Go",
+    "topics": [],
+    "created": "2026-12-24",
+    "pushed": "2026-12-26"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.962,
+   "score": 7.848,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-26 推荐过",
+   "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
+   "why_zh": "属于 Agent 基础设施与交互设计领域，可学习如何构建跨平台 Agent 运行时环境及统一的 GUI 交互协议。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "link": "https://huggingface.co/papers/2612.41450",
+   "dt": "2026-12-23T19:00:00+00:00",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+   "extra": {
+    "upvotes": 177,
+    "arxiv": "https://arxiv.org/abs/2612.41450"
+   },
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.485,
+   "score": 7.455,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-26 推荐过",
+   "summary_zh": "RSIBench 探讨了 AI Agent 自我改进其执行框架（Harness）的可行性，评估了递归自我提升在处理未见任务时的泛化能力。",
+   "why_zh": "属于 Agent 自我进化与元学习领域，可学习如何构建递归反馈循环及评估 Agent 自主优化工具链的有效性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 14784,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-26"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-26 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 39290,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-25"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-26 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "lymvista/DeskDive",
+   "link": "https://github.com/lymvista/DeskDive",
+   "dt": "2026-12-15T09:45:49+00:00",
+   "summary": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
+   "extra": {
+    "stars": 6494,
+    "language": "Rust",
+    "topics": [
+     "claude-code",
+     "codex",
+     "computer-use",
+     "computer-use-agent",
+     "deepseek",
+     "desktop-agent"
+    ],
+    "created": "2026-12-15",
+    "pushed": "2026-12-26"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-26 推荐过",
+   "summary_zh": "DeskDive 是一个基于 Rust 开发的轻量级桌面控制工具，支持 MCP 协议，具备小于 6ms 的屏幕捕获延迟与跨模型兼容性。",
+   "why_zh": "属于 Agent 具身智能与工具调用领域，可学习如何利用 Rust 实现高性能屏幕捕获及 MCP 协议的集成实践。"
+  }
+ ]
+}

@@ -1,0 +1,820 @@
+{
+ "week": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "generated": "2026-12-27 01:25",
+ "groups": [
+  {
+   "skill": "prompt_context",
+   "label": "提示 / 上下文工程",
+   "items": [
+    {
+     "source": "github",
+     "source_label": "GitHub",
+     "title": "Nairgalih2000/langfuse",
+     "link": "https://github.com/Nairgalih2000/langfuse",
+     "dt": "2026-12-22T23:44:21+00:00",
+     "summary": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
+     "extra": {
+      "stars": 166,
+      "language": "Rust",
+      "topics": [
+       "evaluation",
+       "fastapi",
+       "langchain",
+       "langfuse",
+       "langfuse-alternative",
+       "langfuse-comparison"
+      ],
+      "created": "2026-12-22",
+      "pushed": "2026-12-24"
+     },
+     "skills": [
+      "prompt_context",
+      "eval_observability"
+     ],
+     "learn_score": 2.479,
+     "score": 7.983,
+     "tokens": [
+      "langfuse",
+      "nairgalih2000"
+     ],
+     "flag": "new",
+     "summary_zh": "Langfuse 提供开源 LLM 可观测性平台，支持 Prompt 追踪、模型输出评估及自托管部署，并新增 Windows SDK。",
+     "why_zh": "属于 LLMOps 监控领域；学习如何通过 Tracing 和 Evaluation 闭环优化生产环境中的 Prompt 工程与模型性能。"
+    }
+   ]
+  },
+  {
+   "skill": "rag",
+   "label": "RAG 检索增强",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+     "link": "https://arxiv.org/abs/2612.29693",
+     "dt": "2026-12-21T00:00:00-05:00",
+     "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "rag",
+      "eval_observability",
+      "training_serving",
+      "llm_fundamentals"
+     ],
+     "learn_score": 4.774,
+     "score": 9.548,
+     "tokens": [
+      "decoupling",
+      "discrete",
+      "generative",
+      "item",
+      "language",
+      "processing",
+      "recommendation",
+      "retrieval",
+      "sequences",
+      "tokens"
+     ],
+     "flag": "new",
+     "summary_zh": "提出一种生成式推荐新框架，将物品序列与离散 Token 解耦，避免了传统生成式检索中因 SID 量化导致的计算开销与精度损失。",
+     "why_zh": "推荐系统架构优化。学习如何通过解耦量化表示与序列建模，降低生成式检索的计算复杂度，提升长序列推荐的推理效率。"
+    },
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.CL",
+     "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+     "link": "https://arxiv.org/abs/2612.29724",
+     "dt": "2026-12-21T00:00:00-05:00",
+     "summary": "arXiv:2612.29724v1 Announce Type: new Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory supersession chains and sever Supreme Court precedent retrieval across the 2024 Indian Penal Code to Bharatiya Nyaya Sanhita transition; and uniform cosine thresholds fail under script-anisotropic floors. We present ",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "rag",
+      "tool_mcp",
+      "eval_observability"
+     ],
+     "learn_score": 4.177,
+     "score": 8.354,
+     "tokens": [
+      "abstention",
+      "bijective",
+      "chaining",
+      "conformal",
+      "constrained",
+      "cross",
+      "dichotomy",
+      "dispatch",
+      "expressivity",
+      "graph",
+      "linear",
+      "lingual",
+      "llm",
+      "mcp",
+      "non",
+      "readout",
+      "split",
+      "statutory",
+      "zero"
+     ],
+     "flag": "new",
+     "summary_zh": "针对多语言环境下的 MCP 工具调度，提出非双射法定链式推理与分层一致性拒绝机制，解决跨语言 Schema 漂移与检索失效问题。",
+     "why_zh": "Agent 工具调用与鲁棒性。掌握在复杂约束条件下，通过分层一致性预测与图约束优化 Agent 跨语言任务的调度准确率。"
+    },
+    {
+     "source": "youtube",
+     "source_label": "YouTube · OpenAI",
+     "title": "What did you ship in 2026 that you’re most proud of?",
+     "link": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+     "dt": "2026-12-23T19:01:17+00:00",
+     "summary": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169 jurisdictions. 🎬 Descript brought video editing to ChatGPT via MCP. Your turn. What did you ship?",
+     "extra": {
+      "channel": "OpenAI",
+      "video_id": ""
+     },
+     "skills": [
+      "rag",
+      "tool_mcp"
+     ],
+     "learn_score": 2.479,
+     "score": 2.479,
+     "tokens": [
+      "2026",
+      "did",
+      "proud",
+      "re",
+      "ship"
+     ],
+     "flag": "new",
+     "summary_zh": "OpenAI 分享了 2026 年开发者生态成果，包括 MCP 协议在视频编辑中的应用、语音 Agent 落地及代码内存安全验证等实践。",
+     "why_zh": "AI 应用架构与协议设计技能点。可复用做法：通过 MCP (Model Context Protocol) 实现跨工具交互，提升 Agent 在垂直业务场景的集成能力。"
+    }
+   ]
+  },
+  {
+   "skill": "tool_mcp",
+   "label": "工具调用 / MCP",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.CL",
+     "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+     "link": "https://arxiv.org/abs/2612.39880",
+     "dt": "2026-12-26T00:00:00-05:00",
+     "summary": "arXiv:2612.39880v1 Announce Type: new Abstract: ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score excludes post-result stops, retaining 298 action decisions. On the 17-entry Turkish Function Calling Leaderboard (TFCL), Gemma-4-26B-A4B-it leads at 90.94%, but its 1.01-point advantage over Nemotron has a",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "tool_mcp",
+      "eval_observability"
+     ],
+     "learn_score": 4.475,
+     "score": 8.95,
+     "tokens": [
+      "alet",
+      "call",
+      "conversations",
+      "evaluating",
+      "tools",
+      "turkish"
+     ],
+     "flag": "new",
+     "summary_zh": "ALET 评估框架通过 100 个人工编写的土耳其语对话，量化分析了语言模型在 11 个领域中调用工具的时机与准确性。",
+     "why_zh": "属于 Function Calling 评估领域，可学习如何构建多轮对话数据集并设计针对工具调用决策的量化评分指标。"
+    }
+   ]
+  },
+  {
+   "skill": "agent_architecture",
+   "label": "Agent 架构与循环",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "HF Daily Papers",
+     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+     "link": "https://huggingface.co/papers/2612.41450",
+     "dt": "2026-12-23T19:00:00+00:00",
+     "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+     "extra": {
+      "upvotes": 23,
+      "arxiv": "https://arxiv.org/abs/2612.41450"
+     },
+     "skills": [
+      "agent_architecture",
+      "eval_observability"
+     ],
+     "learn_score": 2.616,
+     "score": 6.178,
+     "tokens": [
+      "agents",
+      "ai",
+      "harnesses",
+      "improve",
+      "own",
+      "rsibench",
+      "their"
+     ],
+     "flag": "new",
+     "summary_zh": "RSIBench 探讨了 AI Agent 自我改进其执行框架（Harness）的可行性，评估了递归自我提升在处理未见任务时的泛化能力。",
+     "why_zh": "属于 Agent 自我进化与元学习领域，可学习如何构建递归反馈循环及评估 Agent 自主优化工具链的有效性。"
+    }
+   ]
+  },
+  {
+   "skill": "multi_agent",
+   "label": "多智能体协作",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+     "link": "https://arxiv.org/abs/2612.31537",
+     "dt": "2026-12-22T00:00:00-05:00",
+     "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Mult",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "multi_agent",
+      "system_design"
+     ],
+     "learn_score": 3.58,
+     "score": 7.16,
+     "tokens": [
+      "agent",
+      "ai",
+      "architectures",
+      "avatar",
+      "counselor",
+      "first",
+      "integrating",
+      "large",
+      "models",
+      "multi",
+      "powered",
+      "privacy",
+      "retention",
+      "sbirt",
+      "virtual",
+      "zero"
+     ],
+     "flag": "new",
+     "summary_zh": "提出一种基于零留存架构的隐私优先多智能体虚拟咨询系统，通过大模型与虚拟人结合实现 SBIRT 临床筛查。",
+     "why_zh": "涉及隐私计算与多智能体架构设计，可学习如何在医疗等敏感领域通过架构隔离实现合规性与交互体验的平衡。"
+    },
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+     "link": "https://arxiv.org/abs/2612.39836",
+     "dt": "2026-12-26T00:00:00-05:00",
+     "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmar",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "multi_agent",
+      "eval_observability"
+     ],
+     "learn_score": 3.58,
+     "score": 7.16,
+     "tokens": [
+      "benchmark",
+      "cross",
+      "curves",
+      "domain",
+      "extrapolate",
+      "laws",
+      "performance",
+      "retrograde",
+      "scalability"
+     ],
+     "flag": "new",
+     "summary_zh": "研究探讨了跨学科缩放定律的普适性，重点分析数据驱动的函数形式是否能预测模型性能在达到最优后的下降趋势。",
+     "why_zh": "属于大模型训练稳定性与 Scaling Laws 研究，可学习如何通过数学建模预测模型性能瓶颈及训练极限。"
+    }
+   ]
+  },
+  {
+   "skill": "eval_observability",
+   "label": "评测与可观测",
+   "items": [
+    {
+     "source": "paper",
+     "source_label": "arXiv cs.AI",
+     "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+     "link": "https://arxiv.org/abs/2612.37838",
+     "dt": "2026-12-25T00:00:00-05:00",
+     "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks",
+     "extra": {},
+     "weight_override": 1.3,
+     "skills": [
+      "eval_observability",
+      "training_serving"
+     ],
+     "learn_score": 3.58,
+     "score": 7.16,
+     "tokens": [
+      "agents",
+      "ai",
+      "benchmark",
+      "engineering",
+      "grading",
+      "live",
+      "peb",
+      "production",
+      "systems"
+     ],
+     "flag": "new",
+     "summary_zh": "PEB 基准测试通过在实时生产系统中评估 AI Agent 的表现，填补了当前静态环境测试无法衡量生产级工程能力的空白。",
+     "why_zh": "属于 Agent 评估体系领域，可学习如何设计针对生产环境的动态测试用例及实时系统反馈评估机制。"
+    },
+    {
+     "source": "paper",
+     "source_label": "HF Daily Papers",
+     "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+     "link": "https://huggingface.co/papers/2612.39766",
+     "dt": "2026-12-22T19:00:00+00:00",
+     "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+     "extra": {
+      "upvotes": 132,
+      "arxiv": "https://arxiv.org/abs/2612.39766"
+     },
+     "skills": [
+      "eval_observability",
+      "training_serving"
+     ],
+     "learn_score": 2.616,
+     "score": 7.848,
+     "tokens": [
+      "agents",
+      "ai",
+      "browser",
+      "exploration",
+      "rebuild",
+      "through",
+      "websitebench",
+      "websites"
+     ],
+     "flag": "new",
+     "summary_zh": "WebsiteBench 基准测试集包含 70 个全栈网站，用于评估 AI Agent 通过浏览器交互复刻网站外观与行为的能力。",
+     "why_zh": "属于 Agent 自动化与多模态交互领域；学习如何构建复杂任务的评估基准（Benchmark）及评估 Agent 的长程规划能力。"
+    },
+    {
+     "source": "youtube",
+     "source_label": "YouTube · Cole Medin",
+     "title": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
+     "link": "https://www.youtube.com/watch?v=LUknbl8bMIQ",
+     "dt": "2026-12-21T20:42:06+00:00",
+     "summary": "A lot of AI agents pass every eval and still leave customers frustrated, because most evals grade one response at a time. The customer has to repeat themselves, correct the agent, or give up and find what they wanted on the site themselves, and every single turn still scores great. So I show you how to evaluate the agent experience, the whole conversation, with a skill you can give Claude Code or any agent to find these failures in your own production conversations. And once you're at tens of th…",
+     "extra": {
+      "channel": "Cole Medin",
+      "video_id": "LUknbl8bMIQ"
+     },
+     "skills": [
+      "eval_observability"
+     ],
+     "learn_score": 2.582,
+     "score": 2.582,
+     "tokens": [
+      "agent",
+      "agents",
+      "ai",
+      "bad",
+      "experience",
+      "great",
+      "ones",
+      "separates"
+     ],
+     "flag": "new",
+     "summary_zh": "AI Agent 评估应从单轮响应转向全链路对话体验，通过评估用户纠错频率和任务完成效率来衡量 Agent 的实际可用性。",
+     "why_zh": "属于 Agent 系统设计与评估技能点，学习如何构建多轮对话评估指标，避免单一指标导致的指标虚高问题。"
+    },
+    {
+     "source": "paper",
+     "source_label": "HF Daily Papers",
+     "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+     "link": "https://huggingface.co/papers/2612.31817",
+     "dt": "2026-12-18T19:00:00+00:00",
+     "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a",
+     "extra": {
+      "upvotes": 2,
+      "arxiv": "https://arxiv.org/abs/2612.31817"
+     },
+     "skills": [
+      "eval_observability",
+      "training_serving"
+     ],
+     "learn_score": 2.485,
+     "score": 4.97,
+     "tokens": [
+      "contrastive",
+      "drift",
+      "filtering",
+      "fine",
+      "hoc",
+      "lora",
+      "post",
+      "repair",
+      "space",
+      "surgery",
+      "tuning",
+      "weight"
+     ],
+     "flag": "new",
+     "summary_zh": "提出一种对比过滤算法，用于修复 LoRA 微调导致的模型能力漂移，解决微调后通用推理与对齐能力下降问题。",
+     "why_zh": "属于模型微调与对齐优化领域，学习如何通过权重空间手术修复模型退化，提升微调后的模型鲁棒性。"
+    }
+   ]
+  }
+ ],
+ "items": [
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+   "link": "https://arxiv.org/abs/2612.29693",
+   "dt": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID layers, imposing quantization loss and additional computational costs ($O(N^2L^2)$ for attention and $O(NL)$ for linear layers). Although seminal GR literature implicitly assumes that user history must",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "eval_observability",
+    "training_serving",
+    "llm_fundamentals"
+   ],
+   "learn_score": 4.774,
+   "score": 9.548,
+   "tokens": [
+    "decoupling",
+    "discrete",
+    "generative",
+    "item",
+    "language",
+    "processing",
+    "recommendation",
+    "retrieval",
+    "sequences",
+    "tokens"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种生成式推荐新框架，将物品序列与离散 Token 解耦，避免了传统生成式检索中因 SID 量化导致的计算开销与精度损失。",
+   "why_zh": "推荐系统架构优化。学习如何通过解耦量化表示与序列建模，降低生成式检索的计算复杂度，提升长序列推荐的推理效率。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "ALET: Evaluating When and How to Call Tools in Turkish Conversations",
+   "link": "https://arxiv.org/abs/2612.39880",
+   "dt": "2026-12-26T00:00:00-05:00",
+   "summary": "arXiv:2612.39880v1 Announce Type: new Abstract: ALET evaluates when and how language models call tools in 100 human-authored Turkish conversations covering 11 domains. We analyze 13,720 predictions from 28 configurations and 4,410 predictions from nine repeated runs. The primary Decision score excludes post-result stops, retaining 298 action decisions. On the 17-entry Turkish Function Calling Leaderboard (TFCL), Gemma-4-26B-A4B-it leads at 90.94%, but its 1.01-point advantage over Nemotron has a",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 4.475,
+   "score": 8.95,
+   "tokens": [
+    "alet",
+    "call",
+    "conversations",
+    "evaluating",
+    "tools",
+    "turkish"
+   ],
+   "flag": "new",
+   "summary_zh": "ALET 评估框架通过 100 个人工编写的土耳其语对话，量化分析了语言模型在 11 个领域中调用工具的时机与准确性。",
+   "why_zh": "属于 Function Calling 评估领域，可学习如何构建多轮对话数据集并设计针对工具调用决策的量化评分指标。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.CL",
+   "title": "Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy",
+   "link": "https://arxiv.org/abs/2612.29724",
+   "dt": "2026-12-21T00:00:00-05:00",
+   "summary": "arXiv:2612.29724v1 Announce Type: new Abstract: Routing queries across 22 Scheduled Languages to typed Model Context Protocol (MCP) tools exposes three failure modes: small language models incur cross-script schema drift and multi-second latency; flat vector indexes invert statutory supersession chains and sever Supreme Court precedent retrieval across the 2024 Indian Penal Code to Bharatiya Nyaya Sanhita transition; and uniform cosine thresholds fail under script-anisotropic floors. We present ",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 4.177,
+   "score": 8.354,
+   "tokens": [
+    "abstention",
+    "bijective",
+    "chaining",
+    "conformal",
+    "constrained",
+    "cross",
+    "dichotomy",
+    "dispatch",
+    "expressivity",
+    "graph",
+    "linear",
+    "lingual",
+    "llm",
+    "mcp",
+    "non",
+    "readout",
+    "split",
+    "statutory",
+    "zero"
+   ],
+   "flag": "new",
+   "summary_zh": "针对多语言环境下的 MCP 工具调度，提出非双射法定链式推理与分层一致性拒绝机制，解决跨语言 Schema 漂移与检索失效问题。",
+   "why_zh": "Agent 工具调用与鲁棒性。掌握在复杂约束条件下，通过分层一致性预测与图约束优化 Agent 跨语言任务的调度准确率。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Privacy-First Multi-Agent AI Powered Virtual Counselor for SBIRT: Integrating Large Avatar Models with Zero-Retention Architectures",
+   "link": "https://arxiv.org/abs/2612.31537",
+   "dt": "2026-12-22T00:00:00-05:00",
+   "summary": "arXiv:2612.31537v1 Announce Type: new Abstract: The Screening, Brief Intervention, and Referral to Treatment (SBIRT) framework is critical for early detection of substance use problems, yet its clinical adoption is impeded by resource constraints and patient reluctance to disclose sen- sitive behaviors. While Large Language Models (LLMs) offer conversational capabilities, their clinical deployment is limited by unreliable protocol adherence and privacy concerns. We introduce a Privacy-First Mult",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "multi_agent",
+    "system_design"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "agent",
+    "ai",
+    "architectures",
+    "avatar",
+    "counselor",
+    "first",
+    "integrating",
+    "large",
+    "models",
+    "multi",
+    "powered",
+    "privacy",
+    "retention",
+    "sbirt",
+    "virtual",
+    "zero"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种基于零留存架构的隐私优先多智能体虚拟咨询系统，通过大模型与虚拟人结合实现 SBIRT 临床筛查。",
+   "why_zh": "涉及隐私计算与多智能体架构设计，可学习如何在医疗等敏感领域通过架构隔离实现合规性与交互体验的平衡。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+   "link": "https://arxiv.org/abs/2612.37838",
+   "dt": "2026-12-25T00:00:00-05:00",
+   "summary": "arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "agents",
+    "ai",
+    "benchmark",
+    "engineering",
+    "grading",
+    "live",
+    "peb",
+    "production",
+    "systems"
+   ],
+   "flag": "new",
+   "summary_zh": "PEB 基准测试通过在实时生产系统中评估 AI Agent 的表现，填补了当前静态环境测试无法衡量生产级工程能力的空白。",
+   "why_zh": "属于 Agent 评估体系领域，可学习如何设计针对生产环境的动态测试用例及实时系统反馈评估机制。"
+  },
+  {
+   "source": "paper",
+   "source_label": "arXiv cs.AI",
+   "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+   "link": "https://arxiv.org/abs/2612.39836",
+   "dt": "2026-12-26T00:00:00-05:00",
+   "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmar",
+   "extra": {},
+   "weight_override": 1.3,
+   "skills": [
+    "multi_agent",
+    "eval_observability"
+   ],
+   "learn_score": 3.58,
+   "score": 7.16,
+   "tokens": [
+    "benchmark",
+    "cross",
+    "curves",
+    "domain",
+    "extrapolate",
+    "laws",
+    "performance",
+    "retrograde",
+    "scalability"
+   ],
+   "flag": "new",
+   "summary_zh": "研究探讨了跨学科缩放定律的普适性，重点分析数据驱动的函数形式是否能预测模型性能在达到最优后的下降趋势。",
+   "why_zh": "属于大模型训练稳定性与 Scaling Laws 研究，可学习如何通过数学建模预测模型性能瓶颈及训练极限。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+   "link": "https://huggingface.co/papers/2612.39766",
+   "dt": "2026-12-22T19:00:00+00:00",
+   "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+   "extra": {
+    "upvotes": 132,
+    "arxiv": "https://arxiv.org/abs/2612.39766"
+   },
+   "skills": [
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 2.616,
+   "score": 7.848,
+   "tokens": [
+    "agents",
+    "ai",
+    "browser",
+    "exploration",
+    "rebuild",
+    "through",
+    "websitebench",
+    "websites"
+   ],
+   "flag": "new",
+   "summary_zh": "WebsiteBench 基准测试集包含 70 个全栈网站，用于评估 AI Agent 通过浏览器交互复刻网站外观与行为的能力。",
+   "why_zh": "属于 Agent 自动化与多模态交互领域；学习如何构建复杂任务的评估基准（Benchmark）及评估 Agent 的长程规划能力。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "link": "https://huggingface.co/papers/2612.41450",
+   "dt": "2026-12-23T19:00:00+00:00",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+   "extra": {
+    "upvotes": 23,
+    "arxiv": "https://arxiv.org/abs/2612.41450"
+   },
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.616,
+   "score": 6.178,
+   "tokens": [
+    "agents",
+    "ai",
+    "harnesses",
+    "improve",
+    "own",
+    "rsibench",
+    "their"
+   ],
+   "flag": "new",
+   "summary_zh": "RSIBench 探讨了 AI Agent 自我改进其执行框架（Harness）的可行性，评估了递归自我提升在处理未见任务时的泛化能力。",
+   "why_zh": "属于 Agent 自我进化与元学习领域，可学习如何构建递归反馈循环及评估 Agent 自主优化工具链的有效性。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Cole Medin",
+   "title": "THIS Is What Separates Great AI Agents From Bad Ones (Agent Experience)",
+   "link": "https://www.youtube.com/watch?v=LUknbl8bMIQ",
+   "dt": "2026-12-21T20:42:06+00:00",
+   "summary": "A lot of AI agents pass every eval and still leave customers frustrated, because most evals grade one response at a time. The customer has to repeat themselves, correct the agent, or give up and find what they wanted on the site themselves, and every single turn still scores great. So I show you how to evaluate the agent experience, the whole conversation, with a skill you can give Claude Code or any agent to find these failures in your own production conversations. And once you're at tens of th…",
+   "extra": {
+    "channel": "Cole Medin",
+    "video_id": "LUknbl8bMIQ"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.582,
+   "score": 2.582,
+   "tokens": [
+    "agent",
+    "agents",
+    "ai",
+    "bad",
+    "experience",
+    "great",
+    "ones",
+    "separates"
+   ],
+   "flag": "new",
+   "summary_zh": "AI Agent 评估应从单轮响应转向全链路对话体验，通过评估用户纠错频率和任务完成效率来衡量 Agent 的实际可用性。",
+   "why_zh": "属于 Agent 系统设计与评估技能点，学习如何构建多轮对话评估指标，避免单一指标导致的指标虚高问题。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+   "link": "https://huggingface.co/papers/2612.31817",
+   "dt": "2026-12-18T19:00:00+00:00",
+   "summary": "LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a",
+   "extra": {
+    "upvotes": 2,
+    "arxiv": "https://arxiv.org/abs/2612.31817"
+   },
+   "skills": [
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 2.485,
+   "score": 4.97,
+   "tokens": [
+    "contrastive",
+    "drift",
+    "filtering",
+    "fine",
+    "hoc",
+    "lora",
+    "post",
+    "repair",
+    "space",
+    "surgery",
+    "tuning",
+    "weight"
+   ],
+   "flag": "new",
+   "summary_zh": "提出一种对比过滤算法，用于修复 LoRA 微调导致的模型能力漂移，解决微调后通用推理与对齐能力下降问题。",
+   "why_zh": "属于模型微调与对齐优化领域，学习如何通过权重空间手术修复模型退化，提升微调后的模型鲁棒性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Nairgalih2000/langfuse",
+   "link": "https://github.com/Nairgalih2000/langfuse",
+   "dt": "2026-12-22T23:44:21+00:00",
+   "summary": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
+   "extra": {
+    "stars": 166,
+    "language": "Rust",
+    "topics": [
+     "evaluation",
+     "fastapi",
+     "langchain",
+     "langfuse",
+     "langfuse-alternative",
+     "langfuse-comparison"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 2.479,
+   "score": 7.983,
+   "tokens": [
+    "langfuse",
+    "nairgalih2000"
+   ],
+   "flag": "new",
+   "summary_zh": "Langfuse 提供开源 LLM 可观测性平台，支持 Prompt 追踪、模型输出评估及自托管部署，并新增 Windows SDK。",
+   "why_zh": "属于 LLMOps 监控领域；学习如何通过 Tracing 和 Evaluation 闭环优化生产环境中的 Prompt 工程与模型性能。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · OpenAI",
+   "title": "What did you ship in 2026 that you’re most proud of?",
+   "link": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+   "dt": "2026-12-23T19:01:17+00:00",
+   "summary": "We passed the mic around our holiday party in San Francisco and asked four builders to brag a little. 🍕 Palona AI built a voice agent that answers calls for Chicago pizza chain Giordano’s. 💻 Theorem verified over 100 open-source projects for memory safety. 🌎 Accordance expanded its tax library to cover more than 169 jurisdictions. 🎬 Descript brought video editing to ChatGPT via MCP. Your turn. What did you ship?",
+   "extra": {
+    "channel": "OpenAI",
+    "video_id": ""
+   },
+   "skills": [
+    "rag",
+    "tool_mcp"
+   ],
+   "learn_score": 2.479,
+   "score": 2.479,
+   "tokens": [
+    "2026",
+    "did",
+    "proud",
+    "re",
+    "ship"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 分享了 2026 年开发者生态成果，包括 MCP 协议在视频编辑中的应用、语音 Agent 落地及代码内存安全验证等实践。",
+   "why_zh": "AI 应用架构与协议设计技能点。可复用做法：通过 MCP (Model Context Protocol) 实现跨工具交互，提升 Agent 在垂直业务场景的集成能力。"
+  }
+ ]
+}
