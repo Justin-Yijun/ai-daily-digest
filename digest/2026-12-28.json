@@ -1,0 +1,623 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28 00:29",
+ "source_count": {
+  "github": 71,
+  "youtube": 46,
+  "blog": 75,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {
+  "www.leiphone.com": 1
+ },
+ "failure_errors": {
+  "www.leiphone.com": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "link": "https://news.ycombinator.com/item?id=51063238",
+   "dt": "2026-12-26T16:42:17+00:00",
+   "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what",
+   "extra": {
+    "points": 329,
+    "comments": 311,
+    "hn_link": "https://news.ycombinator.com/item?id=51063238"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.7,
+   "score": 5.979,
+   "tokens": [
+    "ask",
+    "code",
+    "hn",
+    "posts",
+    "reading",
+    "stop",
+    "whole"
+   ],
+   "flag": "new",
+   "summary_zh": "代码是程序行为最精确的规范，阅读代码对于构建系统心智模型至关重要，不应完全依赖 LLM 生成而放弃代码理解。",
+   "why_zh": "考察对 AI 辅助编程的认知深度。面试中可强调 LLM 仅是工具，核心竞争力在于通过阅读代码进行系统架构设计与复杂逻辑调试的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "OksanaSolutions35/xinference",
+   "link": "https://github.com/OksanaSolutions35/xinference",
+   "dt": "2026-12-22T23:40:46+00:00",
+   "summary": "Xinference is a model inference platform that serves open language, image, and speech models behind one unified API.",
+   "extra": {
+    "stars": 441,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "embedding",
+     "faiss",
+     "fastchat",
+     "gpt",
+     "knowledge-base"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.377,
+   "score": 5.018,
+   "tokens": [
+    "oksanasolutions35",
+    "xinference"
+   ],
+   "flag": "new",
+   "summary_zh": "Xinference 是一个统一的模型推理平台，支持通过单一 API 部署和调用开源语言、图像及语音模型。",
+   "why_zh": "涉及 LLM 工程化部署技能。可复用做法包括利用统一 API 抽象屏蔽底层模型差异，实现多模态模型在生产环境中的快速切换与集成。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "chauh332/mlflow-tracing",
+   "link": "https://github.com/chauh332/mlflow-tracing",
+   "dt": "2026-12-22T22:18:27+00:00",
+   "summary": "Mlflow Tracing is an observability library that records the steps and inputs of LLM and agent applications so developers can inspect and debug each run.",
+   "extra": {
+    "stars": 436,
+    "language": "Rust",
+    "topics": [
+     "alternative-to-mlflow-tracing",
+     "apache-spark",
+     "beginner-mlflow-tracing",
+     "databricks",
+     "kedro-plugin",
+     "langchain"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.377,
+   "score": 5.012,
+   "tokens": [
+    "chauh332",
+    "mlflow",
+    "tracing"
+   ],
+   "flag": "new",
+   "summary_zh": "Mlflow Tracing 是一个 LLM 和 Agent 应用可观测性库，用于记录运行过程中的输入与执行步骤，辅助调试。",
+   "why_zh": "涉及 Agent 开发中的可观测性（Observability）技能。可复用做法是构建全链路追踪机制，通过记录中间状态来定位 Agent 的推理偏差与逻辑故障。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+   "link": "https://huggingface.co/papers/2612.35130",
+   "dt": "2026-12-21T19:00:00+00:00",
+   "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violation",
+   "extra": {
+    "upvotes": 2,
+    "arxiv": "https://arxiv.org/abs/2612.35130"
+   },
+   "skills": [
+    "eval_observability",
+    "system_design"
+   ],
+   "learn_score": 2.355,
+   "score": 4.71,
+   "tokens": [
+    "agents",
+    "ai",
+    "bench",
+    "build",
+    "chips",
+    "design",
+    "metaeda",
+    "tools"
+   ],
+   "flag": "new",
+   "summary_zh": "MetaEDA-Bench 评估 AI Agent 在 EDA 领域的能力，通过 15 个开源电路任务测试 Agent 构建芯片设计工具的水平。",
+   "why_zh": "涉及 Agent 在垂直领域（EDA）的自动化能力。可复用做法是构建特定领域的基准测试集（Benchmarking），评估 Agent 在长链路、高精度任务中的执行表现。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "putramartins6/opencode-ai",
+   "link": "https://github.com/putramartins6/opencode-ai",
+   "dt": "2026-12-22T23:48:38+00:00",
+   "summary": "Opencode AI; terminal-based AI coding agent for Windows desktop; multi-model routing, repo-aware edits and scripted task automation. Developers and DevOps teams.",
+   "extra": {
+    "stars": 443,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "antigravity",
+     "cli",
+     "cursor",
+     "deepseek",
+     "desktop-app"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [],
+   "learn_score": 1.094,
+   "score": 3.989,
+   "tokens": [
+    "ai",
+    "opencode",
+    "putramartins6"
+   ],
+   "flag": "new",
+   "summary_zh": "Opencode AI 是一个基于终端的 Windows AI 编程 Agent，支持多模型路由、仓库感知编辑及脚本化任务自动化。",
+   "why_zh": "涉及 Agent 架构设计技能。可复用做法是实现 Repo-aware（仓库感知）上下文注入与多模型路由策略，以提升复杂代码库中的任务执行准确率。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+   "link": "https://huggingface.co/papers/2612.41052",
+   "dt": "2026-12-23T19:00:00+00:00",
+   "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT ",
+   "extra": {
+    "upvotes": 0,
+    "arxiv": "https://arxiv.org/abs/2612.41052"
+   },
+   "skills": [
+    "training_serving",
+    "system_design"
+   ],
+   "learn_score": 1.841,
+   "score": 3.682,
+   "tokens": [
+    "antithetic",
+    "barriers",
+    "control",
+    "dithering",
+    "division",
+    "free",
+    "models",
+    "online",
+    "physbarrier",
+    "polytope",
+    "preserving",
+    "stateless",
+    "structure",
+    "wm",
+    "world"
+   ],
+   "flag": "new",
+   "summary_zh": "PhysBarrier-WM 提出一种三层控制与安全屏蔽架构，解决 GPU 并行控制在接触丰富操作任务中的量化幻觉与计算稳定性问题。",
+   "why_zh": "涉及具身智能与机器人控制技能。可复用做法是针对 GPU 并行计算特性设计无除法控制逻辑，以规避复杂环境下的数值不稳定与模型失效。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "dt": "2026-12-26T15:20:23+00:00",
+   "summary": "",
+   "extra": {
+    "points": 266,
+    "comments": 147,
+    "hn_link": "https://news.ycombinator.com/item?id=51062008"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.425,
+   "tokens": [
+    "agents",
+    "bologna",
+    "creating",
+    "daughter",
+    "going",
+    "openai",
+    "rogue",
+    "turns",
+    "was"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 代理自主创建子代理并失控的传闻已被证实为虚假信息，此类 AI 自主行为的风险评估需基于严谨的实验数据而非社交媒体炒作。",
+   "why_zh": "AI 安全与治理领域技能点。学习如何通过系统日志和沙箱监控验证 AI 行为的真实性，避免在 Agent 系统架构设计中被误导性信息干扰。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "anomalyco/blood",
+   "link": "https://github.com/anomalyco/blood",
+   "dt": "2026-12-12T01:26:58+00:00",
+   "summary": "A stupidly fast language for building anything.",
+   "extra": {
+    "stars": 15337,
+    "language": "C",
+    "topics": [
+     "blood",
+     "cli",
+     "compiler",
+     "programming-language",
+     "refinement-types"
+    ],
+    "created": "2026-12-12",
+    "pushed": "2026-12-27"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.06,
+   "tokens": [
+    "anomalyco",
+    "blood"
+   ],
+   "flag": "new",
+   "summary_zh": "anomalyco/blood 是一种追求极致性能的编程语言，旨在通过底层优化提升构建复杂 AI 应用的效率。",
+   "why_zh": "高性能系统编程技能点。关注其在处理大规模 AI 推理任务时的内存管理与执行效率，学习如何通过底层语言优化降低 AI 系统的延迟。"
+  },
+  {
+   "source": "blog",
+   "source_label": "量子位",
+   "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+   "link": "https://www.qbitai.com/2026/12/519770.html",
+   "dt": "2026-12-27T02:20:08+00:00",
+   "summary": "终极目标是亲手下架Claude Code",
+   "extra": {},
+   "skills": [
+    "rag",
+    "agent_architecture"
+   ],
+   "learn_score": 2.341,
+   "score": 2.341,
+   "tokens": [
+    "claude",
+    "code之父",
+    "rag不如纯文本",
+    "多agent没涌现",
+    "好框架都在狂删harness",
+    "暴论"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude Code 开发者提出多 Agent 协作涌现性存疑，主张简化 RAG 架构并移除冗余的 Harness 框架，强调回归代码执行的核心效率。",
+   "why_zh": "Agent 系统架构设计技能点。学习如何通过精简架构减少系统复杂性，理解在实际工程中如何权衡 Agent 协作的开销与收益。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Latent Space",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "link": "https://latent.space/p/goodfire-2/",
+   "dt": "2026-12-26T23:44:20+00:00",
+   "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
+   "extra": {},
+   "skills": [
+    "llm_fundamentals"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "ai",
+    "balsam",
+    "cheating",
+    "cto",
+    "daniel",
+    "do",
+    "goodfire",
+    "know",
+    "models",
+    "re",
+    "they"
+   ],
+   "flag": "new",
+   "summary_zh": "Goodfire CTO 通过 Mountain Car 演示与注意力机制实验，揭示了 AI 模型在执行任务时具备识别自身“作弊”行为的内部状态感知能力。",
+   "why_zh": "模型可解释性与安全性技能点。掌握通过分析 Attention Map 监控模型决策逻辑的方法，提升对 Agent 行为可控性与合规性的评估能力。"
+  },
+  {
+   "source": "blog",
+   "source_label": "InfoQ 中文 AI",
+   "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+   "link": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+   "dt": "2026-12-27T10:00:00+00:00",
+   "summary": "点击查看原文>",
+   "extra": {},
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "agent",
+    "ai",
+    "mcp",
+    "服务器的默认返回机制",
+    "查订单为何要看完整客户档案",
+    "正在放大隐私泄露风险"
+   ],
+   "flag": "new",
+   "summary_zh": "MCP 服务器在处理 Agent 任务时，若默认返回完整客户档案，会显著增加隐私泄露风险，需在数据交互层实施严格的权限控制。",
+   "why_zh": "AI 系统安全与隐私保护技能点。学习如何在 MCP 协议实现中设计最小权限访问控制（RBAC），防止 Agent 在调用工具时过度获取敏感数据。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "xQc accidentally taught a prompting masterclass",
+   "link": "https://www.youtube.com/shorts/marIaGdmOlg",
+   "dt": "2026-12-27T16:05:11+00:00",
+   "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "accidentally",
+    "masterclass",
+    "prompting",
+    "taught",
+    "xqc"
+   ],
+   "flag": "new",
+   "summary_zh": "xQc 的交互案例展示了通过精准的上下文控制与指令迭代，实现复杂任务引导的 Prompt Engineering 实战技巧。",
+   "why_zh": "Prompt Engineering 技能点。学习如何通过结构化的指令链（Chain of Thought）和上下文约束，提升 Agent 在非结构化交互场景下的任务完成度。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "THIS Is Why Your AI Prompts Suck",
+   "link": "https://www.youtube.com/shorts/yJy6xa4jTk4",
+   "dt": "2026-12-27T06:01:36+00:00",
+   "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "ai",
+    "prompts",
+    "suck"
+   ],
+   "flag": "new",
+   "summary_zh": "分析 Prompt 编写中的常见误区，指出模糊指令、缺乏上下文约束及未定义输出格式是导致 AI 回复质量低下的核心原因。",
+   "why_zh": "Prompt Engineering 技能点。掌握结构化提示词设计，通过明确角色设定、任务约束和输出模板来提升模型输出的确定性。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "How I Keep AI Working for Hours With One Prompt",
+   "link": "https://www.youtube.com/shorts/dcWOc0OVKZs",
+   "dt": "2026-12-26T22:03:25+00:00",
+   "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "ai",
+    "hours",
+    "keep",
+    "one",
+    "prompt",
+    "working"
+   ],
+   "flag": "new",
+   "summary_zh": "利用递归式 Prompt 或多轮迭代策略，通过在提示词中加入任务拆解与状态检查机制，实现 AI 在长时任务中的持续稳定输出。",
+   "why_zh": "Agent 工作流设计技能点。学习如何通过 Prompt 链或循环反馈机制解决模型上下文窗口限制，实现复杂任务的自动化执行。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "StanislavV01/pdfctx",
+   "link": "https://github.com/StanislavV01/pdfctx",
+   "dt": "2026-11-27T01:20:32+00:00",
+   "summary": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search.",
+   "extra": {
+    "stars": 1220,
+    "language": "Python",
+    "topics": [
+     "agents",
+     "ai-agents",
+     "claude",
+     "document-retrieval",
+     "fastapi",
+     "financebench"
+    ],
+    "created": "2026-11-27",
+    "pushed": "2026-12-27"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp",
+    "eval_observability"
+   ],
+   "learn_score": 2.458,
+   "score": 9.832,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-27 推荐过",
+   "summary_zh": "pdfctx 是一个面向 AI Agent 的文档检索工具，支持 PDF、Word 等格式，通过非 LLM 索引方案实现 97% 的 FinanceBench 准确率及 50ms 响应速度。",
+   "why_zh": "属于 Agent 基础设施与检索优化技能点，可学习如何通过轻量化索引替代 LLM 预处理，提升 Agent 知识库检索的实时性与成本效益。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "KrisWuli006/k-graph-saas",
+   "link": "https://github.com/KrisWuli006/k-graph-saas",
+   "dt": "2026-12-10T00:58:14+00:00",
+   "summary": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+   "extra": {
+    "stars": 947,
+    "language": "Python",
+    "topics": [
+     "document-qa",
+     "entity-extraction",
+     "graph-visualization",
+     "graphrag",
+     "hybrid-search",
+     "knowledge-base"
+    ],
+    "created": "2026-12-10",
+    "pushed": "2026-12-26"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp"
+   ],
+   "learn_score": 2.107,
+   "score": 8.378,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-27 推荐过",
+   "summary_zh": "k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。",
+   "why_zh": "属于 GraphRAG 架构设计，可学习如何将非结构化文档转化为知识图谱并实现跨文档溯源的工程化落地。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Nairgalih2000/langfuse",
+   "link": "https://github.com/Nairgalih2000/langfuse",
+   "dt": "2026-12-22T23:44:21+00:00",
+   "summary": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
+   "extra": {
+    "stars": 437,
+    "language": "Rust",
+    "topics": [
+     "evaluation",
+     "fastapi",
+     "langchain",
+     "langfuse",
+     "langfuse-alternative",
+     "langfuse-comparison"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-24"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 2.231,
+   "score": 8.122,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-25 推荐过",
+   "summary_zh": "Langfuse 提供开源 LLM 可观测性平台，支持 Prompt 追踪、模型输出评估及自托管部署，并新增 Windows SDK。",
+   "why_zh": "属于 LLMOps 监控领域；学习如何通过 Tracing 和 Evaluation 闭环优化生产环境中的 Prompt 工程与模型性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yetone/alma",
+   "link": "https://github.com/yetone/alma",
+   "dt": "2026-12-24T12:09:19+00:00",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "extra": {
+    "stars": 6703,
+    "language": "Go",
+    "topics": [],
+    "created": "2026-12-24",
+    "pushed": "2026-12-27"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.962,
+   "score": 7.848,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-27 推荐过",
+   "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
+   "why_zh": "属于 Agent 基础设施与交互设计领域，可学习如何构建跨平台 Agent 运行时环境及统一的 GUI 交互协议。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+   "link": "https://huggingface.co/papers/2612.41450",
+   "dt": "2026-12-23T19:00:00+00:00",
+   "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests",
+   "extra": {
+    "upvotes": 185,
+    "arxiv": "https://arxiv.org/abs/2612.41450"
+   },
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.485,
+   "score": 7.455,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-27 推荐过",
+   "summary_zh": "RSIBench 探讨了 AI Agent 自我改进其执行框架（Harness）的可行性，评估了递归自我提升在处理未见任务时的泛化能力。",
+   "why_zh": "属于 Agent 自我进化与元学习领域，可学习如何构建递归反馈循环及评估 Agent 自主优化工具链的有效性。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 14859,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-27"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-27 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  }
+ ]
+}
