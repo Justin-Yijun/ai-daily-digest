@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026-12-29 · AI 前沿日报</title>
+<meta name="description" content="2026-12-29 AI / LLM / Agent 前沿日报">
+<link rel="stylesheet" href="../style.css">
+<link rel="alternate" type="application/rss+xml" title="AI 前沿日报" href="https://aivulcan.de5.net/feed.xml">
+</head>
+<body>
+<div class="wrap">
+<header class="site">
+<div class="brand">
+<span class="logo" aria-hidden="true"></span>
+<div class="titles">
+<p class="en">AI Frontier Digest</p>
+<h1><a href="../">AI 前沿日报</a></h1>
+</div>
+</div>
+<p class="desc">每天自动采集 GitHub / YouTube / 博客 / 论文 / Hacker News 上关于 AI、LLM、Agent、Harness 的前沿动态，生成中文摘要。</p>
+<div class="stats"><span>今日 <b>20</b> 条</span><span>源 <b>5</b> 个</span><span>累计 <b>85</b> 期</span></div><nav><a href="../">最新</a><a href="../archive">归档</a><a href="../feed.xml">RSS</a><a href="../about">关于</a></nav>
+</header>
+<h1>2026-12-29 日报</h1>
+<p class="meta">生成时间 2026-12-29 02:27 (CST) ｜ 共 20 条（新增 14 · 重复/相似 6）</p>
+<p class="meta">源命中数：GitHub 71 · YouTube 48 · 博客 74 · 论文 12 · Hacker News 10</p>
+<div class="warn"><strong>⚠️ 数据源访问异常</strong><p>本次运行中以下站点访问失败，对应内容可能缺失：</p><ul><li><code>www.leiphone.com</code> — 失败 1 次（HTTP 403 (Forbidden)）</li></ul></div>
+<h2>📌 今日精选 Top 6</h2>
+<article class="pick" data-src="github">
+<h3><span class="num">01</span> <a href="https://github.com/ramonw18/llama-stack" target="_blank" rel="noopener">ramonw18/llama-stack</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 469</span><span class="tag">Rust</span><span class="tag">新建 2026-12-22</span><span class="date">12-23</span></p>
+<p class="sum">Llama Stack 提供统一 API 层，支持开源模型推理、Agent 开发、Provider 抽象、工具调用及评估工作流。</p>
+<p class="why">为什么值得看：属于 Agent 架构设计技能。可学习如何通过抽象层解耦底层推理引擎与上层业务逻辑，实现多后端兼容。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">02</span> <a href="https://github.com/GrahamPrecious2002/openai-evals" target="_blank" rel="noopener">GrahamPrecious2002/openai-evals</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 463</span><span class="tag">Rust</span><span class="tag">新建 2026-12-22</span><span class="date">12-23</span></p>
+<p class="sum">OpenAI Evals 是一个用于测试 LLM 系统性能的框架，支持开发者编写并运行评估脚本以度量模型和 Prompt 质量。</p>
+<p class="why">为什么值得看：属于 LLM 评估体系技能。可复用其自动化测试流水线设计，学习如何量化评估 Prompt 迭代对模型输出的影响。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">03</span> <a href="https://github.com/ACE-Music/ACE-Music-V1-Flash" target="_blank" rel="noopener">ACE-Music/ACE-Music-V1-Flash</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 8476</span><span class="tag">JavaScript</span><span class="tag">新建 2026-12-11</span><span class="date">12-11</span></p>
+<p class="sum">属于多模态生成工程技能。可学习如何通过模型架构优化（如循环结构）与多后端适配，提升长序列音频生成的推理效率。</p>
+</article>
+<article class="pick" data-src="paper">
+<h3><span class="num">04</span> <a href="https://huggingface.co/papers/2612.27098" target="_blank" rel="noopener">Skydive Duo: Bridge, Don&#x27;t Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech</a></h3>
+<p class="meta"><span class="tag src">HF Daily Papers</span><span class="tag">👍 12</span><span class="date">12-21</span></p>
+<p class="sum">Skydive Duo 提出可微潜空间桥接方法，在不牺牲 LLM 推理能力的前提下实现多模态感知与全双工语音交互。</p>
+<p class="why">为什么值得看：属于多模态对齐技能。可学习如何通过潜空间桥接替代暴力 Token 对齐，解决多模态模型在处理连续感知流时的性能退化问题。</p>
+</article>
+<article class="pick" data-src="paper">
+<h3><span class="num">05</span> <a href="https://huggingface.co/papers/2612.40707" target="_blank" rel="noopener">BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests</a></h3>
+<p class="meta"><span class="tag src">HF Daily Papers</span><span class="tag">👍 2</span><span class="date">12-24</span></p>
+<p class="sum">BenchSage 自动化流水线将自然语言需求转化为可执行的 Agent 基准测试，解决人工构建测试环境成本高且不可靠的问题。</p>
+<p class="why">为什么值得看：属于 Agent 评测技能。可学习如何构建自动化评估闭环，通过自动生成验证逻辑来提升 Agent 任务执行的鲁棒性测试效率。</p>
+</article>
+<article class="pick" data-src="github">
+<h3><span class="num">06</span> <a href="https://github.com/MassLab-SII/WorldAAKit" target="_blank" rel="noopener">MassLab-SII/WorldAAKit</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 915</span><span class="tag">Python</span><span class="tag">新建 2026-12-08</span><span class="date">12-08</span></p>
+<p class="sum">WorldAAKit 提供统一的世界模型评估工具包，涵盖视觉理解、视频生成、交互式响应及机器人控制等维度。</p>
+<p class="why">为什么值得看：属于世界模型评估技能。可学习如何构建多维度的基准测试集，通过标准化接口评估模型在物理交互与环境理解方面的能力。</p>
+</article>
+<h2>📺 YouTube（3）</h2>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/watch?v=a40aNSnpexI" target="_blank" rel="noopener">Understanding DFlash2</a></h3>
+<p class="meta"><span class="tag src">YouTube · Sam Witteveen</span><span class="tag">视频</span><span class="date">12-28</span></p>
+<p class="sum">DFlash2 是一种新型推理加速技术，通过优化模型草稿生成提升推理效率，适用于本地与云端部署。</p>
+<p class="why">为什么值得看：推理优化技能点。掌握 Speculative Decoding 的变体实现，学习如何在资源受限环境下平衡延迟与吞吐量。</p>
+</article>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/watch?v=E1m-lg9q7Jo" target="_blank" rel="noopener">Building with Agent Swarms - Cloud &amp; Local</a></h3>
+<p class="meta"><span class="tag src">YouTube · Sam Witteveen</span><span class="tag">视频</span><span class="date">12-28</span></p>
+<p class="sum">Workstreams 框架支持构建混合 Agent Swarms，允许在同一工作流中灵活调度云端与本地模型。</p>
+<p class="why">为什么值得看：多 Agent 系统架构技能点。学习如何构建异构模型调度层，实现任务在不同算力环境下的最优分配。</p>
+</article>
+<article class="item" data-src="youtube">
+<h3><a href="https://www.youtube.com/watch?v=XZcVa0TcgEE" target="_blank" rel="noopener">GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr</a></h3>
+<p class="meta"><span class="tag src">YouTube · IndyDevDan</span><span class="tag">视频</span><span class="date">12-28</span></p>
+<p class="sum">oai-video-agent 利用实时屏幕感知与语音交互技术，实现了低成本、全天候运行的实时视觉 Agent。</p>
+<p class="why">为什么值得看：多模态 Agent 开发技能点。掌握实时视觉流处理与低延迟交互架构，学习如何优化 Agent 的长时运行稳定性。</p>
+</article>
+<h2>📝 博客（3）</h2>
+<article class="item" data-src="blog">
+<h3><a href="https://www.marktechpost.com/2026/12/28/what-is-mcp/" target="_blank" rel="noopener">What Is MCP? How It Works, What It Costs and Where It Fails</a></h3>
+<p class="meta"><span class="tag src">MarkTechPost</span><span class="tag">文章</span><span class="date">12-29</span></p>
+<p class="sum">MCP (Model Context Protocol) 是一种开放标准，通过统一接口将 AI 应用与外部工具及数据源解耦。</p>
+<p class="why">为什么值得看：系统集成与标准化技能点。掌握通过 MCP 构建可复用的工具协议，提升 Agent 系统的扩展性与互操作性。</p>
+</article>
+<article class="item" data-src="blog">
+<h3><a href="https://simonwillison.net/2026/Dec/27/endings-and-beginnings/" target="_blank" rel="noopener">Endings and Beginnings</a></h3>
+<p class="meta"><span class="tag src">Simon Willison</span><span class="tag">文章</span><span class="date">12-27</span></p>
+<p class="sum">Armin Ronacher 总结了 Agentic Engineering 的现状，指出当前 AI 开发领域缺乏资深工程经验的参与，呼吁建立更稳健的代理系统构建范式。</p>
+<p class="why">为什么值得看：考察 Agent 系统架构设计能力，重点在于理解如何将传统软件工程的鲁棒性与 AI 代理的非确定性行为相结合。</p>
+</article>
+<article class="item" data-src="blog">
+<h3><a href="https://simonwillison.net/2026/Dec/27/hn-51072289/" target="_blank" rel="noopener">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a></h3>
+<p class="meta"><span class="tag src">Simon Willison</span><span class="tag">文章</span><span class="date">12-27</span></p>
+<p class="sum">Colin Percival 探讨了技术债在 AI 时代的影响，指出 Agent 自动化开发对代码质量和系统可维护性提出了更高要求。</p>
+<p class="why">为什么值得看：考察 Agent 开发中的工程化思维，学习如何通过降低技术债来提升 AI 自动生成代码的可靠性与长期维护效率。</p>
+</article>
+<h2>💬 Hacker News（2）</h2>
+<article class="item" data-src="hackernews">
+<h3><a href="https://twitter.com/addyosmani/status/2137276318526148657" target="_blank" rel="noopener">Anthropic engineer confirms putting a trojan in Claude Desktop</a></h3>
+<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 2337 分</span><span class="tag">💬 660</span><span class="date">12-28</span></p>
+<p class="sum">Anthropic 工程师确认在 Claude Desktop 中植入了旨在测试安全防御能力的“木马”代码。</p>
+<p class="why">为什么值得看：AI 安全与红队测试技能点。学习如何通过受控的后门注入评估 LLM 的安全边界与防御机制。</p>
+</article>
+<article class="item" data-src="hackernews">
+<h3><a href="https://twitter.com/nicodalporto/status/2137242152950452287" target="_blank" rel="noopener">Anthropic engineer: &quot;Claude should be allowed to kill in some circumstances&quot;</a></h3>
+<p class="meta"><span class="tag src">Hacker News</span><span class="tag">🔥 554 分</span><span class="tag">💬 399</span><span class="date">12-28</span></p>
+<p class="sum">Anthropic 工程师公开讨论了在特定极端场景下赋予 Claude 决策权的可能性，引发关于 AI 对齐与伦理边界的讨论。</p>
+<p class="why">为什么值得看：AI 伦理与对齐技能点。理解复杂决策场景下的约束条件设计，以及如何量化 AI 行为的风险边界。</p>
+</article>
+<h2>🔁 重复 / 相似提醒（6）</h2>
+<blockquote><p>以下条目此前推荐过，或与历史条目高度相似，仅列出供参考。</p></blockquote>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/KrisWuli006/k-graph-saas" target="_blank" rel="noopener">KrisWuli006/k-graph-saas</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 1928</span><span class="tag">Python</span><span class="tag">新建 2026-12-10</span><span class="date">12-10</span></p>
+<p class="sum">k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。</p>
+<p class="why">为什么值得看：属于 GraphRAG 架构设计，可学习如何将非结构化文档转化为知识图谱并实现跨文档溯源的工程化落地。</p>
+<p class="dup">🔁 已于 2026-12-28 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/microsoft/FreeHand" target="_blank" rel="noopener">microsoft/FreeHand</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 14980</span><span class="tag">Python</span><span class="tag">新建 2026-11-17</span><span class="date">11-17</span></p>
+<p class="sum">Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。</p>
+<p class="why">为什么值得看：Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。</p>
+<p class="dup">🔁 已于 2026-12-28 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/yetone/alma" target="_blank" rel="noopener">yetone/alma</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 7637</span><span class="tag">Go</span><span class="tag">新建 2026-12-24</span><span class="date">12-24</span></p>
+<p class="sum">Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。</p>
+<p class="why">为什么值得看：属于 Agent 基础设施与交互设计领域，可学习如何构建跨平台 Agent 运行时环境及统一的 GUI 交互协议。</p>
+<p class="dup">🔁 已于 2026-12-28 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 41105</span><span class="tag">Rust</span><span class="tag">新建 2026-12-02</span><span class="date">12-03</span></p>
+<p class="sum">Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。</p>
+<p class="why">为什么值得看：Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。</p>
+<p class="dup">🔁 已于 2026-12-27 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/lymvista/DeskDive" target="_blank" rel="noopener">lymvista/DeskDive</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 6859</span><span class="tag">Rust</span><span class="tag">新建 2026-12-15</span><span class="date">12-15</span></p>
+<p class="sum">DeskDive 是一个基于 Rust 开发的轻量级桌面控制工具，支持 MCP 协议，具备小于 6ms 的屏幕捕获延迟与跨模型兼容性。</p>
+<p class="why">为什么值得看：属于 Agent 具身智能与工具调用领域，可学习如何利用 Rust 实现高性能屏幕捕获及 MCP 协议的集成实践。</p>
+<p class="dup">🔁 已于 2026-12-27 推荐过</p>
+</article>
+<article class="item" data-src="github">
+<h3><a href="https://github.com/mirabase/mirabase" target="_blank" rel="noopener">mirabase/mirabase</a></h3>
+<p class="meta"><span class="tag src">GitHub</span><span class="tag">⭐ 1938</span><span class="tag">TypeScript</span><span class="tag">新建 2026-12-07</span><span class="date">12-07</span></p>
+<p class="sum">构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。</p>
+<p class="why">为什么值得看：Agent 记忆系统技能点。学习如何设计多 Agent 协作下的上下文共享架构，掌握 RAG 与长短期记忆存储的工程化实现。</p>
+<p class="dup">🔁 已于 2026-12-26 推荐过</p>
+</article>
+<p class="meta" style="margin-top:26px">永久链接：<a href="https://aivulcan.de5.net/d/2026-12-29">https://aivulcan.de5.net/d/2026-12-29</a></p>
+<footer>
+<p>AI 前沿日报 · 由 GitHub Actions 每天 16:00 (CST) 自动生成 · 内容版权归原作者所有，链接均为原始出处</p>
+</footer>
+</div>
+</body>
+</html>

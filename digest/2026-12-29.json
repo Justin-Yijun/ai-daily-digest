@@ -1,0 +1,625 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-29 02:27",
+ "source_count": {
+  "github": 71,
+  "youtube": 48,
+  "blog": 74,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {
+  "www.leiphone.com": 1
+ },
+ "failure_errors": {
+  "www.leiphone.com": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "ramonw18/llama-stack",
+   "link": "https://github.com/ramonw18/llama-stack",
+   "dt": "2026-12-22T23:33:52+00:00",
+   "summary": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
+   "extra": {
+    "stars": 469,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "alternative-to-llama-stack",
+     "beginner-llama-stack",
+     "guide-setup-llama-stack",
+     "large-language-models",
+     "llama"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "tool_mcp",
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 3.253,
+   "score": 11.942,
+   "tokens": [
+    "llama",
+    "ramonw18",
+    "stack"
+   ],
+   "flag": "new",
+   "summary_zh": "Llama Stack 提供统一 API 层，支持开源模型推理、Agent 开发、Provider 抽象、工具调用及评估工作流。",
+   "why_zh": "属于 Agent 架构设计技能。可学习如何通过抽象层解耦底层推理引擎与上层业务逻辑，实现多后端兼容。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "GrahamPrecious2002/openai-evals",
+   "link": "https://github.com/GrahamPrecious2002/openai-evals",
+   "dt": "2026-12-22T23:27:11+00:00",
+   "summary": "OpenAI Evals is a framework for testing LLM systems, letting developers write and run evals to measure model and prompt quality.",
+   "extra": {
+    "stars": 463,
+    "language": "Rust",
+    "topics": [
+     "beginner-openai-evals",
+     "evals",
+     "harness-engineering",
+     "langchain",
+     "llmops",
+     "openai-evals"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 2.231,
+   "score": 8.178,
+   "tokens": [
+    "evals",
+    "grahamprecious2002",
+    "openai"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI Evals 是一个用于测试 LLM 系统性能的框架，支持开发者编写并运行评估脚本以度量模型和 Prompt 质量。",
+   "why_zh": "属于 LLM 评估体系技能。可复用其自动化测试流水线设计，学习如何量化评估 Prompt 迭代对模型输出的影响。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "ACE-Music/ACE-Music-V1-Flash",
+   "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "dt": "2026-12-11T04:21:45+00:00",
+   "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "extra": {
+    "stars": 8476,
+    "language": "JavaScript",
+    "topics": [
+     "llama-cpp",
+     "local-ai",
+     "looped-transformer",
+     "mlx",
+     "music-generation",
+     "song-generation"
+    ],
+    "created": "2026-12-11",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "training_serving"
+   ],
+   "learn_score": 1.3,
+   "score": 5.2,
+   "tokens": [
+    "ace",
+    "flash",
+    "music",
+    "v1"
+   ],
+   "flag": "new",
+   "summary_zh": "属于多模态生成工程技能。可学习如何通过模型架构优化（如循环结构）与多后端适配，提升长序列音频生成的推理效率。",
+   "why_zh": ""
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+   "link": "https://huggingface.co/papers/2612.27098",
+   "dt": "2026-12-20T19:00:00+00:00",
+   "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact ",
+   "extra": {
+    "upvotes": 12,
+    "arxiv": "https://arxiv.org/abs/2612.27098"
+   },
+   "skills": [
+    "agent_architecture",
+    "training_serving"
+   ],
+   "learn_score": 2.355,
+   "score": 4.896,
+   "tokens": [
+    "bridge",
+    "bridging",
+    "differentiable",
+    "don",
+    "drift",
+    "duo",
+    "duplex",
+    "free",
+    "full",
+    "latent",
+    "multimodality",
+    "skydive",
+    "speech",
+    "swallow"
+   ],
+   "flag": "new",
+   "summary_zh": "Skydive Duo 提出可微潜空间桥接方法，在不牺牲 LLM 推理能力的前提下实现多模态感知与全双工语音交互。",
+   "why_zh": "属于多模态对齐技能。可学习如何通过潜空间桥接替代暴力 Token 对齐，解决多模态模型在处理连续感知流时的性能退化问题。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+   "link": "https://huggingface.co/papers/2612.40707",
+   "dt": "2026-12-23T19:00:00+00:00",
+   "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reus",
+   "extra": {
+    "upvotes": 2,
+    "arxiv": "https://arxiv.org/abs/2612.40707"
+   },
+   "skills": [
+    "eval_observability",
+    "system_design"
+   ],
+   "learn_score": 2.355,
+   "score": 4.71,
+   "tokens": [
+    "agent",
+    "benchmarks",
+    "benchsage",
+    "building",
+    "executable",
+    "language",
+    "plain",
+    "requests"
+   ],
+   "flag": "new",
+   "summary_zh": "BenchSage 自动化流水线将自然语言需求转化为可执行的 Agent 基准测试，解决人工构建测试环境成本高且不可靠的问题。",
+   "why_zh": "属于 Agent 评测技能。可学习如何构建自动化评估闭环，通过自动生成验证逻辑来提升 Agent 任务执行的鲁棒性测试效率。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "MassLab-SII/WorldAAKit",
+   "link": "https://github.com/MassLab-SII/WorldAAKit",
+   "dt": "2026-12-08T05:36:00+00:00",
+   "summary": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robotic control.",
+   "extra": {
+    "stars": 915,
+    "language": "Python",
+    "topics": [
+     "ai",
+     "benchmark",
+     "embodied-ai",
+     "evaluation",
+     "evaluation-framework",
+     "robotics"
+    ],
+    "created": "2026-12-08",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.053,
+   "score": 4.171,
+   "tokens": [
+    "masslab",
+    "sii",
+    "worldaakit"
+   ],
+   "flag": "new",
+   "summary_zh": "WorldAAKit 提供统一的世界模型评估工具包，涵盖视觉理解、视频生成、交互式响应及机器人控制等维度。",
+   "why_zh": "属于世界模型评估技能。可学习如何构建多维度的基准测试集，通过标准化接口评估模型在物理交互与环境理解方面的能力。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "dt": "2026-12-28T02:32:15+00:00",
+   "summary": "",
+   "extra": {
+    "points": 2337,
+    "comments": 660,
+    "hn_link": "https://news.ycombinator.com/item?id=51080837"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 4.0,
+   "tokens": [
+    "anthropic",
+    "claude",
+    "confirms",
+    "desktop",
+    "engineer",
+    "putting",
+    "trojan"
+   ],
+   "flag": "new",
+   "summary_zh": "Anthropic 工程师确认在 Claude Desktop 中植入了旨在测试安全防御能力的“木马”代码。",
+   "why_zh": "AI 安全与红队测试技能点。学习如何通过受控的后门注入评估 LLM 的安全边界与防御机制。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "dt": "2026-12-27T23:05:55+00:00",
+   "summary": "",
+   "extra": {
+    "points": 554,
+    "comments": 399,
+    "hn_link": "https://news.ycombinator.com/item?id=51079241"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 3.744,
+   "tokens": [
+    "allowed",
+    "anthropic",
+    "circumstances",
+    "claude",
+    "engineer",
+    "kill",
+    "should",
+    "some"
+   ],
+   "flag": "new",
+   "summary_zh": "Anthropic 工程师公开讨论了在特定极端场景下赋予 Claude 决策权的可能性，引发关于 AI 对齐与伦理边界的讨论。",
+   "why_zh": "AI 伦理与对齐技能点。理解复杂决策场景下的约束条件设计，以及如何量化 AI 行为的风险边界。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Sam Witteveen",
+   "title": "Understanding DFlash2",
+   "link": "https://www.youtube.com/watch?v=a40aNSnpexI",
+   "dt": "2026-12-27T17:00:02+00:00",
+   "summary": "In this video I look at DFlash2, what it is , how it works and how to evaluate it for your use cases. Original Paper: https://arxiv.org/abs/2602.06036 DFlash2 Blog: https://inco.ai/blog/dflash2/ Inco models: https://huggingface.co/collections/incoai/dflash-2 Cool blog for Macs: https://tools.cooconsbit.com/en/articles/llamacpp-draft-dflash-vs-mlx-mac-mini-24gb-en 2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQGrLeADw Twitter: https://x.com/Sam_Witteveen 🕵️ Interested in building L…",
+   "extra": {
+    "channel": "Sam Witteveen",
+    "video_id": "a40aNSnpexI"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.582,
+   "score": 2.582,
+   "tokens": [
+    "dflash2",
+    "understanding"
+   ],
+   "flag": "new",
+   "summary_zh": "DFlash2 是一种新型推理加速技术，通过优化模型草稿生成提升推理效率，适用于本地与云端部署。",
+   "why_zh": "推理优化技能点。掌握 Speculative Decoding 的变体实现，学习如何在资源受限环境下平衡延迟与吞吐量。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Sam Witteveen",
+   "title": "Building with Agent Swarms - Cloud & Local",
+   "link": "https://www.youtube.com/watch?v=E1m-lg9q7Jo",
+   "dt": "2026-12-28T14:40:33+00:00",
+   "summary": "In this video I look at building with Agent Swarms using the new Workstreams feature from Factory. This is a local harness that allows you to pick the various models for your agents both cloud models and/or local models. Checkout Workstreams yourself for free - https://factory.com/workstreams?utm_source=youtube&utm_medium=paid_video&utm_campaign=samwitteveen_sponsor_202612&utm_content=workstreams and thanks to Factory for sponsoring. 2nd Channel: https://www.youtube.com/channel/UCUF7WtR4JpVbQqcQ…",
+   "extra": {
+    "channel": "Sam Witteveen",
+    "video_id": "E1m-lg9q7Jo"
+   },
+   "skills": [
+    "agent_architecture",
+    "multi_agent"
+   ],
+   "learn_score": 2.479,
+   "score": 2.479,
+   "tokens": [
+    "agent",
+    "building",
+    "cloud",
+    "local",
+    "swarms"
+   ],
+   "flag": "new",
+   "summary_zh": "Workstreams 框架支持构建混合 Agent Swarms，允许在同一工作流中灵活调度云端与本地模型。",
+   "why_zh": "多 Agent 系统架构技能点。学习如何构建异构模型调度层，实现任务在不同算力环境下的最优分配。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · IndyDevDan",
+   "title": "GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr",
+   "link": "https://www.youtube.com/watch?v=XZcVa0TcgEE",
+   "dt": "2026-12-28T14:00:33+00:00",
+   "summary": "Your agent can finally SEE your screen, HEAR your voice, and TALK back in real time. 👀 For the first time, it is cheap enough to leave running all day. 🎥 VIDEO REFERENCES • Live Screen Agent Codebase: https://github.com/disler/oai-video-agent • M5 Mac Studio Video: https://youtu.be/NiFJ-ooQJIo • Tiny Software Factories: https://youtu.be/1v7ldJiyH-Y • Master Agentic Engineering: https://agenticengineer.com/infinite-agentic-engineering?y=XZcVa0TcgEE • GPT-Live 1.2 Announcement: https://openai.com/…",
+   "extra": {
+    "channel": "IndyDevDan",
+    "video_id": "XZcVa0TcgEE"
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 2.066,
+   "score": 2.066,
+   "tokens": [
+    "astra",
+    "builds",
+    "gpt",
+    "herdr",
+    "live",
+    "me",
+    "pi",
+    "prompts",
+    "video"
+   ],
+   "flag": "new",
+   "summary_zh": "oai-video-agent 利用实时屏幕感知与语音交互技术，实现了低成本、全天候运行的实时视觉 Agent。",
+   "why_zh": "多模态 Agent 开发技能点。掌握实时视觉流处理与低延迟交互架构，学习如何优化 Agent 的长时运行稳定性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "What Is MCP? How It Works, What It Costs and Where It Fails",
+   "link": "https://www.marktechpost.com/2026/12/28/what-is-mcp/",
+   "dt": "2026-12-28T16:51:35+00:00",
+   "summary": "MCP (Model Context Protocol) is an open standard that connects AI applications to tools and data. You wrap a system once as an MCP server, and any AI app that speaks MCP can use it. The post What Is MCP? How It Works, What It Costs and Where It Fails appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "costs",
+    "fails",
+    "mcp",
+    "where",
+    "works"
+   ],
+   "flag": "new",
+   "summary_zh": "MCP (Model Context Protocol) 是一种开放标准，通过统一接口将 AI 应用与外部工具及数据源解耦。",
+   "why_zh": "系统集成与标准化技能点。掌握通过 MCP 构建可复用的工具协议，提升 Agent 系统的扩展性与互操作性。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "Endings and Beginnings",
+   "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "dt": "2026-12-27T11:54:04+00:00",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the…",
+   "extra": {},
+   "skills": [],
+   "learn_score": 1.434,
+   "score": 1.434,
+   "tokens": [
+    "beginnings",
+    "endings"
+   ],
+   "flag": "new",
+   "summary_zh": "Armin Ronacher 总结了 Agentic Engineering 的现状，指出当前 AI 开发领域缺乏资深工程经验的参与，呼吁建立更稳健的代理系统构建范式。",
+   "why_zh": "考察 Agent 系统架构设计能力，重点在于理解如何将传统软件工程的鲁棒性与 AI 代理的非确定性行为相结合。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "dt": "2026-12-27T10:05:56+00:00",
+   "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and d…",
+   "extra": {},
+   "skills": [],
+   "learn_score": 1.147,
+   "score": 1.147,
+   "tokens": [
+    "colin",
+    "fix",
+    "force",
+    "interview",
+    "people",
+    "percival",
+    "things"
+   ],
+   "flag": "new",
+   "summary_zh": "Colin Percival 探讨了技术债在 AI 时代的影响，指出 Agent 自动化开发对代码质量和系统可维护性提出了更高要求。",
+   "why_zh": "考察 Agent 开发中的工程化思维，学习如何通过降低技术债来提升 AI 自动生成代码的可靠性与长期维护效率。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "KrisWuli006/k-graph-saas",
+   "link": "https://github.com/KrisWuli006/k-graph-saas",
+   "dt": "2026-12-10T00:58:14+00:00",
+   "summary": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+   "extra": {
+    "stars": 1928,
+    "language": "Python",
+    "topics": [
+     "document-qa",
+     "entity-extraction",
+     "graph-visualization",
+     "graphrag",
+     "hybrid-search",
+     "knowledge-base"
+    ],
+    "created": "2026-12-10",
+    "pushed": "2026-12-26"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp"
+   ],
+   "learn_score": 2.107,
+   "score": 8.428,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-28 推荐过",
+   "summary_zh": "k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。",
+   "why_zh": "属于 GraphRAG 架构设计，可学习如何将非结构化文档转化为知识图谱并实现跨文档溯源的工程化落地。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 14980,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-28 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yetone/alma",
+   "link": "https://github.com/yetone/alma",
+   "dt": "2026-12-24T12:09:19+00:00",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "extra": {
+    "stars": 7637,
+    "language": "Go",
+    "topics": [],
+    "created": "2026-12-24",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-28 推荐过",
+   "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
+   "why_zh": "属于 Agent 基础设施与交互设计领域，可学习如何构建跨平台 Agent 运行时环境及统一的 GUI 交互协议。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 41105,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-27 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "lymvista/DeskDive",
+   "link": "https://github.com/lymvista/DeskDive",
+   "dt": "2026-12-15T09:45:49+00:00",
+   "summary": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+   "extra": {
+    "stars": 6859,
+    "language": "Rust",
+    "topics": [
+     "claude-code",
+     "codex",
+     "computer-use",
+     "computer-use-agent",
+     "deepseek",
+     "desktop-agent"
+    ],
+    "created": "2026-12-15",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-27 推荐过",
+   "summary_zh": "DeskDive 是一个基于 Rust 开发的轻量级桌面控制工具，支持 MCP 协议，具备小于 6ms 的屏幕捕获延迟与跨模型兼容性。",
+   "why_zh": "属于 Agent 具身智能与工具调用领域，可学习如何利用 Rust 实现高性能屏幕捕获及 MCP 协议的集成实践。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mirabase/mirabase",
+   "link": "https://github.com/mirabase/mirabase",
+   "dt": "2026-12-07T09:34:39+00:00",
+   "summary": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+   "extra": {
+    "stars": 1938,
+    "language": "TypeScript",
+    "topics": [
+     "agent-context",
+     "agent-memory",
+     "agentic-rag",
+     "ai-agents",
+     "ai-memory",
+     "claude-code"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2026-12-28"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-26 推荐过",
+   "summary_zh": "构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。",
+   "why_zh": "Agent 记忆系统技能点。学习如何设计多 Agent 协作下的上下文共享架构，掌握 RAG 与长短期记忆存储的工程化实现。"
+  }
+ ]
+}
