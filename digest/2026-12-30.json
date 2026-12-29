@@ -1,0 +1,611 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30 00:09",
+ "source_count": {
+  "github": 73,
+  "youtube": 47,
+  "blog": 71,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {
+  "www.leiphone.com": 1
+ },
+ "failure_errors": {
+  "www.leiphone.com": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "crngo/mcp-cli",
+   "link": "https://github.com/crngo/mcp-cli",
+   "dt": "2026-12-22T22:18:41+00:00",
+   "summary": "Mcp Cli provides a command-line client for interacting with Model Context Protocol servers on Windows, featuring a built-in server inspector and JSON config editing.",
+   "extra": {
+    "stars": 515,
+    "language": "Rust",
+    "topics": [
+     "agent-skills",
+     "claude-desktop",
+     "cli",
+     "codex",
+     "cursor",
+     "developer-tools"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.859,
+   "score": 6.9,
+   "tokens": [
+    "cli",
+    "crngo",
+    "mcp"
+   ],
+   "flag": "new",
+   "summary_zh": "mcp-cli 是一个基于 Rust 开发的命令行工具，支持在 Windows 环境下与 Model Context Protocol 服务器交互，并内置服务器检查器与 JSON 配置编辑器。",
+   "why_zh": "属于 MCP 协议生态工具链。可学习如何构建符合 MCP 标准的 CLI 客户端，掌握跨平台协议交互与本地配置管理的实现逻辑。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "link": "https://huggingface.co/papers/2612.44332",
+   "dt": "2026-12-27T19:00:00+00:00",
+   "summary": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with object",
+   "extra": {
+    "upvotes": 11,
+    "arxiv": "https://arxiv.org/abs/2612.44332"
+   },
+   "skills": [
+    "eval_observability",
+    "system_design"
+   ],
+   "learn_score": 2.616,
+   "score": 5.34,
+   "tokens": [
+    "ascend",
+    "bench",
+    "benchmarking",
+    "c2a",
+    "continuous",
+    "cuda",
+    "evolution",
+    "kernel",
+    "migration"
+   ],
+   "flag": "new",
+   "summary_zh": "C2A-Kernel-Bench 提出了连续内核演进框架，利用自主编码智能体实现 CUDA 到 Ascend 架构的自动迁移、性能分析与优化验证。",
+   "why_zh": "属于 AI 编译器与异构计算优化。可学习如何利用智能体闭环反馈机制解决算子迁移中的性能对齐问题，掌握自动化性能调优流水线设计。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+   "link": "https://huggingface.co/papers/2612.45136",
+   "dt": "2026-12-27T19:00:00+00:00",
+   "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limi",
+   "extra": {
+    "upvotes": 7,
+    "arxiv": "https://arxiv.org/abs/2612.45136"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.18,
+   "score": 4.36,
+   "tokens": [
+    "code",
+    "code2pref",
+    "constructing",
+    "interface",
+    "multimodal",
+    "preference",
+    "visual"
+   ],
+   "flag": "new",
+   "summary_zh": "Code2Pref 提出将视觉代码作为多模态偏好构建的接口，通过代码逻辑显式定义图像生成任务的评估准则，提升奖励模型的训练质量。",
+   "why_zh": "属于多模态对齐与奖励模型训练。可学习如何将非结构化的视觉偏好转化为结构化的代码逻辑，实现更精准的生成模型监督信号构建。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "orlovbeatriz211/arize-phoenix",
+   "link": "https://github.com/orlovbeatriz211/arize-phoenix",
+   "dt": "2026-12-22T22:44:39+00:00",
+   "summary": "Arize Phoenix; open-source LLM observability and evaluation platform; trace collection, span-level debugging, dataset curation and offline evals. ML and AI engineering teams.",
+   "extra": {
+    "stars": 514,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "alternative-to-arize-phoenix",
+     "arize",
+     "arize-phoenix",
+     "arize-phoenix-advanced-tutorial",
+     "arize-phoenix-basics"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.115,
+   "score": 4.138,
+   "tokens": [
+    "arize",
+    "orlovbeatriz211",
+    "phoenix"
+   ],
+   "flag": "new",
+   "summary_zh": "Arize Phoenix 是一个开源 LLM 可观测性与评估平台，支持链路追踪、Span 级调试、数据集管理及离线评估功能。",
+   "why_zh": "属于 LLM 应用运维与评估（LLMOps）。可学习分布式追踪技术在 LLM 调用链中的应用，掌握如何通过 Span 级数据进行性能瓶颈分析。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "ravilab619/braintrust-data",
+   "link": "https://github.com/ravilab619/braintrust-data",
+   "dt": "2026-12-22T22:16:38+00:00",
+   "summary": "Braintrust Data is an observability and evaluation platform that helps developers monitor and improve the reliability of LLM applications.",
+   "extra": {
+    "stars": 509,
+    "language": "Rust",
+    "topics": [
+     "alternative-to-braintrust-data",
+     "antigravity",
+     "apis-json",
+     "beginner-braintrust-data",
+     "braintrust",
+     "braintrust-data"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.115,
+   "score": 4.133,
+   "tokens": [
+    "braintrust",
+    "data",
+    "ravilab619"
+   ],
+   "flag": "new",
+   "summary_zh": "Braintrust Data 提供了一套 LLM 应用可观测性与评估框架，旨在帮助开发者监控并提升 LLM 应用的生产可靠性。",
+   "why_zh": "属于 LLM 应用评估体系。可学习如何构建端到端的评估流水线，掌握通过持续监控与数据回溯优化 LLM 提示词与模型性能的方法。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Time to DeClaude",
+   "link": "https://de-claude.net/",
+   "dt": "2026-12-28T20:36:07+00:00",
+   "summary": "",
+   "extra": {
+    "points": 1945,
+    "comments": 484,
+    "hn_link": "https://news.ycombinator.com/item?id=51093837"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 4.0,
+   "tokens": [
+    "declaude",
+    "time"
+   ],
+   "flag": "new",
+   "summary_zh": "Time to DeClaude 讨论了在企业级应用中减少对单一闭源模型（如 Claude）依赖的必要性与技术路径。",
+   "why_zh": "属于 LLM 架构选型与风险控制。可学习如何通过模型蒸馏、路由策略或本地化部署降低模型供应商锁定风险，提升系统架构的鲁棒性。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "link": "https://github.com/LayoutXML/Umber-Finch-check",
+   "dt": "2026-12-28T20:36:56+00:00",
+   "summary": "",
+   "extra": {
+    "points": 1081,
+    "comments": 360,
+    "hn_link": "https://news.ycombinator.com/item?id=51093851"
+   },
+   "skills": [],
+   "learn_score": 1.0,
+   "score": 4.0,
+   "tokens": [
+    "check",
+    "claude",
+    "computer",
+    "desktop",
+    "device",
+    "hidden",
+    "if",
+    "ran"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude Desktop 存在隐藏的设备检查机制，可通过特定脚本检测该进程是否在本地计算机上运行。",
+   "why_zh": "涉及端侧 AI 应用的安全审计与逆向分析，可学习如何通过系统进程监控与日志分析排查闭源 AI 客户端的后台行为。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "liromanov2002/agent-e",
+   "link": "https://github.com/liromanov2002/agent-e",
+   "dt": "2026-12-22T22:44:27+00:00",
+   "summary": "Agent E is a desktop automation agent for Windows. Includes task scheduling, scripted workflows, and app control.",
+   "extra": {
+    "stars": 508,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "agent-e",
+     "agent-e-basics",
+     "agent-e-desktop",
+     "agent-e-new-version",
+     "agent-e-pc"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-29"
+   },
+   "skills": [],
+   "learn_score": 1.013,
+   "score": 3.754,
+   "tokens": [
+    "agent",
+    "liromanov2002"
+   ],
+   "flag": "new",
+   "summary_zh": "Agent E 是一个基于 Rust 开发的 Windows 桌面自动化 Agent，支持任务调度、脚本化工作流及应用程序控制。",
+   "why_zh": "属于桌面端 Agent 开发范畴，可学习如何利用 Rust 实现高性能的系统级 API 调用与跨应用自动化控制逻辑。"
+  },
+  {
+   "source": "blog",
+   "source_label": "LangChain 博客",
+   "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+   "link": "https://www.langchain.com/blog/towards-automating-eval-engineering",
+   "dt": "2026-12-29T03:12:48+00:00",
+   "summary": "LangChain's Eval Engineering Skill inspects your agent's repo and traces, proposes evals through user interviews, and outputs runnable Harbor tasks.",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.951,
+   "score": 1.951,
+   "tokens": [
+    "build",
+    "context",
+    "engineering",
+    "eval",
+    "evals",
+    "repo",
+    "skill",
+    "traces"
+   ],
+   "flag": "new",
+   "summary_zh": "LangChain 推出 Eval Engineering Skill，通过分析代码库上下文与执行轨迹，自动生成用户评估任务并输出 Harbor 可执行脚本。",
+   "why_zh": "属于 LLM 评估工程（Eval Engineering），可学习如何利用静态代码分析与运行时 Trace 数据自动化构建评估集，提升 Agent 迭代效率。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "What Is a Token Factory? How It Works, Costs and Limits",
+   "link": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+   "dt": "2026-12-28T21:47:17+00:00",
+   "summary": "A token factory is computing infrastructure that turns power and prompts into AI tokens at volume. The name covers data centers, hosted APIs and software for GPU operators. This guide explains how one works, what tokens cost to make and buy, and how to test a provider. The post What Is a Token Factory? How It Works, Costs and Limits appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.806,
+   "score": 1.806,
+   "tokens": [
+    "costs",
+    "factory",
+    "limits",
+    "token",
+    "works"
+   ],
+   "flag": "new",
+   "summary_zh": "Token Factory 指代将电力与 Prompt 转化为 AI Token 的基础设施，涵盖数据中心、API 服务及 GPU 算力调度软件。",
+   "why_zh": "属于 AI 基础设施与成本优化领域，理解 Token 生产的经济模型与技术栈，有助于在企业级 AI 部署中进行算力成本核算与供应商评估。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "GENIUS Prompting Trick I Learned From xQc",
+   "link": "https://www.youtube.com/shorts/b_qmIKZmGBE",
+   "dt": "2026-12-28T16:09:28+00:00",
+   "summary": "Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": ""
+   },
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.53,
+   "score": 1.53,
+   "tokens": [
+    "genius",
+    "learned",
+    "prompting",
+    "trick",
+    "xqc"
+   ],
+   "flag": "new",
+   "summary_zh": "利用特定提示词技巧引导模型进行多角度思考与自我纠错，从而提升复杂任务的处理准确率。",
+   "why_zh": "属于 Prompt Engineering 范畴，可学习如何通过结构化指令引导模型进行思维链（CoT）优化，提升 Agent 在复杂逻辑任务中的表现。"
+  },
+  {
+   "source": "blog",
+   "source_label": "LangChain 博客",
+   "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+   "link": "https://www.langchain.com/blog/engineering-leaders-roi",
+   "dt": "2026-12-29T16:00:02+00:00",
+   "summary": "Measure coding agent ROI with cost per merged pull request and cost per completed task, plus five questions engineering leaders should ask about spend.",
+   "extra": {},
+   "skills": [],
+   "learn_score": 1.147,
+   "score": 1.147,
+   "tokens": [
+    "ask",
+    "drive",
+    "engineering",
+    "leaders",
+    "questions",
+    "roi",
+    "should"
+   ],
+   "flag": "new",
+   "summary_zh": "工程领导者应通过单次合并 PR 成本和单次任务完成成本等指标，量化评估编码 Agent 的投资回报率（ROI）。",
+   "why_zh": "属于 AI 工程管理与效能评估，可学习如何建立量化指标体系，通过数据驱动的方式评估 AI 辅助开发工具在研发流程中的实际经济价值。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Wes Roth",
+   "title": "Anthropic just got CAUGHT red handed...",
+   "link": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+   "dt": "2026-12-29T10:57:05+00:00",
+   "summary": "The latest AI News. Learn about LLMs, Gen AI and get ready for the rollout of AGI. Wes Roth covers the latest happenings in the world of OpenAI, Google, Anthropic, NVIDIA and Open Source AI. ______________________________________________ My Links 🔗 ➡️ Twitter: https://x.com/WesRoth ➡️ AI Newsletter: https://natural20.beehiiv.com/subscribe Want to work with me? Brand, sponsorship & business inquiries: wesroth@smoothmedia.co Check out my AI Podcast where me and Dylan interview AI experts: https://…",
+   "extra": {
+    "channel": "Wes Roth",
+    "video_id": "yOYZ9heWHWs"
+   },
+   "skills": [],
+   "learn_score": 0.9,
+   "score": 0.9,
+   "tokens": [
+    "anthropic",
+    "caught",
+    "got",
+    "handed",
+    "just",
+    "red"
+   ],
+   "flag": "new",
+   "summary_zh": "Anthropic 正在处理关于模型训练数据隐私与版权合规的争议，引发了业界对 AI 公司数据采集透明度及法律风险的广泛讨论。",
+   "why_zh": "属于 AI 合规与数据治理领域。面试中可探讨大模型训练数据来源的合规性审查流程，以及如何构建可审计的数据溯源体系。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Two Minute Papers",
+   "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "link": "https://www.youtube.com/shorts/gizPI5W0L4g",
+   "dt": "2026-12-26T07:06:07+00:00",
+   "summary": "",
+   "extra": {
+    "channel": "Two Minute Papers",
+    "video_id": ""
+   },
+   "skills": [],
+   "learn_score": 0.855,
+   "score": 0.855,
+   "tokens": [
+    "astra",
+    "control",
+    "getting",
+    "gpt",
+    "harder",
+    "openai"
+   ],
+   "flag": "new",
+   "summary_zh": "OpenAI 的 GPT-4o Astra 代理在复杂任务执行中表现出控制难度增加的趋势，反映出多模态实时交互系统的鲁棒性挑战。",
+   "why_zh": "属于 Agent 架构与对齐领域。可复用做法包括研究多模态模型在长序列任务中的状态管理，以及通过强化学习或提示词工程提升代理的可控性。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "KrisWuli006/k-graph-saas",
+   "link": "https://github.com/KrisWuli006/k-graph-saas",
+   "dt": "2026-12-10T00:58:14+00:00",
+   "summary": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+   "extra": {
+    "stars": 1935,
+    "language": "Python",
+    "topics": [
+     "document-qa",
+     "entity-extraction",
+     "graph-visualization",
+     "graphrag",
+     "hybrid-search",
+     "knowledge-base"
+    ],
+    "created": "2026-12-10",
+    "pushed": "2026-12-26"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp"
+   ],
+   "learn_score": 2.107,
+   "score": 8.428,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-29 推荐过",
+   "summary_zh": "k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。",
+   "why_zh": "属于 GraphRAG 架构设计，可学习如何将非结构化文档转化为知识图谱并实现跨文档溯源的工程化落地。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "Nairgalih2000/langfuse",
+   "link": "https://github.com/Nairgalih2000/langfuse",
+   "dt": "2026-12-22T23:44:21+00:00",
+   "summary": "Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK.",
+   "extra": {
+    "stars": 510,
+    "language": "Rust",
+    "topics": [
+     "evaluation",
+     "fastapi",
+     "langchain",
+     "langfuse",
+     "langfuse-alternative",
+     "langfuse-comparison"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "prompt_context",
+    "eval_observability"
+   ],
+   "learn_score": 2.231,
+   "score": 8.272,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-28 推荐过",
+   "summary_zh": "Langfuse 提供开源 LLM 可观测性平台，支持 Prompt 追踪、模型输出评估及自托管部署，并新增 Windows SDK。",
+   "why_zh": "属于 LLMOps 监控领域；学习如何通过 Tracing 和 Evaluation 闭环优化生产环境中的 Prompt 工程与模型性能。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 15105,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-29 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yetone/alma",
+   "link": "https://github.com/yetone/alma",
+   "dt": "2026-12-24T12:09:19+00:00",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "extra": {
+    "stars": 8003,
+    "language": "Go",
+    "topics": [],
+    "created": "2026-12-24",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-29 推荐过",
+   "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
+   "why_zh": "属于 Agent 基础设施与交互设计领域，可学习如何构建跨平台 Agent 运行时环境及统一的 GUI 交互协议。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 41740,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-29 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "lymvista/DeskDive",
+   "link": "https://github.com/lymvista/DeskDive",
+   "dt": "2026-12-15T09:45:49+00:00",
+   "summary": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. <6 ms capture, MCP for coding agents, instant takeover, any model.",
+   "extra": {
+    "stars": 7024,
+    "language": "Rust",
+    "topics": [
+     "claude-code",
+     "codex",
+     "computer-use",
+     "computer-use-agent",
+     "deepseek",
+     "desktop-agent"
+    ],
+    "created": "2026-12-15",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-29 推荐过",
+   "summary_zh": "DeskDive 是一个基于 Rust 开发的轻量级桌面控制工具，支持 MCP 协议，具备小于 6ms 的屏幕捕获延迟与跨模型兼容性。",
+   "why_zh": "属于 Agent 具身智能与工具调用领域，可学习如何利用 Rust 实现高性能屏幕捕获及 MCP 协议的集成实践。"
+  }
+ ]
+}

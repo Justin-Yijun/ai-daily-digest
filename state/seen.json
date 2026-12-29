@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -17116,7 +17116,7 @@
   },
   "https://github.com/Nairgalih2000/langfuse": {
    "title": "Nairgalih2000/langfuse",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "tokens": [],
    "source": "github",
    "summary_zh": "Langfuse 提供开源 LLM 可观测性平台，支持 Prompt 追踪、模型输出评估及自托管部署，并新增 Windows SDK。",
@@ -17319,7 +17319,7 @@
   },
   "https://github.com/yetone/alma": {
    "title": "yetone/alma",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "tokens": [],
    "source": "github",
    "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
@@ -17345,7 +17345,7 @@
   },
   "https://github.com/lymvista/DeskDive": {
    "title": "lymvista/DeskDive",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "tokens": [],
    "source": "github",
    "summary_zh": "DeskDive 是一个基于 Rust 开发的轻量级桌面控制工具，支持 MCP 协议，具备小于 6ms 的屏幕捕获延迟与跨模型兼容性。",
@@ -17524,7 +17524,7 @@
   },
   "https://github.com/KrisWuli006/k-graph-saas": {
    "title": "KrisWuli006/k-graph-saas",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "tokens": [],
    "source": "github",
    "summary_zh": "k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。",
@@ -18123,7 +18123,207 @@
    "source": "blog",
    "summary_zh": "Colin Percival 探讨了技术债在 AI 时代的影响，指出 Agent 自动化开发对代码质量和系统可维护性提出了更高要求。",
    "why_zh": "考察 Agent 开发中的工程化思维，学习如何通过降低技术债来提升 AI 自动生成代码的可靠性与长期维护效率。"
+  },
+  "https://github.com/crngo/mcp-cli": {
+   "title": "crngo/mcp-cli",
+   "date": "2026-12-30",
+   "tokens": [
+    "cli",
+    "crngo",
+    "mcp"
+   ],
+   "source": "github",
+   "summary_zh": "mcp-cli 是一个基于 Rust 开发的命令行工具，支持在 Windows 环境下与 Model Context Protocol 服务器交互，并内置服务器检查器与 JSON 配置编辑器。",
+   "why_zh": "属于 MCP 协议生态工具链。可学习如何构建符合 MCP 标准的 CLI 客户端，掌握跨平台协议交互与本地配置管理的实现逻辑。"
+  },
+  "https://huggingface.co/papers/2612.44332": {
+   "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+   "date": "2026-12-30",
+   "tokens": [
+    "ascend",
+    "bench",
+    "benchmarking",
+    "c2a",
+    "continuous",
+    "cuda",
+    "evolution",
+    "kernel",
+    "migration"
+   ],
+   "source": "paper",
+   "summary_zh": "C2A-Kernel-Bench 提出了连续内核演进框架，利用自主编码智能体实现 CUDA 到 Ascend 架构的自动迁移、性能分析与优化验证。",
+   "why_zh": "属于 AI 编译器与异构计算优化。可学习如何利用智能体闭环反馈机制解决算子迁移中的性能对齐问题，掌握自动化性能调优流水线设计。"
+  },
+  "https://huggingface.co/papers/2612.45136": {
+   "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference",
+   "date": "2026-12-30",
+   "tokens": [
+    "code",
+    "code2pref",
+    "constructing",
+    "interface",
+    "multimodal",
+    "preference",
+    "visual"
+   ],
+   "source": "paper",
+   "summary_zh": "Code2Pref 提出将视觉代码作为多模态偏好构建的接口，通过代码逻辑显式定义图像生成任务的评估准则，提升奖励模型的训练质量。",
+   "why_zh": "属于多模态对齐与奖励模型训练。可学习如何将非结构化的视觉偏好转化为结构化的代码逻辑，实现更精准的生成模型监督信号构建。"
+  },
+  "https://github.com/orlovbeatriz211/arize-phoenix": {
+   "title": "orlovbeatriz211/arize-phoenix",
+   "date": "2026-12-30",
+   "tokens": [
+    "arize",
+    "orlovbeatriz211",
+    "phoenix"
+   ],
+   "source": "github",
+   "summary_zh": "Arize Phoenix 是一个开源 LLM 可观测性与评估平台，支持链路追踪、Span 级调试、数据集管理及离线评估功能。",
+   "why_zh": "属于 LLM 应用运维与评估（LLMOps）。可学习分布式追踪技术在 LLM 调用链中的应用，掌握如何通过 Span 级数据进行性能瓶颈分析。"
+  },
+  "https://github.com/ravilab619/braintrust-data": {
+   "title": "ravilab619/braintrust-data",
+   "date": "2026-12-30",
+   "tokens": [
+    "braintrust",
+    "data",
+    "ravilab619"
+   ],
+   "source": "github",
+   "summary_zh": "Braintrust Data 提供了一套 LLM 应用可观测性与评估框架，旨在帮助开发者监控并提升 LLM 应用的生产可靠性。",
+   "why_zh": "属于 LLM 应用评估体系。可学习如何构建端到端的评估流水线，掌握通过持续监控与数据回溯优化 LLM 提示词与模型性能的方法。"
+  },
+  "https://de-claude.net/": {
+   "title": "Time to DeClaude",
+   "date": "2026-12-30",
+   "tokens": [
+    "declaude",
+    "time"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Time to DeClaude 讨论了在企业级应用中减少对单一闭源模型（如 Claude）依赖的必要性与技术路径。",
+   "why_zh": "属于 LLM 架构选型与风险控制。可学习如何通过模型蒸馏、路由策略或本地化部署降低模型供应商锁定风险，提升系统架构的鲁棒性。"
+  },
+  "https://github.com/LayoutXML/Umber-Finch-check": {
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "date": "2026-12-30",
+   "tokens": [
+    "check",
+    "claude",
+    "computer",
+    "desktop",
+    "device",
+    "hidden",
+    "if",
+    "ran"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Claude Desktop 存在隐藏的设备检查机制，可通过特定脚本检测该进程是否在本地计算机上运行。",
+   "why_zh": "涉及端侧 AI 应用的安全审计与逆向分析，可学习如何通过系统进程监控与日志分析排查闭源 AI 客户端的后台行为。"
+  },
+  "https://github.com/liromanov2002/agent-e": {
+   "title": "liromanov2002/agent-e",
+   "date": "2026-12-30",
+   "tokens": [
+    "agent",
+    "liromanov2002"
+   ],
+   "source": "github",
+   "summary_zh": "Agent E 是一个基于 Rust 开发的 Windows 桌面自动化 Agent，支持任务调度、脚本化工作流及应用程序控制。",
+   "why_zh": "属于桌面端 Agent 开发范畴，可学习如何利用 Rust 实现高性能的系统级 API 调用与跨应用自动化控制逻辑。"
+  },
+  "https://www.langchain.com/blog/towards-automating-eval-engineering": {
+   "title": "Eval Engineering Skill: Build Evals From Repo Context and Traces",
+   "date": "2026-12-30",
+   "tokens": [
+    "build",
+    "context",
+    "engineering",
+    "eval",
+    "evals",
+    "repo",
+    "skill",
+    "traces"
+   ],
+   "source": "blog",
+   "summary_zh": "LangChain 推出 Eval Engineering Skill，通过分析代码库上下文与执行轨迹，自动生成用户评估任务并输出 Harbor 可执行脚本。",
+   "why_zh": "属于 LLM 评估工程（Eval Engineering），可学习如何利用静态代码分析与运行时 Trace 数据自动化构建评估集，提升 Agent 迭代效率。"
+  },
+  "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/": {
+   "title": "What Is a Token Factory? How It Works, Costs and Limits",
+   "date": "2026-12-30",
+   "tokens": [
+    "costs",
+    "factory",
+    "limits",
+    "token",
+    "works"
+   ],
+   "source": "blog",
+   "summary_zh": "Token Factory 指代将电力与 Prompt 转化为 AI Token 的基础设施，涵盖数据中心、API 服务及 GPU 算力调度软件。",
+   "why_zh": "属于 AI 基础设施与成本优化领域，理解 Token 生产的经济模型与技术栈，有助于在企业级 AI 部署中进行算力成本核算与供应商评估。"
+  },
+  "https://www.youtube.com/shorts/b_qmIKZmGBE": {
+   "title": "GENIUS Prompting Trick I Learned From xQc",
+   "date": "2026-12-30",
+   "tokens": [
+    "genius",
+    "learned",
+    "prompting",
+    "trick",
+    "xqc"
+   ],
+   "source": "youtube",
+   "summary_zh": "利用特定提示词技巧引导模型进行多角度思考与自我纠错，从而提升复杂任务的处理准确率。",
+   "why_zh": "属于 Prompt Engineering 范畴，可学习如何通过结构化指令引导模型进行思维链（CoT）优化，提升 Agent 在复杂逻辑任务中的表现。"
+  },
+  "https://www.langchain.com/blog/engineering-leaders-roi": {
+   "title": "5 Questions Engineering Leaders Should Ask to Drive ROI",
+   "date": "2026-12-30",
+   "tokens": [
+    "ask",
+    "drive",
+    "engineering",
+    "leaders",
+    "questions",
+    "roi",
+    "should"
+   ],
+   "source": "blog",
+   "summary_zh": "工程领导者应通过单次合并 PR 成本和单次任务完成成本等指标，量化评估编码 Agent 的投资回报率（ROI）。",
+   "why_zh": "属于 AI 工程管理与效能评估，可学习如何建立量化指标体系，通过数据驱动的方式评估 AI 辅助开发工具在研发流程中的实际经济价值。"
+  },
+  "https://www.youtube.com/watch?v=yOYZ9heWHWs": {
+   "title": "Anthropic just got CAUGHT red handed...",
+   "date": "2026-12-30",
+   "tokens": [
+    "anthropic",
+    "caught",
+    "got",
+    "handed",
+    "just",
+    "red"
+   ],
+   "source": "youtube",
+   "summary_zh": "Anthropic 正在处理关于模型训练数据隐私与版权合规的争议，引发了业界对 AI 公司数据采集透明度及法律风险的广泛讨论。",
+   "why_zh": "属于 AI 合规与数据治理领域。面试中可探讨大模型训练数据来源的合规性审查流程，以及如何构建可审计的数据溯源体系。"
+  },
+  "https://www.youtube.com/shorts/gizPI5W0L4g": {
+   "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "date": "2026-12-30",
+   "tokens": [
+    "astra",
+    "control",
+    "getting",
+    "gpt",
+    "harder",
+    "openai"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 的 GPT-4o Astra 代理在复杂任务执行中表现出控制难度增加的趋势，反映出多模态实时交互系统的鲁棒性挑战。",
+   "why_zh": "属于 Agent 架构与对齐领域。可复用做法包括研究多模态模型在长序列任务中的状态管理，以及通过强化学习或提示词工程提升代理的可控性。"
   }
  },
- "updated": "2026-12-28T18:27:07.997836+00:00"
+ "updated": "2026-12-29T16:09:58.996846+00:00"
 }
