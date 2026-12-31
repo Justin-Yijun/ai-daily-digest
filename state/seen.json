@@ -13552,7 +13552,7 @@
   },
   "https://github.com/microsoft/FreeHand": {
    "title": "microsoft/FreeHand",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
@@ -13579,7 +13579,7 @@
   },
   "https://github.com/wrong-nebula/sculta": {
    "title": "wrong-nebula/sculta",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
@@ -17319,7 +17319,7 @@
   },
   "https://github.com/yetone/alma": {
    "title": "yetone/alma",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
@@ -17524,7 +17524,7 @@
   },
   "https://github.com/KrisWuli006/k-graph-saas": {
    "title": "KrisWuli006/k-graph-saas",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "tokens": [],
    "source": "github",
    "summary_zh": "k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。",
@@ -17920,12 +17920,8 @@
   },
   "https://github.com/ramonw18/llama-stack": {
    "title": "ramonw18/llama-stack",
-   "date": "2026-12-29",
-   "tokens": [
-    "llama",
-    "ramonw18",
-    "stack"
-   ],
+   "date": "2027-01-01",
+   "tokens": [],
    "source": "github",
    "summary_zh": "Llama Stack 提供统一 API 层，支持开源模型推理、Agent 开发、Provider 抽象、工具调用及评估工作流。",
    "why_zh": "属于 Agent 架构设计技能。可学习如何通过抽象层解耦底层推理引擎与上层业务逻辑，实现多后端兼容。"
@@ -18326,12 +18322,8 @@
   },
   "https://github.com/Andrea-ellis1991/llamaindex": {
    "title": "Andrea-ellis1991/llamaindex",
-   "date": "2026-12-31",
-   "tokens": [
-    "andrea",
-    "ellis1991",
-    "llamaindex"
-   ],
+   "date": "2027-01-01",
+   "tokens": [],
    "source": "github",
    "summary_zh": "LlamaIndex 是一个用于 LLM 应用的数据框架，提供文档索引、检索流水线、查询引擎及 Agent 工作流构建能力。",
    "why_zh": "RAG 系统架构设计技能。学习如何通过结构化索引和检索流水线优化 LLM 的上下文获取效率，是构建企业级知识库的核心。"
@@ -18521,7 +18513,206 @@
    "source": "youtube",
    "summary_zh": "Claude 桌面端应用被发现存在记录用户击键行为的现象，引发对 AI 客户端隐私与数据采集边界的讨论。",
    "why_zh": "涉及 AI 客户端开发安全与隐私合规，面试可探讨端侧应用数据采集的透明度设计及用户行为监控的边界。"
+  },
+  "https://huggingface.co/papers/2611.02440": {
+   "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions",
+   "date": "2027-01-01",
+   "tokens": [
+    "benchmarks",
+    "coding",
+    "harvesting",
+    "sessions",
+    "swe",
+    "vibe",
+    "wild"
+   ],
+   "source": "paper",
+   "summary_zh": "SessionFarmer 框架通过自动化处理从开发人员的 vibe coding 交互日志中提取可复用的 SWE-bench 任务，解决原始数据噪声大和任务边界模糊的问题。",
+   "why_zh": "属于 Agent 评估与数据工程领域。学习如何从非结构化交互日志中清洗、对齐并构建高质量的自动化评测集，提升 Agent 真实场景的评估能力。"
+  },
+  "https://www.jonathanlhuang.com/llms/": {
+   "title": "How LLMs work, an intuitive and visual guide",
+   "date": "2027-01-01",
+   "tokens": [
+    "guide",
+    "intuitive",
+    "llms",
+    "visual",
+    "work"
+   ],
+   "source": "hackernews",
+   "summary_zh": "通过直观的可视化方式解析 LLM 的内部工作机制，涵盖从 Tokenization 到 Transformer 架构的底层逻辑。",
+   "why_zh": "属于 LLM 基础架构领域。掌握 Transformer 核心组件（如 Attention、Feed-Forward）的运作原理，有助于在模型调试和推理优化面试中进行深度原理拆解。"
+  },
+  "https://github.com/emre-liang/mentat-ai": {
+   "title": "emre-liang/mentat-ai",
+   "date": "2027-01-01",
+   "tokens": [
+    "ai",
+    "emre",
+    "liang",
+    "mentat"
+   ],
+   "source": "github",
+   "summary_zh": "Mentat AI 是一款支持多模型接入、本地文件上下文管理及提示词模板复用的 Windows 桌面端 AI 助手。",
+   "why_zh": "属于 AI 应用工程领域。学习如何构建本地化 RAG 应用，特别是如何处理本地文件索引与上下文窗口管理，是开发企业级桌面 AI 工具的典型参考。"
+  },
+  "https://github.com/Gunesmonica86/milvus": {
+   "title": "Gunesmonica86/milvus",
+   "date": "2027-01-01",
+   "tokens": [
+    "gunesmonica86",
+    "milvus"
+   ],
+   "source": "github",
+   "summary_zh": "Milvus 是专为 ML 工程师设计的开源向量数据库，专注于大规模嵌入向量的存储与相似度检索。",
+   "why_zh": "属于向量检索与系统架构领域。理解向量数据库的索引机制（如 HNSW、IVF）与分布式存储架构，是构建高性能 RAG 系统和大规模检索服务的核心技能。"
+  },
+  "https://github.com/rawilliams486/langfuse-evals": {
+   "title": "rawilliams486/langfuse-evals",
+   "date": "2027-01-01",
+   "tokens": [
+    "evals",
+    "langfuse",
+    "rawilliams486"
+   ],
+   "source": "github",
+   "summary_zh": "Langfuse Evals 提供了一套用于执行 LLM 评估、评分以及在不同提示词和数据集间进行实验对比的工具框架。",
+   "why_zh": "属于 LLM Ops 与评估体系领域。学习如何建立自动化的评估流水线（Evals Pipeline），掌握通过离线实验对比优化 Prompt 和模型性能的工程化方法。"
+  },
+  "https://huggingface.co/papers/2612.46643": {
+   "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds",
+   "date": "2027-01-01",
+   "tokens": [
+    "3d",
+    "agentic",
+    "dynamic",
+    "explorable",
+    "generation",
+    "vividworld",
+    "worlds"
+   ],
+   "source": "paper",
+   "summary_zh": "VividWorld 框架利用显式 3D 表示而非视频生成模型，实现了文本驱动的动态 3D 世界生成，确保了长时间探索中的时空一致性。",
+   "why_zh": "属于多模态 Agent 与 3D 生成领域。学习如何通过显式几何建模解决生成模型在长序列任务中的一致性漂移问题，是构建复杂交互式 Agent 环境的关键技术。"
+  },
+  "https://github.com/DavidBellamy/claude-sift-beacon-evidence": {
+   "title": "Claude Sift Beacon Evidence",
+   "date": "2027-01-01",
+   "tokens": [
+    "beacon",
+    "claude",
+    "evidence",
+    "sift"
+   ],
+   "source": "hackernews",
+   "summary_zh": "Claude 桌面端引入名为 Sift 的安全机制，通过收集设备指纹与环境数据进行欺诈预防与合规性校验。",
+   "why_zh": "涉及 AI 应用的安全审计与端侧环境感知，可学习如何通过设备特征校验提升企业级 AI 部署的安全性。"
+  },
+  "https://github.com/Moreiramarilyn/cursor-rules": {
+   "title": "Moreiramarilyn/cursor-rules",
+   "date": "2027-01-01",
+   "tokens": [
+    "cursor",
+    "moreiramarilyn",
+    "rules"
+   ],
+   "source": "github",
+   "summary_zh": "开源 Cursor Rules 规则集，通过预设项目规范与约束条件，提升 AI 编码 Agent 在复杂代码库中的输出一致性。",
+   "why_zh": "属于 Prompt Engineering 与 Agent 工作流优化，可复用其通过结构化规则文件约束 Agent 行为的工程实践。"
+  },
+  "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/": {
+   "title": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
+   "date": "2027-01-01",
+   "tokens": [
+    "15",
+    "agent",
+    "best",
+    "bill",
+    "compared",
+    "different",
+    "harnesses",
+    "model",
+    "same"
+   ],
+   "source": "blog",
+   "summary_zh": "对比 15 款 AI Agent 框架在成本、权限控制及模型兼容性方面的表现，指出不同框架在同模型下的成本差异可达 4 倍。",
+   "why_zh": "涉及 Agent 系统架构选型与成本优化，可学习如何评估 Agent 框架的推理效率与资源调度能力。"
+  },
+  "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/": {
+   "title": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
+   "date": "2027-01-01",
+   "tokens": [
+    "agents",
+    "cloud",
+    "code",
+    "coding",
+    "google",
+    "graph",
+    "open",
+    "sources",
+    "spannercg"
+   ],
+   "source": "blog",
+   "summary_zh": "Google Cloud 开源 SpannerCG 代码图谱，支持 AI Agent 通过 MCP 协议查询代码结构，旨在降低上下文 Token 消耗。",
+   "why_zh": "属于 RAG 与上下文管理优化，可学习如何利用代码图谱替代全量文件索引，提升 Agent 处理大型代码库的效率。"
+  },
+  "https://www.youtube.com/watch?v=wcggb08BiX4": {
+   "title": "What Anthropic Just Slipped Onto Your Computer",
+   "date": "2027-01-01",
+   "tokens": [
+    "anthropic",
+    "computer",
+    "just",
+    "onto",
+    "slipped"
+   ],
+   "source": "youtube",
+   "summary_zh": "分析 Anthropic 在 Claude 桌面端植入的设备校验机制，揭示其通过特定字段收集用户环境信息以进行风险控制。",
+   "why_zh": "涉及 AI 产品的隐私合规与反滥用设计，可学习在构建 Agent 产品时如何平衡安全校验与用户隐私。"
+  },
+  "https://www.youtube.com/watch?v=jL8TOX4IxLQ": {
+   "title": "Preview iOS apps in Codex Cloud",
+   "date": "2027-01-01",
+   "tokens": [
+    "apps",
+    "cloud",
+    "codex",
+    "ios",
+    "preview"
+   ],
+   "source": "youtube",
+   "summary_zh": "OpenAI 在 Codex Cloud 推出 iOS 应用实时预览功能，支持在对话界面直接构建并交互 iPhone 与 iPad 原型。",
+   "why_zh": "属于 AI 原生开发工具链构建，可学习如何通过云端环境集成与实时渲染技术提升 AI 辅助开发的交互体验。"
+  },
+  "https://www.youtube.com/shorts/y6wa-ctJAzM": {
+   "title": "How Hard Is It to Build a Coding Agent?",
+   "date": "2027-01-01",
+   "tokens": [
+    "agent",
+    "build",
+    "coding",
+    "hard"
+   ],
+   "source": "youtube",
+   "summary_zh": "Patch 是一个集成在 Slack 中的 Coding Agent，利用 LangSmith Managed Agents 实现自动分析代码库、生成 GitHub PR 并一键部署功能。",
+   "why_zh": "考察 Agent 工作流构建能力，重点掌握如何通过 Agent 自动化处理代码库上下文、触发版本控制操作及集成 CI/CD 流水线。"
+  },
+  "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH?utm_source=rss&utm_medium=article": {
+   "title": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+   "date": "2027-01-01",
+   "tokens": [
+    "ai",
+    "claude",
+    "code",
+    "但现实给了一记重锤",
+    "创始人想用",
+    "解决祖传代码维护难题"
+   ],
+   "source": "blog",
+   "summary_zh": "Claude Code 旨在通过 AI 辅助维护遗留代码，但在处理复杂祖传代码库的依赖关系与上下文理解时仍面临显著的工程挑战。",
+   "why_zh": "考察对 AI 软件工程工具局限性的理解，重点关注在复杂代码库中进行代码分析、重构时如何处理长上下文及依赖冲突。"
   }
  },
- "updated": "2026-12-30T17:14:15.863869+00:00"
+ "updated": "2026-12-31T17:27:00.108110+00:00"
 }
