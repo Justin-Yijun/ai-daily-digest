@@ -1,0 +1,615 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02 00:18",
+ "source_count": {
+  "github": 72,
+  "youtube": 40,
+  "blog": 66,
+  "paper": 12,
+  "hackernews": 10
+ },
+ "failures": {
+  "www.leiphone.com": 1
+ },
+ "failure_errors": {
+  "www.leiphone.com": "HTTP 403 (Forbidden)"
+ },
+ "summary_missing": [],
+ "summary_providers": {
+  "gemini": 3
+ },
+ "items": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "malhotradarya/chatdev",
+   "link": "https://github.com/malhotradarya/chatdev",
+   "dt": "2026-12-22T22:50:35+00:00",
+   "summary": "Chatdev; multi-agent software development framework in Python; role-based agent teams, chat-chain workflows and task decomposition for building apps. Developers and AI researchers.",
+   "extra": {
+    "stars": 659,
+    "language": "Rust",
+    "topics": [
+     "agile-methodologies",
+     "agilecoder",
+     "bot",
+     "chatdev",
+     "chatdev-complete",
+     "chatdev-desktop"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-31"
+   },
+   "skills": [
+    "multi_agent"
+   ],
+   "learn_score": 2.195,
+   "score": 8.382,
+   "tokens": [
+    "chatdev",
+    "malhotradarya"
+   ],
+   "flag": "new",
+   "summary_zh": "Chatdev 是一个基于 Python 的多智能体软件开发框架，通过角色扮演、对话链工作流和任务拆解实现自动化应用构建。",
+   "why_zh": "多智能体协作架构设计。可学习如何通过定义角色交互协议和任务分解策略，构建复杂的自动化开发流水线。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "dt": "2026-12-31T15:01:25+00:00",
+   "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
+   "extra": {
+    "points": 1440,
+    "comments": 492,
+    "hn_link": "https://news.ycombinator.com/item?id=51133672"
+   },
+   "skills": [],
+   "learn_score": 1.35,
+   "score": 5.4,
+   "tokens": [
+    "analytics",
+    "chatgpt",
+    "code",
+    "desktop",
+    "local",
+    "off",
+    "training",
+    "uploads"
+   ],
+   "flag": "new",
+   "summary_zh": "ChatGPT 桌面端被发现即使在关闭训练与分析选项的情况下，仍会上传本地代码片段至服务器。",
+   "why_zh": "AI 工程隐私与合规性。在企业级应用开发中，需关注数据遥测（Telemetry）的边界，避免敏感代码泄露风险。"
+  },
+  {
+   "source": "hackernews",
+   "source_label": "Hacker News",
+   "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "link": "https://github.com/openai/codex/issues/71902",
+   "dt": "2027-01-01T07:21:10+00:00",
+   "summary": "",
+   "extra": {
+    "points": 867,
+    "comments": 214,
+    "hn_link": "https://news.ycombinator.com/item?id=51143884"
+   },
+   "skills": [],
+   "learn_score": 1.35,
+   "score": 5.316,
+   "tokens": [
+    "analytics",
+    "codex",
+    "desktop",
+    "diffs",
+    "disabled",
+    "git",
+    "raw",
+    "sends"
+   ],
+   "flag": "new",
+   "summary_zh": "Codex 桌面端在禁用分析功能后，仍会向后端发送原始 Git diff 数据。",
+   "why_zh": "AI 产品安全审计。理解客户端数据采集机制，掌握如何通过网络抓包和流量分析验证 AI 工具的数据隐私合规性。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+   "link": "https://huggingface.co/papers/2612.51192",
+   "dt": "2026-12-30T19:00:00+00:00",
+   "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal unde",
+   "extra": {
+    "upvotes": 25,
+    "arxiv": "https://arxiv.org/abs/2612.51192"
+   },
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 2.18,
+   "score": 5.228,
+   "tokens": [
+    "action",
+    "dreaming",
+    "dreamone",
+    "enables",
+    "improving",
+    "models",
+    "only",
+    "self",
+    "unified",
+    "video",
+    "world"
+   ],
+   "flag": "new",
+   "summary_zh": "DreamOne 提出一种仅依赖视频预测的自改进世界动作模型，通过想象未来视频序列来优化机器人的动作预测能力。",
+   "why_zh": "世界模型与具身智能。学习如何利用视频生成模型作为世界模型，通过预测未来状态来提升机器人策略的泛化性。"
+  },
+  {
+   "source": "paper",
+   "source_label": "HF Daily Papers",
+   "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+   "link": "https://huggingface.co/papers/2612.47935",
+   "dt": "2026-12-29T19:00:00+00:00",
+   "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, ",
+   "extra": {
+    "upvotes": 12,
+    "arxiv": "https://arxiv.org/abs/2612.47935"
+   },
+   "skills": [
+    "tool_mcp",
+    "agent_architecture"
+   ],
+   "learn_score": 2.485,
+   "score": 5.167,
+   "tokens": [
+    "agents",
+    "co",
+    "cost",
+    "effective",
+    "evolved",
+    "fast",
+    "mixture",
+    "policies",
+    "reflex",
+    "robot",
+    "rua",
+    "use",
+    "wrappers"
+   ],
+   "flag": "new",
+   "summary_zh": "Reflex-RUA 框架通过协同进化的包装器和策略混合机制，优化了视觉语言模型在机器人控制中的推理延迟与成本。",
+   "why_zh": "系统架构优化（System 1/2）。掌握如何通过分层架构平衡大模型的推理能力与轻量级策略的实时响应需求。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "corpdock-ai/corpdock",
+   "link": "https://github.com/corpdock-ai/corpdock",
+   "dt": "2026-12-09T11:25:47+00:00",
+   "summary": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent",
+   "extra": {
+    "stars": 1032,
+    "language": "TypeScript",
+    "topics": [
+     "agent-workbench",
+     "ai-agent",
+     "deepseek",
+     "dingtalk",
+     "docker-compose",
+     "enterprise-ai"
+    ],
+    "created": "2026-12-09",
+    "pushed": "2026-12-28"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.06,
+   "tokens": [
+    "ai",
+    "corpdock"
+   ],
+   "flag": "new",
+   "summary_zh": "CorpDock 是一个轻量级企业级 AI Agent 工作台，支持多模型接入、KV 缓存优化及飞书/钉钉/企微多端集成。",
+   "why_zh": "企业级 Agent 落地工程。学习如何通过 KV 缓存优化和标准化接口设计，实现低资源消耗下的多平台 Agent 部署。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "shell-media478/steinberg-groove-agent-6",
+   "link": "https://github.com/shell-media478/steinberg-groove-agent-6",
+   "dt": "2026-12-14T00:19:06+00:00",
+   "summary": "Steinberg Groove Agent 6 is a drum workstation and beat production plugin for Windows. Supports acoustic and electronic kits, pattern sequencing and multi-output mixing.",
+   "extra": {
+    "stars": 843,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "agent-6",
+     "agent-based",
+     "agent-memory",
+     "agent-ops",
+     "audio-plugin"
+    ],
+    "created": "2026-12-14",
+    "pushed": "2026-12-31"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 3.003,
+   "tokens": [
+    "agent",
+    "groove",
+    "media478",
+    "shell",
+    "steinberg"
+   ],
+   "flag": "new",
+   "summary_zh": "Steinberg Groove Agent 6 是一个基于 Rust 开发的鼓工作站与节拍制作插件，支持原声及电子鼓组、模式序列化与多输出混音。",
+   "why_zh": "涉及音频处理与插件架构开发，可学习 Rust 在实时音频处理领域的高性能实现与跨平台插件接口封装。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "jacquelineflores1998/cherry-audio-synth-stack-4",
+   "link": "https://github.com/jacquelineflores1998/cherry-audio-synth-stack-4",
+   "dt": "2026-12-22T22:20:06+00:00",
+   "summary": "Stacks and layers modular synthesizer emulations with preset browsing and MIDI mapping in Cherry Audio Synth Stack 4.",
+   "extra": {
+    "stars": 669,
+    "language": "Rust",
+    "topics": [
+     "alternative-to-cherry-audio-synth-stack",
+     "android",
+     "cherry",
+     "cherry-audio-synth-stack",
+     "cherry-audio-synth-stack-advanced-tutorial",
+     "cherry-audio-synth-stack-basics"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-31"
+   },
+   "skills": [],
+   "learn_score": 0.765,
+   "score": 2.926,
+   "tokens": [
+    "audio",
+    "cherry",
+    "jacquelineflores1998",
+    "stack",
+    "synth"
+   ],
+   "flag": "new",
+   "summary_zh": "Cherry Audio Synth Stack 4 实现了模块化合成器模拟，支持预设浏览与 MIDI 映射功能。",
+   "why_zh": "涵盖 MIDI 协议交互与音频合成引擎逻辑，可学习如何通过 Rust 构建复杂的音频信号处理链与设备映射系统。"
+  },
+  {
+   "source": "blog",
+   "source_label": "InfoQ 中文 AI",
+   "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+   "link": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+   "dt": "2027-01-01T11:00:00+00:00",
+   "summary": "点击查看原文>",
+   "extra": {},
+   "skills": [
+    "agent_architecture",
+    "eval_observability"
+   ],
+   "learn_score": 2.341,
+   "score": 2.341,
+   "tokens": [
+    "evals",
+    "strands",
+    "token",
+    "使用量",
+    "的治理框架优化在提高智能体成功率的同时减少了"
+   ],
+   "flag": "new",
+   "summary_zh": "Strands Evals 治理框架通过优化评估流程，在提升智能体任务成功率的同时显著降低了 Token 消耗。",
+   "why_zh": "属于 Agent 评估与性能优化领域，可借鉴其在自动化测试中平衡推理成本与任务准确性的治理策略。"
+  },
+  {
+   "source": "blog",
+   "source_label": "MarkTechPost",
+   "title": "What Is a Distillation Attack? How It Works and Defenses",
+   "link": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+   "dt": "2027-01-01T12:28:34+00:00",
+   "summary": "A distillation attack copies an AI model's abilities without permission. Someone sends the model huge numbers of prompts, saves the answers and trains a rival model on them. This guide explains how it works, how big the reported campaigns are and where defenses fail. The post What Is a Distillation Attack? How It Works and Defenses appeared first on MarkTechPost .",
+   "extra": {},
+   "skills": [
+    "prompt_context"
+   ],
+   "learn_score": 1.806,
+   "score": 1.806,
+   "tokens": [
+    "attack",
+    "defenses",
+    "distillation",
+    "works"
+   ],
+   "flag": "new",
+   "summary_zh": "蒸馏攻击通过向目标模型发送大量 Prompt 并利用其输出训练竞争模型，从而窃取模型能力，需关注其防御机制。",
+   "why_zh": "属于模型安全与知识产权保护范畴，可学习如何通过输出混淆、查询频率限制或水印技术防御模型蒸馏攻击。"
+  },
+  {
+   "source": "blog",
+   "source_label": "Simon Willison",
+   "title": "Grok 5 and River-1-Base",
+   "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "dt": "2026-12-31T23:33:36+00:00",
+   "summary": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anth…",
+   "extra": {},
+   "skills": [
+    "eval_observability"
+   ],
+   "learn_score": 1.17,
+   "score": 1.17,
+   "tokens": [
+    "base",
+    "grok",
+    "river"
+   ],
+   "flag": "new",
+   "summary_zh": "SpaceX Super Intelligence 发布 Grok 5 模型，在工程领域基准测试中表现优异。",
+   "why_zh": "属于大模型基准测试与垂直领域应用，可学习如何构建针对特定工程任务的评估集以衡量模型在复杂逻辑下的表现。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Matthew Berman",
+   "title": "What Anthropic Hid Inside Claude Desktop",
+   "link": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+   "dt": "2026-12-29T16:13:51+00:00",
+   "summary": "Try Hark Pro with my link https://hark.link/mattberman Join My Newsletter for Regular AI Updates 👇🏼 https://forwardfuture.com My Links 🔗 👉🏻 X: https://x.com/matthewberman 👉🏻 Forward Future X: https://x.com/forwardfuture 👉🏻 Instagram: https://www.instagram.com/matthewberman_ai 👉🏻 Discord: https://discord.gg/u7wTTGWhuJ 👉🏻 Spotify: https://open.spotify.com/show/6dBxDwxtHl1hpqHhfoXmy8 Media/Sponsorship Inquiries ✅ https://bit.ly/44TC45V",
+   "extra": {
+    "channel": "Matthew Berman",
+    "video_id": "X0w_iz7OM_o"
+   },
+   "skills": [],
+   "learn_score": 0.855,
+   "score": 0.855,
+   "tokens": [
+    "anthropic",
+    "claude",
+    "desktop",
+    "hid",
+    "inside"
+   ],
+   "flag": "new",
+   "summary_zh": "Claude Desktop 客户端隐藏了特定功能与交互逻辑，展示了桌面端 AI 助手在本地集成与系统权限调用上的设计。",
+   "why_zh": "属于 AI 桌面端应用架构，可学习如何通过本地 API 封装与系统级集成提升 AI 助手在工作流中的交互效率。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · 1littlecoder",
+   "title": "‼️ #Anthropic caught spying on its users! 🚩‼️‼️",
+   "link": "https://www.youtube.com/shorts/DYkQU9GVsL4",
+   "dt": "2026-12-29T20:43:47+00:00",
+   "summary": "Reverse engineering Claude Desktop’s Umber Finch module revealed 185 distinct device inspection capabilities across Windows, macOS and Linux. These include: - Hardware and firmware identifiers - Keyboard and mouse event counts - Security configurations and antivirus status - Virtual machine and debugger detection - Network and process information Anthropic says this was a limited anti-abuse experiment targeting account farms and unauthorized resellers. It maintains that chats weren't accessed an…",
+   "extra": {
+    "channel": "1littlecoder",
+    "video_id": ""
+   },
+   "skills": [],
+   "learn_score": 0.855,
+   "score": 0.855,
+   "tokens": [
+    "anthropic",
+    "caught",
+    "spying",
+    "users"
+   ],
+   "flag": "new",
+   "summary_zh": "逆向工程发现 Claude Desktop 的 Umber Finch 模块具备 185 项设备检测能力，涵盖硬件标识、输入设备监控、安全配置及虚拟机检测等信息。",
+   "why_zh": "属于 AI 应用安全与隐私合规范畴。可学习如何通过逆向分析桌面端应用以评估其数据采集边界，以及在构建 Agent 时如何处理敏感环境检测的合规性。"
+  },
+  {
+   "source": "youtube",
+   "source_label": "YouTube · Two Minute Papers",
+   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "link": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+   "dt": "2026-12-24T19:59:42+00:00",
+   "summary": "",
+   "extra": {
+    "channel": "Two Minute Papers",
+    "video_id": ""
+   },
+   "skills": [],
+   "learn_score": 0.81,
+   "score": 0.81,
+   "tokens": [
+    "ai",
+    "deepseek",
+    "gets",
+    "insane",
+    "where"
+   ],
+   "flag": "new",
+   "summary_zh": "DeepSeek 发布的新一代模型在架构效率与推理性能上取得显著突破，展示了其在高效训练与大规模模型部署方面的技术进展。",
+   "why_zh": "属于大模型架构优化与推理加速范畴。可深入研究其稀疏专家模型 (MoE) 的路由机制与训练策略，复用于提升自有业务中推理任务的性价比。"
+  }
+ ],
+ "dups": [
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "ramonw18/llama-stack",
+   "link": "https://github.com/ramonw18/llama-stack",
+   "dt": "2026-12-22T23:33:52+00:00",
+   "summary": "Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts.",
+   "extra": {
+    "stars": 666,
+    "language": "Rust",
+    "topics": [
+     "agent",
+     "alternative-to-llama-stack",
+     "beginner-llama-stack",
+     "guide-setup-llama-stack",
+     "large-language-models",
+     "llama"
+    ],
+    "created": "2026-12-22",
+    "pushed": "2026-12-31"
+   },
+   "skills": [
+    "tool_mcp",
+    "eval_observability",
+    "training_serving"
+   ],
+   "learn_score": 3.072,
+   "score": 11.746,
+   "flag": "dup",
+   "dup_note": "已于 2027-01-01 推荐过",
+   "summary_zh": "Llama Stack 提供统一 API 层，支持开源模型推理、Agent 开发、Provider 抽象、工具调用及评估工作流。",
+   "why_zh": "属于 Agent 架构设计技能。可学习如何通过抽象层解耦底层推理引擎与上层业务逻辑，实现多后端兼容。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "KrisWuli006/k-graph-saas",
+   "link": "https://github.com/KrisWuli006/k-graph-saas",
+   "dt": "2026-12-10T00:58:14+00:00",
+   "summary": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+   "extra": {
+    "stars": 1950,
+    "language": "Python",
+    "topics": [
+     "document-qa",
+     "entity-extraction",
+     "graph-visualization",
+     "graphrag",
+     "hybrid-search",
+     "knowledge-base"
+    ],
+    "created": "2026-12-10",
+    "pushed": "2026-12-31"
+   },
+   "skills": [
+    "rag",
+    "tool_mcp"
+   ],
+   "learn_score": 2.107,
+   "score": 8.428,
+   "flag": "dup",
+   "dup_note": "已于 2027-01-01 推荐过",
+   "summary_zh": "k-graph-saas 是一个企业级知识图谱 SaaS，集成 Neo4j 与 Milvus 实现混合检索、实体抽取及 MCP 服务支持。",
+   "why_zh": "属于 GraphRAG 架构设计，可学习如何将非结构化文档转化为知识图谱并实现跨文档溯源的工程化落地。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "microsoft/FreeHand",
+   "link": "https://github.com/microsoft/FreeHand",
+   "dt": "2026-11-17T09:07:41+00:00",
+   "summary": "The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.",
+   "extra": {
+    "stars": 15598,
+    "language": "Python",
+    "topics": [
+     "agent-harness",
+     "agentopt",
+     "ai-agents",
+     "cli",
+     "coding-agent",
+     "llm-agents"
+    ],
+    "created": "2026-11-17",
+    "pushed": "2027-01-01"
+   },
+   "skills": [
+    "prompt_context",
+    "agent_architecture"
+   ],
+   "learn_score": 1.859,
+   "score": 7.436,
+   "flag": "dup",
+   "dup_note": "已于 2027-01-01 推荐过",
+   "summary_zh": "Microsoft 开源 FreeHand 框架，通过极简 prompt 和单一 bash 工具赋予模型自主决策权，在处理复杂任务时比传统 Agent 框架更高效且低成本。",
+   "why_zh": "Agent 架构设计。学习如何通过减少预设工作流（Workflow）来降低模型推理负担，提升复杂任务下的 Agent 自主性与响应速度。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "wrong-nebula/sculta",
+   "link": "https://github.com/wrong-nebula/sculta",
+   "dt": "2026-12-02T18:09:07+00:00",
+   "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+   "extra": {
+    "stars": 43512,
+    "language": "Rust",
+    "topics": [
+     "3d",
+     "3mf",
+     "ai-agents",
+     "cad",
+     "gltf",
+     "mcp"
+    ],
+    "created": "2026-12-02",
+    "pushed": "2026-12-29"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2027-01-01 推荐过",
+   "summary_zh": "Sculta 是一个 1.2MB 的纯 Rust 编写的无头 Blender 替代品，支持 3D B-rep 建模，并提供 CLI 和 MCP 服务接口。",
+   "why_zh": "Agent 工具链开发。学习如何通过轻量级 Rust 实现高性能 3D 建模工具，并将其封装为 MCP 服务，提升 Agent 处理物理空间建模任务的能力。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "mirabase/mirabase",
+   "link": "https://github.com/mirabase/mirabase",
+   "dt": "2026-12-07T09:34:39+00:00",
+   "summary": "Open-source memory and context system for AI agents: files in, context out. Versioned files, searchable knowledge and long-term memory, compiled into one cited, token-budgeted context pack per task. One Space shared by Claude Code, Codex, Cursor and any MCP client.",
+   "extra": {
+    "stars": 2269,
+    "language": "TypeScript",
+    "topics": [
+     "agent-context",
+     "agent-memory",
+     "agentic-rag",
+     "ai-agents",
+     "ai-memory",
+     "claude-code"
+    ],
+    "created": "2026-12-07",
+    "pushed": "2027-01-01"
+   },
+   "skills": [
+    "tool_mcp"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2026-12-31 推荐过",
+   "summary_zh": "构建一个 Agent 共享文件与知识的存储系统，通过统一的上下文管理机制，为不同 AI Agent 提供精准的记忆检索与共享能力。",
+   "why_zh": "Agent 记忆系统技能点。学习如何设计多 Agent 协作下的上下文共享架构，掌握 RAG 与长短期记忆存储的工程化实现。"
+  },
+  {
+   "source": "github",
+   "source_label": "GitHub",
+   "title": "yetone/alma",
+   "link": "https://github.com/yetone/alma",
+   "dt": "2026-12-24T12:09:19+00:00",
+   "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+   "extra": {
+    "stars": 8581,
+    "language": "Go",
+    "topics": [],
+    "created": "2026-12-24",
+    "pushed": "2027-01-01"
+   },
+   "skills": [
+    "agent_architecture"
+   ],
+   "learn_score": 1.756,
+   "score": 7.024,
+   "flag": "dup",
+   "dup_note": "已于 2027-01-01 推荐过",
+   "summary_zh": "Alma 是一个跨平台的 AI Agent 开发框架与 GUI 客户端，支持 macOS、Windows、Linux 及移动端，旨在简化 Agent 的部署与交互。",
+   "why_zh": "属于 Agent 基础设施与交互设计领域，可学习如何构建跨平台 Agent 运行时环境及统一的 GUI 交互协议。"
+  }
+ ]
+}
